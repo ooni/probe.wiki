@@ -1,0 +1,10 @@
+Ooni's main communication tool is the [ooni-dev mailing list](https://lists.torproject.org/cgi-bin/mailman/listinfo/ooni-dev) which is [archived](https://lists.torproject.org/pipermail/ooni-dev/) publicly. The `#ooni` IRC channel on [OFTC](http://www.oftc.net/) is Ooni's main venue for real-time chat. Github is canonical code repository, issue tracker, code review tool, and documentation hub for Ooni.
+
+Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Eastern time, 5pm in the UK, and 6pm in central Europe. The call is held on a Google Hangout; if there are more than ten participants, we'll fall back to Uberconference. Tom sends out an agenda for the upcoming meeting during his Thursday afternoon. The meeting is open to all respectful contributors.
+
+## Team Contact Info
+
+###[Tom Lowenthal](http://tomlowenthal.com)
+* email: <me@tomlowenthal.com>
+* calendar & hangouts: <flamsmark@gmail.com>
+* github: [flamsmark](https://github.com/flamsmark)
