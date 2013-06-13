@@ -8,3 +8,8 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * email: <me@tomlowenthal.com>
 * calendar & hangouts: <flamsmark@gmail.com>
 * github: [flamsmark](https://github.com/flamsmark)
+
+###Nathan Wilcox ([Least Authority](https://leastauthority.com))
+* email, calendar, hangouts: <nathan@leastauthority.com>
+* GPG: 7BA3 EB26 E259 A568 AE0B  8C51 17AD FC7E F191 1390
+* github: [nathan-at-least](https://github.com/nathan-at-least)
