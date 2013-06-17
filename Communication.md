@@ -13,3 +13,12 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * email, calendar, hangouts: <nathan@leastauthority.com>
 * GPG: 7BA3 EB26 E259 A568 AE0B  8C51 17AD FC7E F191 1390
 * github: [nathan-at-least](https://github.com/nathan-at-least)
+
+###Stephen Soltesz ([MLab](http://measurementlab.net/))
+* email, calendar, hangouts: <soltesz@opentechinstitute.org>
+* github: [stephen-soltesz](https://github.com/stephen-soltesz)
+
+###Meredith Whittaker ([MLab](http://measurementlab.net/))
+* email, calendar, hangouts: <meredithrachel@google.com>
+* github: [meredithmeredith](https://github.com/meredithmeredith)
+
