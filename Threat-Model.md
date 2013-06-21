@@ -73,9 +73,19 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 [This sorely needs to be reformatted into a table.]
 
+[Some experiments with table layout:]
+
 | Probe operator | Backend operator | Analyst | Reader | Publisher | Developer | mlab-ns operator | bystander | Threat |
 |:--------------:|:----------------:|:-------:|:------:|:---------:|:---------:|:----------------:|:---------:|:-------|
-| I | am | a | test | table | with | nine | example | columns |
+| ✓ |   | ✓ | ✓ | ✓ |   |   |   | Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) |
+
+| Probe | Backend | Analyst | Reader | Publisher | Developer | mlab-ns | bystander | Threat |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-|
+| ✓ |   | ✓ | ✓ | ✓ |   |   |   | Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) |
+
+| PO | BO | A | R | P | D | NS | B | Threat |
+|:--:|:--:|:-:|:-:|:-:|:-:|:--:|:-:|:-------|
+| ✓  |    | ✓ | ✓ | ✓ |   |    |   | Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) |
 
 **
 **Note: ** This is a brainstorm: the categorization is far from perfect, and there may be missing categories of threats.
