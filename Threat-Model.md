@@ -57,11 +57,11 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
     The principal that stores and makes the collected OONI data available to the public
 
-- **Developer (of Ooni)**
+- **Developer**
 
-    Those building OONIB and the core client for OONIprobe
+    Those building OONIB and the core client for OONI-probe
 
-- **MLab Name Server operator**
+- **`mlab-ns` Operator**
 
     The principal that maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB (Not to be confused with `DNS`)
 
@@ -71,21 +71,14 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 ## Threats
 
-[This sorely needs to be reformatted into a table.]
+| Probe operator | Backend operator | Analyst | Reader | Publisher | Developer | `mlab-ns` Operator | Bystander | Threat |
+|:--------------:|:----------------:|:-------:|:------:|:---------:|:---------:|:------------------:|:---------:|:-------|
+| ✓ |   | ✓ | ✓ | ✓ - if held liable for inaccurate data |   |   |   | Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) |
 
-[Some experiments with table layout:]
+| Threat | Probe operator | Backend operator | Analyst | Reader | Publisher | Developer | `mlab-ns` Operator | Bystander |
+|:-------|:--------------:|:----------------:|:-------:|:------:|:---------:|:---------:|:------------------:|:---------:|
+| Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) | ✓ |   | ✓ | ✓ | ✓ - if held liable for inaccurate data |   |   |   |
 
-| Probe operator | Backend operator | Analyst | Reader | Publisher | Developer | mlab-ns operator | bystander | Threat |
-|:--------------:|:----------------:|:-------:|:------:|:---------:|:---------:|:----------------:|:---------:|:-------|
-| ✓ |   | ✓ | ✓ | ✓ |   |   |   | Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) |
-
-| Probe | Backend | Analyst | Reader | Publisher | Developer | mlab-ns | bystander | Threat |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-|
-| ✓ |   | ✓ | ✓ | ✓ |   |   |   | Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) |
-
-| PO | BO | A | R | P | D | NS | B | Threat |
-|:--:|:--:|:-:|:-:|:-:|:-:|:--:|:-:|:-------|
-| ✓  |    | ✓ | ✓ | ✓ |   |    |   | Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) |
 
 **
 **Note: ** This is a brainstorm: the categorization is far from perfect, and there may be missing categories of threats.
