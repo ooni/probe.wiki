@@ -61,9 +61,9 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
     Those building OONIB and the core client for OONIprobe
 
-- **Name Server operator**
+- **MLab Name Server operator**
 
-    The principal that maintains and operates the name server that links the OONI client to a server hosting OONIB
+    The principal that maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB (Not to be confused with `DNS`)
 
 - **Bystanders**
 
