@@ -17,9 +17,45 @@ The end result is a document which everyone can refer to when considering threat
 
 This will always be incomplete, so there's an ongoing process of improving this document.  New roles, use cases, reliance assumptions, or threats may pop up.  Any time an issue isn't captured here, we augment the document and proceed through the process again for the new change.
 
+## Roles
+
+- **Probe operator**
+
+    Someone running an Ooni client and receiving real-time test results.
+
+- **Backend operator**
+
+    The principal that maintains the infrastructure on which Ooni-B runs
+
+- **Analyst**
+
+    Anyone who analyzes Ooni data, one who publishes their analysis
+
+- **Reader**
+
+    Anyone who accesses published Ooni data or an analysis thereof
+
+- **Publisher**
+
+    The principal that stores and makes the collected OONI data available to the public
+
+- **Developer (of Ooni)**
+
+    Those building OONIB and the core client for OONIprobe
+
+- **Name Server operator**
+
+    The principal that maintains and operates the name server that links the OONI client to a server hosting OONIB
+
+- **Bystanders**
+
+    Anyone else who could be harmed or impacted
+
+
 ## To Do
 
 - [ ] @nathan-at-least Transcribe the use cases, roles, and potential threats from other docs.
 - [ ] @nathan-at-least Make github issue tickets for the tasks in this document (pending team acceptance).
 - [ ] @nathan-at-least Solicit feedback on this doc.
 - [ ] @nathan-at-least Continue with the process.
+
