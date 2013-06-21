@@ -13,6 +13,10 @@ We're developing a threat model following this process:
 1. [ ] Simplify use cases as much as possible, referring to the roles involved at each step, and what assumptions are relied upon.
 1. [ ] Provide an architectural overview, showing the justification for each component or implementation detail in terms of the prerequisite role reliances.  One component may rely on some properties of another due to the reliance of one or more roles.
 
+The end result is a document which everyone can refer to when considering threats.  The focus on reliance helps clarify reasoning about potential attacks: Simply pick one or more relied upon assumptions, then determine how to violate them with the current architecture or implementation.
+
+This will always be incomplete, so there's an ongoing process of improving this document.  New roles, use cases, reliance assumptions, or threats may pop up.  Any time an issue isn't captured here, we augment the document and proceed through the process again for the new change.
+
 ## To Do
 
 - [ ] @nathan-at-least Transcribe the use cases, roles, and potential threats from other docs.
