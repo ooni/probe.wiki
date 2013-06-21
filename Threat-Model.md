@@ -2,7 +2,25 @@
 
 This is a work in progress. Please help improve this document if you notice unaddressed relevant security aspects.
 
-## Process
+## Overview
+
+### Goals
+
+The three primary goals of this document are:
+
+1. To define which assumptions different users of Ooni can justifiably rely upon, depending on their particular roles, use cases, and risk tolerances;
+2. For the Ooni developers and operators to decide which of these reliance relationships are technical goals for Ooni through its development; and
+3. To reason about security issues such as evaluating a potential vulnerability, either post-hoc or in an anticipatory manner.
+
+### Scope
+
+Given the goals above, we should emphasize a few things about the scope of this document:
+
+It will necessarily include use cases, roles, or relied upon security properties which *are not* current goals for Ooni.  We want to ensure we *first* have a clear description, and *then* decide whether or not to adopt a goal for the next Ooni release.  Conflating definition and acceptance is a common source of confusion.
+
+Also, this document will not contain vulnerability details.  Instead, vulnerability descriptions should refer to this document and should either be confidentially disclosed to the developers or entered into issue tracking when the risk is low.
+
+### Process
 
 We're developing a threat model following this process:
 
