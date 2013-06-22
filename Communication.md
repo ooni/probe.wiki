@@ -22,3 +22,10 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * email, calendar, hangouts: <meredithrachel@google.com>
 * github: [meredithmeredith](https://github.com/meredithmeredith)
 
+###Isis Agora Lovecruft ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
+* email: <isis@torproject.org>
+* GPG fingerprint: 0A6A 58A1 4B59 46AB DE18  E207 A3AD B67A 2CDB 8B35
+* [GPG/OTR keys](https://blog.patternsinthevoid.net/isis.txt)
+* Github: [isislovecruft](https://github.com/isislovecruft)
+* [Personal Git Mirror](https://code.patternsinthevoid.net) (contains *all of the things* that I have locally, whereas github only has things I am actively working on)
+* Google Hangouts: <isisgrimalkin@gmail.com>
