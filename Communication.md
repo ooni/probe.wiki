@@ -36,3 +36,9 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * GPG fingerprint: 228F AD20 3DE9 AE7D 84E2  5265 CF9A 6F91 4193 A197
 * calendar, hangouts: <ioerror@gmail.com>
 * github: [ioerror](https://www.github.com/ioerror)
+
+
+###Aaron Gibson
+* email: <aagbsn@torproject.org>
+* github: [aagbsn](https://github.com/aagbsn)
+* hangouts: <aagbsn@extc.org>
