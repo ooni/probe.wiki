@@ -38,7 +38,7 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * github: [ioerror](https://www.github.com/ioerror)
 
 
-###Aaron Gibson
+###Aaron Gibson  ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
 * email: <aagbsn@torproject.org>
 * github: [aagbsn](https://github.com/aagbsn)
 * hangouts: <aagbsn@extc.org>
