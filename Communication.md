@@ -29,3 +29,10 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * Github: [isislovecruft](https://github.com/isislovecruft)
 * [Personal Git Mirror](https://code.patternsinthevoid.net) (contains *all of the things* that I have locally, whereas github only has things I am actively working on)
 * Google Hangouts: <isisgrimalkin@gmail.com>
+
+
+###Jacob Appelbaum  ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
+* email: <jacob@appelbaum.net>
+* GPG fingerprint: 228F AD20 3DE9 AE7D 84E2  5265 CF9A 6F91 4193 A197
+* calendar, hangouts: <ioerror@gmail.com>
+* github: [ioerror](https://www.github.com/ioerror)
