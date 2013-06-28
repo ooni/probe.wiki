@@ -79,10 +79,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |:-------|:--------------:|:----------------:|:-------:|:------:|:---------:|:---------:|:------------------:|:---------:|
 | Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) | ✓ [¹](Threat-Model#Note-1) |   | ✓ | ✓ | ✓ - if held liable for inaccurate data |   |   |   |
 
-### Note 1
-
-This is an experiment with footnote links.
-
 **
 **Note: ** This is a brainstorm: the categorization is far from perfect, and there may be missing categories of threats.
 
@@ -275,3 +271,9 @@ This is an experiment with footnote links.
 - ☐ Ask MLab about “data publisher” liability as distinct from “data analyst” in the case of false data.  (Put this off until later.)
 - ☐ Make the terminology consist “client” versus “probe”, “nameserver” versus “mlab-ns”, etc...
 
+
+
+
+### Note 1
+
+This is an experiment with footnote links.
