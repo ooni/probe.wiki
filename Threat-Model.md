@@ -77,7 +77,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 | Threat | Probe operator | Backend operator | Analyst | Reader | Publisher | Developer | `mlab-ns` Operator | Bystander |
 |:-------|:--------------:|:----------------:|:-------:|:------:|:---------:|:---------:|:------------------:|:---------:|
-| Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) | ✓ [¹](Threat-Model#Note-1) |   | ✓ | ✓ | ✓ - if held liable for inaccurate data |   |   |   |
+| Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.) | ✓ [¹](Threat-Model#note-1) |   | ✓ | ✓ | ✓ - if held liable for inaccurate data |   |   |   |
 
 **
 **Note: ** This is a brainstorm: the categorization is far from perfect, and there may be missing categories of threats.
