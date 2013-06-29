@@ -641,24 +641,14 @@ The Backend Operator is be affected if they are liable for improperly sanitizing
  |
 -->
 
+Exceptional considerations:
+
+<a id="footnote10">
+The Analyst is affected if liable for explosing Probe network infrastructure.
+</a>
+
 <a id="footnote1">
 The Analyst or Publisher is affected if held liable for inaccurate data.
-</a>
-
-<a id="footnote2">
-The Publisher is affected if held liable for maliciously false data.
-</a>
-
-<a id="footnote3">
-The Publisher is affected if held liable for maliciously incomplete data.
-</a>
-
-<a id="footnote4">
-The Bystander is affected if the different behaviour is not limited to the probe.
-</a>
-
-<a id="footnote5">
-This case suggests Developers or Publishers need clearer public explanations of net tests.
 </a>
 
 <a id="footnote6">
@@ -669,30 +659,41 @@ The Analyst may be affected if data synthesis causes personal information to be 
 The Backend Operator is be affected if they are liable for improperly sanitizing data.
 </a>
 
-<a id="footnote8">
-The Developer is be affected if liable for improperly documenting Probe Operator exposure.
+<a id="footnote12">
+The Backend Operator or the Bystander may be affected if the target of network abuse.
+</a>
+
+<a id="footnote4">
+The Bystander is affected if the different behaviour is not limited to the probe.
 </a>
 
 <a id="footnote9">
 The Bystander is be affected if a censor misidentifies them as a Probe Operator.
 </a>
 
-<a id="footnote10">
-The Analyst is affected if liable for explosing Probe network infrastructure.
+<a id="footnote13">
+The Bystander may be affected if using a DOS'd service.
+</a>
+
+<a id="footnote8">
+The Developer is be affected if liable for improperly documenting Probe Operator exposure.
+</a>
+
+<a id="footnote5">
+This case suggests Developers or Publishers need clearer public explanations of net tests.
 </a>
 
 <a id="footnote11">
 The Publisher or Analyst may be affected if report findings contain "illegal data" in various jurisdictions.
 </a>
 
-<a id="footnote12">
-The Backend Operator or the Bystander may be affected if the target of network abuse.
+<a id="footnote2">
+The Publisher is affected if held liable for maliciously false data.
 </a>
 
-<a id="footnote13">
-The Bystander may be affected if using a DOS'd service.
+<a id="footnote3">
+The Publisher is affected if held liable for maliciously incomplete data.
 </a>
-
 
 
 ## To Do
