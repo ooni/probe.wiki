@@ -110,6 +110,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Publisher (if held liable for inaccurate data)
 ✓ | Reader
           * Reader
+||
 -->
 
 <!--
@@ -121,16 +122,17 @@ This will always be incomplete, so there's an ongoing process of improving this 
 <!--
 |
 ✓ | Analyst
+          * Analyst
 ✓ | Backend Operator
 ✓ | Bystander
 ✓ | Developer
 ✓ | `mlab-ns` Operator
 ✓ | Probe Operator
 ✓ | Publisher
-✓ | Reader
-          * Analyst
-          * Reader
           * Publisher (if held liable for maliciously false data)
+✓ | Reader
+          * Reader
+||
 -->
 
 <!--
@@ -148,6 +150,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -169,6 +172,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -190,6 +194,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -212,6 +217,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -236,6 +242,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -259,6 +266,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -282,6 +290,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -304,6 +313,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -327,6 +337,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -349,6 +360,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -371,6 +383,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -397,6 +410,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -416,6 +430,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -435,6 +450,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -454,6 +470,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -474,6 +491,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -495,6 +513,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -516,6 +535,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -537,6 +557,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -558,6 +579,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -583,6 +605,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -604,6 +627,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -626,6 +650,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
@@ -645,6 +670,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Probe Operator
 ✓ | Publisher
 ✓ | Reader
+||
 -->
 
 <!--
