@@ -71,16 +71,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 ## Threats
 
-|
-✓ | Analyst
-✓ | Backend Operator
-✓ | Bystander
-✓ | Developer
-✓ | `mlab-ns` Operator
-✓ | Probe Operator
-✓ | Publisher
-✓ | Reader
-
 | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader | Threat |
 |:-------:|:-------:--------:|:---------:|:---------:|:`-------`:--------:|:-----:--------:|:---------:|:------:|:------ |
 
@@ -92,10 +82,10 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst
-✓ | Backend Operator
-✓ | Bystander
-✓ | Developer
-✓ | `mlab-ns` Operator
+  | Backend Operator
+  | Bystander
+  | Developer
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe operator
 ✓ | Publisher
@@ -117,11 +107,11 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst
-✓ | Backend Operator
-✓ | Bystander
-✓ | Developer
-✓ | `mlab-ns` Operator
-✓ | Probe Operator
+  | Backend Operator
+  | Bystander
+  | Developer
+  | `mlab-ns` Operator
+  | Probe Operator
 ✓ | Publisher
           * Publisher (if held liable for maliciously false data)
 ✓ | Reader
@@ -137,10 +127,10 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst
-✓ | Backend Operator
-✓ | Bystander
-✓ | Developer
-✓ | `mlab-ns` Operator
+  | Backend Operator
+  | Bystander
+  | Developer
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe operator
 ✓ | Publisher
@@ -157,11 +147,11 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst
-✓ | Backend Operator
-✓ | Bystander
-✓ | Developer
-✓ | `mlab-ns` Operator
-✓ | Probe Operator
+  | Backend Operator
+  | Bystander
+  | Developer
+  | `mlab-ns` Operator
+  | Probe Operator
 ✓ | Publisher
           * Publisher (if held liable for maliciously incomplete data)
 ✓ | Reader
@@ -176,11 +166,11 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst
-✓ | Backend Operator
+  | Backend Operator
 ✓ | Bystander
           * Bystanders (if the different behaviour is not limited to the probe)
-✓ | Developer
-✓ | `mlab-ns` Operator
+  | Developer
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe operator
 ✓ | Publisher
@@ -198,11 +188,11 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst
-✓ | Backend Operator
-✓ | Bystander
+  | Backend Operator
+  | Bystander
 ✓ | Developer
           * Developer (they should have documented the limitations more clearly)
-✓ | `mlab-ns` Operator
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe operator
 ✓ | Publisher
@@ -225,7 +215,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Bystanders (if the network operator misidentifies the probe user)
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
 ✓ | Publisher
@@ -249,7 +239,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Bystanders (if the network operator misidentifies the probe user)
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
 ✓ | Publisher
@@ -272,10 +262,10 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Developer
           * Developer (if held liable)
 ✓ | `mlab-ns` Operator
-✓ | Probe Operator
+  | Probe Operator
 ✓ | Publisher
           * Publisher
-✓ | Reader
+  | Reader
 |
       * Exposing the fact that someone has run a Ooni backend. (See also below, about the threat of something other than stored data exposing the fact that someone has run an Ooni backend.)
  |
@@ -292,7 +282,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Bystanders
 ✓ | Developer
           * Developer
-✓ | `mlab-ns` Operator
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
 ✓ | Publisher
@@ -314,11 +304,11 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Bystanders (users and operators of that infrastructure)
 ✓ | Developer
           * Developer
-✓ | `mlab-ns` Operator
-✓ | Probe Operator
+  | `mlab-ns` Operator
+  | Probe Operator
 ✓ | Publisher
           * Publisher
-✓ | Reader
+  | Reader
 |
       * Of infrastructure on the traffic paths of the probe (exposing greater attack surface)
  |
@@ -331,11 +321,11 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Analyst (if considered liable for "sanitizing" data)
 ✓ | Backend Operator
           * Backend operator (if considered liable for "sanitizing" data)
-✓ | Bystander
+  | Bystander
 ✓ | Developer
           * Developer (if considered liable for "sanitizing" data)
-✓ | `mlab-ns` Operator
-✓ | Probe Operator
+  | `mlab-ns` Operator
+  | Probe Operator
 ✓ | Publisher
           * Publisher (if considered liable for "sanitizing" data)
 ✓ | Reader
@@ -352,9 +342,9 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Analyst
 ✓ | Backend Operator
           * Backend operator
-✓ | Bystander
-✓ | Developer
-✓ | `mlab-ns` Operator
+  | Bystander
+  | Developer
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
 ✓ | Publisher
@@ -369,16 +359,16 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
+  | Analyst
 ✓ | Backend Operator
           * Backend operator
-✓ | Bystander
+  | Bystander
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
-✓ | Probe Operator
-✓ | Publisher
-✓ | Reader
+  | `mlab-ns` Operator
+  | Probe Operator
+  | Publisher
+  | Reader
 |
 
 **Attacks/vulnerabilities**
@@ -391,16 +381,16 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
-✓ | Backend Operator
-✓ | Bystander
+  | Analyst
+  | Backend Operator
+  | Bystander
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
-✓ | Publisher
-✓ | Reader
+  | Publisher
+  | Reader
 |
     * Other resources on the site running Ooni-probe
  |
@@ -409,16 +399,16 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
-✓ | Backend Operator
-✓ | Bystander
+  | Analyst
+  | Backend Operator
+  | Bystander
 ✓ | Developer
           * Developer (if held liable)
 ✓ | `mlab-ns` Operator
           * Nameserver operator
 ✓ | Probe Operator
-✓ | Publisher
-✓ | Reader
+  | Publisher
+  | Reader
 |
     * MLab nameserver (distinct from DNS)
  |
@@ -427,7 +417,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
+  | Analyst
 ✓ | Backend Operator
           * Backend operator
 ✓ | Bystander
@@ -435,9 +425,9 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Developer
           * Developer (if held liable)
 ✓ | `mlab-ns` Operator
-✓ | Probe Operator
-✓ | Publisher
-✓ | Reader
+  | Probe Operator
+  | Publisher
+  | Reader
 |
     * Other infrastructure abuse (bounce attack using a test helper)
  |
@@ -446,16 +436,16 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
-✓ | Backend Operator
+  | Analyst
+  | Backend Operator
 ✓ | Bystander
           * Bystanders (targets of the abuse)
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
-✓ | Publisher
+  | Publisher
 ✓ | Reader
 |
     * Other infrastructure abuse (bounce attack using Ooni-probe, e.g. via malicious input)
@@ -465,18 +455,18 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
+  | Analyst
 ✓ | Backend Operator
           * Backend operator
-✓ | Bystander
+  | Bystander
 ✓ | Developer
           * Developer (if held liable)
 ✓ | `mlab-ns` Operator
           * Name server operator
 ✓ | Probe Operator
           * Probe user
-✓ | Publisher
-✓ | Reader
+  | Publisher
+  | Reader
 |
   * DoS
     * Of Ooni client, of Ooni backend server, of MLab name server
@@ -486,7 +476,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
+  | Analyst
 ✓ | Backend Operator
           * Backend operator
 ✓ | Bystander
@@ -494,10 +484,10 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Bystanders that are subject to DoS
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
-✓ | Probe Operator
-✓ | Publisher
-✓ | Reader
+  | `mlab-ns` Operator
+  | Probe Operator
+  | Publisher
+  | Reader
 |
     * An attacker uses an Ooni backend to DoS others
  |
@@ -506,18 +496,18 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
+  | Analyst
 ✓ | Backend Operator
           * Bystanders that are subject to DoS
           * Bystanders using the DoS'd resources
-✓ | Bystander
+  | Bystander
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe operator
-✓ | Publisher
-✓ | Reader
+  | Publisher
+  | Reader
 |
     * An attacker uses an Ooni client to DoS others, e.g. via malicious input
  |
@@ -535,7 +525,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Bystanders that are subject to DoS
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user (may be subject to retribution)
 ✓ | Publisher
@@ -551,12 +541,12 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst
-✓ | Backend Operator
-✓ | Bystander
+  | Backend Operator
+  | Bystander
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
-✓ | Probe Operator
+  | `mlab-ns` Operator
+  | Probe Operator
 ✓ | Publisher
           * Publisher
 ✓ | Reader
@@ -571,15 +561,15 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst
-✓ | Backend Operator
-✓ | Bystander
+  | Backend Operator
+  | Bystander
 ✓ | Developer
           * Developer (if held liable)
 ✓ | `mlab-ns` Operator
           * Name server operator
 ✓ | Probe Operator
           * Probe user
-✓ | Publisher
+  | Publisher
 ✓ | Reader
           * Reader
 |
@@ -590,16 +580,16 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
-✓ | Backend Operator
-✓ | Bystander
+  | Analyst
+  | Backend Operator
+  | Bystander
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
+  | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
-✓ | Publisher
-✓ | Reader
+  | Publisher
+  | Reader
 |
   * The fact that the user is using Ooni probe could be revealed to an attacker, via "out of report" data, such as router logs, http proxy logs, etc... (See also above for the threat that stored report data could reveal that a user uses Ooni probe.)
  |
@@ -608,16 +598,16 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 <!--
 |
-✓ | Analyst
+  | Analyst
 ✓ | Backend Operator
           * Backend user
-✓ | Bystander
+  | Bystander
 ✓ | Developer
           * Developer (if held liable)
-✓ | `mlab-ns` Operator
-✓ | Probe Operator
-✓ | Publisher
-✓ | Reader
+  | `mlab-ns` Operator
+  | Probe Operator
+  | Publisher
+  | Reader
 |
   * The fact that the user is running an Ooni backend could be revealed to an attacker, via "out of report" data, such as router logs, http proxy logs, etc... (See also above for the threat that stored report data could reveal that a user runs an Ooni backend.)
  |
