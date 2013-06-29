@@ -90,6 +90,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Probe operator
 ✓ | Publisher
           * Publisher (if held liable for inaccurate data)
+#footnote1
 ✓ | Reader
           * Reader
 |
@@ -114,6 +115,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
   | Probe Operator
 ✓ | Publisher
           * Publisher (if held liable for maliciously false data)
+#footnote2
 ✓ | Reader
           * Reader
 |
@@ -135,6 +137,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Probe operator
 ✓ | Publisher
           * Publisher (if held liable for maliciously false data)
+#footnote2
 ✓ | Reader
           * Reader
 |
@@ -154,6 +157,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
   | Probe Operator
 ✓ | Publisher
           * Publisher (if held liable for maliciously incomplete data)
+#footnote3
 ✓ | Reader
           * Reader
 |
@@ -169,12 +173,14 @@ This will always be incomplete, so there's an ongoing process of improving this 
   | Backend Operator
 ✓ | Bystander
           * Bystanders (if the different behaviour is not limited to the probe)
+#footnote4
   | Developer
   | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe operator
 ✓ | Publisher
           * Publisher (if held liable for maliciously false data)
+#footnote2
 ✓ | Reader
           * Reader
 |
@@ -191,12 +197,14 @@ This will always be incomplete, so there's an ongoing process of improving this 
   | Backend Operator
   | Bystander
 ✓ | Developer
-          * Developer (they should have documented the limitations more clearly)
+          e e * Developer (they should have documented the limitations more clearly)
+<a id="footnote5">
   | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe operator
 ✓ | Publisher
           * Publisher (if held liable - unlikely?)
+<a id="footnote5">
 ✓ | Reader
           * Reader
 |
@@ -209,12 +217,15 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst? (if data synthesis causes personal information to be more exposed, maybe)
+<a id="footnote6">
 ✓ | Backend Operator
           * Backend operator (assuming liability in "sanitizing" data, potentially)
+<a id="footnote7">
 ✓ | Bystander
           * Bystanders (if the network operator misidentifies the probe user)
 ✓ | Developer
           * Developer (if held liable)
+<a id="footnote8">
   | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
@@ -232,13 +243,16 @@ This will always be incomplete, so there's an ongoing process of improving this 
 <!--
 |
 ✓ | Analyst
-          * Analyst? (if data synthesis causes the fact that they have used Ooni to be more exposed, maybe)
+          * Analyst
 ✓ | Backend Operator
           * Backend operator (assuming liability in "sanitizing" data, potentially)
+<a id="footnote7">
 ✓ | Bystander
           * Bystanders (if the network operator misidentifies the probe user)
+<a id="footnote9">
 ✓ | Developer
           * Developer (if held liable)
+<a id="footnote5">
   | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
@@ -254,13 +268,15 @@ This will always be incomplete, so there's an ongoing process of improving this 
 <!--
 |
 ✓ | Analyst
-          * Analyst? (if data synthesis causes the fact that they have used Ooni to be more exposed, mayb
+          * Analyst
 ✓ | Backend Operator
           * Backend operator
 ✓ | Bystander
           * Bystanders (if the network operator misidentifies the probe user)
+<a id="footnote9">
 ✓ | Developer
           * Developer (if held liable)
+<a id="footnote5">
 ✓ | `mlab-ns` Operator
   | Probe Operator
 ✓ | Publisher
@@ -276,8 +292,10 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst (if held liable for privacy-compromising data)
+<a id="footnote6">
 ✓ | Backend Operator
           * Backend operator (assuming liability in "sanitizing" data, potential)
+The Backend Operator is be affected if they are liable for improperly sanitizing data.
 ✓ | Bystander
           * Bystanders
 ✓ | Developer
@@ -298,10 +316,13 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst (potentially, issue of liability)
+<a id="footnote10">
 ✓ | Backend Operator
           * Backend operator (assuming liability in "sanitizing" data, potential)
+<a id="footnote7">
 ✓ | Bystander
           * Bystanders (users and operators of that infrastructure)
+<a id="footnote9">
 ✓ | Developer
           * Developer
   | `mlab-ns` Operator
@@ -321,13 +342,15 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Analyst (if considered liable for "sanitizing" data)
 ✓ | Backend Operator
           * Backend operator (if considered liable for "sanitizing" data)
+<a id="footnote7">
   | Bystander
 ✓ | Developer
-          * Developer (if considered liable for "sanitizing" data)
+          * Developer
   | `mlab-ns` Operator
   | Probe Operator
 ✓ | Publisher
           * Publisher (if considered liable for "sanitizing" data)
+<a id="footnote11">
 ✓ | Reader
           * Reader
 |
@@ -364,15 +387,13 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Backend operator
   | Bystander
 ✓ | Developer
-          * Developer (if held liable)
+          * Developer
   | `mlab-ns` Operator
   | Probe Operator
   | Publisher
   | Reader
 |
-
 **Attacks/vulnerabilities**
-
   * OONI could make non-OONI assets vulnerable
     * Other resources on the site running Ooni backend
  |
@@ -385,7 +406,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
   | Backend Operator
   | Bystander
 ✓ | Developer
-          * Developer (if held liable)
+          * Developer
   | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
@@ -403,7 +424,7 @@ This will always be incomplete, so there's an ongoing process of improving this 
   | Backend Operator
   | Bystander
 ✓ | Developer
-          * Developer (if held liable)
+          * Developer
 ✓ | `mlab-ns` Operator
           * Nameserver operator
 ✓ | Probe Operator
@@ -422,8 +443,9 @@ This will always be incomplete, so there's an ongoing process of improving this 
           * Backend operator
 ✓ | Bystander
           * Bystanders (targets of the abuse)
+<a id="footnote12">
 ✓ | Developer
-          * Developer (if held liable)
+          * Developer
 ✓ | `mlab-ns` Operator
   | Probe Operator
   | Publisher
@@ -440,8 +462,9 @@ This will always be incomplete, so there's an ongoing process of improving this 
   | Backend Operator
 ✓ | Bystander
           * Bystanders (targets of the abuse)
+<a id="footnote12">
 ✓ | Developer
-          * Developer (if held liable)
+          * Developer
   | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe user
@@ -459,8 +482,9 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Backend Operator
           * Backend operator
   | Bystander
+<a id="footnote12">
 ✓ | Developer
-          * Developer (if held liable)
+          * Developer
 ✓ | `mlab-ns` Operator
           * Name server operator
 ✓ | Probe Operator
@@ -480,8 +504,10 @@ This will always be incomplete, so there's an ongoing process of improving this 
 ✓ | Backend Operator
           * Backend operator
 ✓ | Bystander
-          * Bystanders using the DoS'd resources
+<a id="footnote12">
           * Bystanders that are subject to DoS
+<a id="footnote13">
+          * Bystanders using the DoS'd resources
 ✓ | Developer
           * Developer (if held liable)
   | `mlab-ns` Operator
@@ -498,11 +524,10 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
   | Analyst
 ✓ | Backend Operator
-          * Bystanders that are subject to DoS
-          * Bystanders using the DoS'd resources
+<a id="footnote12">
   | Bystander
 ✓ | Developer
-          * Developer (if held liable)
+          * Developer
   | `mlab-ns` Operator
 ✓ | Probe Operator
           * Probe operator
@@ -518,16 +543,19 @@ This will always be incomplete, so there's an ongoing process of improving this 
 |
 ✓ | Analyst
           * Analyst (may affect validity of results)
+<a id="footnote1">
 ✓ | Backend Operator
           * Backend operator
 ✓ | Bystander
-          * Bystanders using the DoS'd resources
+<a id="footnote12">
           * Bystanders that are subject to DoS
+<a id="footnote13">
+          * Bystanders using the DoS'd resources
 ✓ | Developer
           * Developer (if held liable)
   | `mlab-ns` Operator
 ✓ | Probe Operator
-          * Probe user (may be subject to retribution)
+          * Probe user
 ✓ | Publisher
           * Publisher
 ✓ | Reader
@@ -613,9 +641,57 @@ This will always be incomplete, so there's an ongoing process of improving this 
  |
 -->
 
+<a id="footnote1">
+The Analyst or Publisher is affected if held liable for inaccurate data.
+</a>
 
+<a id="footnote2">
+The Publisher is affected if held liable for maliciously false data.
+</a>
 
+<a id="footnote3">
+The Publisher is affected if held liable for maliciously incomplete data.
+</a>
 
+<a id="footnote4">
+The Bystander is affected if the different behaviour is not limited to the probe.
+</a>
+
+<a id="footnote5">
+This case suggests Developers or Publishers need clearer public explanations of net tests.
+</a>
+
+<a id="footnote6">
+The Analyst may be affected if data synthesis causes personal information to be more exposed.
+</a>
+
+<a id="footnote7">
+The Backend Operator is be affected if they are liable for improperly sanitizing data.
+</a>
+
+<a id="footnote8">
+The Developer is be affected if liable for improperly documenting Probe Operator exposure.
+</a>
+
+<a id="footnote9">
+The Bystander is be affected if a censor misidentifies them as a Probe Operator.
+</a>
+
+<a id="footnote10">
+The Analyst is affected if liable for explosing Probe network infrastructure.
+</a>
+
+<a id="footnote11">
+The Publisher or Analyst may be affected if report findings contain "illegal data" in various jurisdictions.
+</a>
+
+<a id="footnote12">
+The Backend Operator or the Bystander may be affected if the target of network abuse.
+</a>
+
+<a id="footnote13">
+The Bystander may be affected if using a DOS'd service.
+</a>
 
 
 
