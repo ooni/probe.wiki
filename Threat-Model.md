@@ -95,7 +95,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
   * Accidentally false report data (incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.)
     * Data is present but incorrect
     * Accidental deletion or loss of data
-        * **Impacted:**
 -->
 |
 ✓ | Analyst
@@ -114,7 +113,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -136,7 +134,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -158,7 +155,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -179,7 +175,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -203,7 +198,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -226,7 +220,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -252,7 +245,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -276,7 +268,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -299,7 +290,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -323,7 +313,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted: **
 -->
 
 <!--
@@ -346,7 +335,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -369,7 +357,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -392,7 +379,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -416,7 +402,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -436,7 +421,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -456,7 +440,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -477,7 +460,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -498,7 +480,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -521,7 +502,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -543,7 +523,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -565,7 +544,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -591,7 +569,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted: **
 -->
 
 <!--
@@ -613,7 +590,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted:**
 -->
 
 <!--
@@ -636,7 +612,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted: **
 -->
 
 <!--
@@ -656,7 +631,6 @@ This will always be incomplete, so there's an ongoing process of improving this 
 -->
 
 <!--
-        * **Impacted: **
 -->
 
 <!--
