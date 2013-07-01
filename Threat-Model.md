@@ -132,9 +132,10 @@ Exceptional considerations:
 
 ## To Do
 
-- ☐ @nathan-at-least - Transcribe the use cases, roles, and potential threats from other docs.
-- ☐ @nathan-at-least - Reformat as a table.
-- ☐ @nathan-at-least - Make github issue tickets for the tasks in this document (pending team acceptance).
+
+- ☑ @nathan-at-least - Transcribe the use cases, roles, and potential threats from other docs.
+- ☑ @nathan-at-least - Reformat as a table.
+- ☒ @nathan-at-least - ~~Make github issue tickets for the tasks in this document (pending team acceptance).~~
 - ☐ @nathan-at-least - Solicit feedback on this doc.
 - ☐ @nathan-at-least - Continue with the process.
 - ☐ Ask MLab about “data publisher” liability as distinct from “data analyst” in the case of false data.  (Put this off until later.)
