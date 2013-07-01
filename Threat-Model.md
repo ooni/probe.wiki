@@ -140,9 +140,3 @@ Exceptional considerations:
 - ☐ Ask MLab about “data publisher” liability as distinct from “data analyst” in the case of false data.  (Put this off until later.)
 - ☐ Make the terminology consist “client” versus “probe”, “nameserver” versus “mlab-ns”, etc...
 
-
-
-
-### Note 1
-
-This is an experiment with footnote links.
