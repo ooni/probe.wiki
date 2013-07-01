@@ -103,55 +103,55 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 Exceptional considerations:
 
-[a](Threat-Model#impact-a)
+<a id="Impact-a">
 The Analyst is affected if liable for explosing Probe network infrastructure.
 </a>
 
-[b](Threat-Model#impact-b)
+<a id="Impact-b">
 The Analyst or Publisher is affected if held liable for inaccurate data.
 </a>
 
-[c](Threat-Model#impact-c)
+<a id="Impact-c">
 The Analyst may be affected if data synthesis causes personal information to be more exposed.
 </a>
 
-[d](Threat-Model#impact-d)
+<a id="Impact-d">
 The Backend Operator is be affected if they are liable for improperly sanitizing data.
 </a>
 
-[e](Threat-Model#impact-e)
+<a id="Impact-e">
 The Backend Operator or the Bystander may be affected if the target of network abuse.
 </a>
 
-[f](Threat-Model#impact-f)
+<a id="Impact-f">
 The Bystander is affected if the different behaviour is not limited to the probe.
 </a>
 
-[g](Threat-Model#impact-g)
+<a id="Impact-g">
 The Bystander is be affected if a censor misidentifies them as a Probe Operator.
 </a>
 
-[h](Threat-Model#impact-h)
+<a id="Impact-h">
 The Bystander may be affected if using a DOS'd service.
 </a>
 
-[i](Threat-Model#impact-i)
+<a id="Impact-i">
 The Developer is be affected if liable for improperly documenting Probe Operator exposure.
 </a>
 
-[j](Threat-Model#impact-j)
+<a id="Impact-j">
 This case suggests Developers or Publishers need clearer public explanations of net tests.
 </a>
 
-[k](Threat-Model#impact-k)
+<a id="Impact-k">
 The Publisher or Analyst may be affected if report findings contain "illegal data" in various jurisdictions.
 </a>
 
-[l](Threat-Model#impact-l)
+<a id="Impact-l">
 The Publisher is affected if held liable for maliciously false data.
 </a>
 
-[m](Threat-Model#impact-m)
+<a id="Impact-m">
 The Publisher is affected if held liable for maliciously incomplete data.
 </a>
 
