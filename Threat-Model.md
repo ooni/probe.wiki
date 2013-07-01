@@ -103,57 +103,31 @@ This will always be incomplete, so there's an ongoing process of improving this 
 
 Exceptional considerations:
 
-<a id="impact-a">
-The Analyst is affected if liable for explosing Probe network infrastructure.
-</a>
+<a id="impact-a">a.</a> The Analyst is affected if liable for explosing Probe network infrastructure.
 
-<a id="impact-b">
-The Analyst or Publisher is affected if held liable for inaccurate data.
-</a>
+<a id="impact-b">b.</a> The Analyst or Publisher is affected if held liable for inaccurate data.
 
-<a id="impact-c">
-The Analyst may be affected if data synthesis causes personal information to be more exposed.
-</a>
+<a id="impact-c">c.</a> The Analyst may be affected if data synthesis causes personal information to be more exposed.
 
-<a id="impact-d">
-The Backend Operator is be affected if they are liable for improperly sanitizing data.
-</a>
+<a id="impact-d">d.</a> The Backend Operator is be affected if they are liable for improperly sanitizing data.
 
-<a id="impact-e">
-The Backend Operator or the Bystander may be affected if the target of network abuse.
-</a>
+<a id="impact-e">e.</a> The Backend Operator or the Bystander may be affected if the target of network abuse.
 
-<a id="impact-f">
-The Bystander is affected if the different behaviour is not limited to the probe.
-</a>
+<a id="impact-f">f.</a> The Bystander is affected if the different behaviour is not limited to the probe.
 
-<a id="impact-g">
-The Bystander is be affected if a censor misidentifies them as a Probe Operator.
-</a>
+<a id="impact-g">g.</a> The Bystander is be affected if a censor misidentifies them as a Probe Operator.
 
-<a id="impact-h">
-The Bystander may be affected if using a DOS'd service.
-</a>
+<a id="impact-h">h.</a> The Bystander may be affected if using a DOS'd service.
 
-<a id="impact-i">
-The Developer is be affected if liable for improperly documenting Probe Operator exposure.
-</a>
+<a id="impact-i">i.</a> The Developer is be affected if liable for improperly documenting Probe Operator exposure.
 
-<a id="impact-j">
-This case suggests Developers or Publishers need clearer public explanations of net tests.
-</a>
+<a id="impact-j">j.</a> This case suggests Developers or Publishers need clearer public explanations of net tests.
 
-<a id="impact-k">
-The Publisher or Analyst may be affected if report findings contain "illegal data" in various jurisdictions.
-</a>
+<a id="impact-k">k.</a> The Publisher or Analyst may be affected if report findings contain "illegal data" in various jurisdictions.
 
-<a id="impact-l">
-The Publisher is affected if held liable for maliciously false data.
-</a>
+<a id="impact-l">l.</a> The Publisher is affected if held liable for maliciously false data.
 
-<a id="impact-m">
-The Publisher is affected if held liable for maliciously incomplete data.
-</a>
+<a id="impact-m">m.</a> The Publisher is affected if held liable for maliciously incomplete data.
 
 
 ## To Do
