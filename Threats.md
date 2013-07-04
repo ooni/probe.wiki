@@ -7,7 +7,7 @@ This document outlines hypothetical security risks for Ooni's associated [[Roles
 Security vulnerabilities do not go here!  They should be tracked as [issue tickets](https://github.com/TheTorProject/ooni-probe/issues?state=open) or if they are sensitive, please contact the developers confidentially (see [TODO](#TODO) below).
 
 
-## Impact
+## Impacts
 
 This table contains a brainstorm of potential threats along with which roles are impacted.  If the impact is not obvious, the [footnotes](#footnotes) below spell out special cases.
 
@@ -43,7 +43,7 @@ This table contains a brainstorm of potential threats along with which roles are
 
 ### Footnotes
 
-These
+These are potential exceptions or edgecases in the impacts above.
 
 <a id="impact-a">a.</a> The Analyst is affected if liable for explosing Probe network infrastructure.
 
@@ -74,7 +74,6 @@ These
 
 ## TODO
 
-- ☐ @nathan-at-least - Get the 
 - ☐ Ask MLab about “data publisher” liability as distinct from “data analyst” in the case of false data.  (Put this off until later.)
 - ☐ Make the terminology consist “client” versus “probe”, “nameserver” versus “mlab-ns”, etc...
 
