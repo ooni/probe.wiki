@@ -74,6 +74,7 @@ These are potential exceptions or edgecases in the impacts above.
 
 ## TODO
 
+- ☐ Put confidential developer contact information next to any reference to confidential disclosure.
 - ☐ Ask MLab about “data publisher” liability as distinct from “data analyst” in the case of false data.  (Put this off until later.)
 - ☐ Make the terminology consist “client” versus “probe”, “nameserver” versus “mlab-ns”, etc...
 
