@@ -12,7 +12,7 @@ Roles are abstract, and do not refer to individuals or organizations.  A particu
 
 ## Role Definitions
 
-This section defines roles and has details about what features and security properties each role relies on.
+This section defines roles and has details about what features and security properties each role relies on.  (*Note:* Feature and security property reliance is not complete; see [TODO](#TODO).)
 
 ### Probe operator
 
@@ -47,7 +47,7 @@ The principal that maintains and operates the `mlab-ns` service that links the O
 Anyone else who could be harmed or impacted by Ooni's existence.
 
 
-## To Do
+## TODO
 
 - ☐ @nathan-at-least - Add features and security reliance properties to each role.
 
