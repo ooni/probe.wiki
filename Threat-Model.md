@@ -1,6 +1,6 @@
 # Threat Model
 
-The Thread Model is always a work in progress. Please help improve this document if you notice unaddressed relevant security aspects.
+The Threat Model is always a work in progress. Please help improve this document if you notice unaddressed relevant security aspects.
 
 This page is an overview defining the goals and process.  See also:
 
