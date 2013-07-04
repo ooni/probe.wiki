@@ -12,7 +12,7 @@ Roles are abstract, and do not refer to individuals or organizations.  A particu
 
 ## Role Definitions
 
-This section defines roles and has details about what features and security properties each role relies on.  (*Note:* Feature and security property reliance is not complete; see [TODO](Roles#TODO).)
+This section defines roles and has details about what features and security properties each role relies on.  (*Note:* Feature and security property reliance is not complete; see [TODO](Roles#todo).)
 
 ### Probe operator
 
