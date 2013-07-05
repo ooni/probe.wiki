@@ -14,25 +14,17 @@ Roles are abstract, and do not refer to individuals or organizations.  A particu
 
 This section defines roles and has details about what features and security properties each role relies on.  (*Note:* Feature and security property reliance is not complete; see [TODO](Roles#todo).)
 
-### Probe operator
+### Analyst
 
-Someone running an Ooni client and receiving real-time test results.
+Anyone who analyzes Ooni data, one who publishes their analysis.
 
 ### Backend operator
 
 The principal that maintains the infrastructure on which Ooni-B runs.
 
-### Analyst
+### Bystanders
 
-Anyone who analyzes Ooni data, one who publishes their analysis.
-
-### Reader
-
-Anyone who accesses published Ooni data or an analysis thereof.
-
-### Publisher
-
-The principal that stores and makes the collected OONI data available to the public.
+Anyone else who could be harmed or impacted by Ooni's existence.
 
 ### Developer
 
@@ -42,9 +34,17 @@ Those building OONIB and the core client for OONI-probe.
 
 The principal that maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB (Not to be confused with `DNS`).
 
-### Bystanders
+### Probe operator
 
-Anyone else who could be harmed or impacted by Ooni's existence.
+Someone running an Ooni client and receiving real-time test results.
+
+### Publisher
+
+The principal that stores and makes the collected OONI data available to the public.
+
+### Reader
+
+Anyone who accesses published Ooni data or an analysis thereof.
 
 
 ## TODO
