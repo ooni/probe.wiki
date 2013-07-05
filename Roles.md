@@ -16,35 +16,39 @@ This section defines roles and has details about what features and security prop
 
 ### Analyst
 
-Anyone who analyzes Ooni data, one who publishes their analysis.
+**Behavior:** An Analyst examines Ooni data and publishes their analysis.
 
 ### Backend operator
 
-The principal that maintains the infrastructure on which Ooni-B runs.
+**Behavior:** A Backend Operator runs `oonib` and maintains the required infrastructure to support that.
 
 ### Bystanders
 
-Anyone else who could be harmed or impacted by Ooni's existence.
+**Behavior:** A Bystander is anyone who could be harmed or impacted by Ooni's operation.
+
+This is distinct from all other roles.  For example, a vulnerability in `oonib` could allow an attacker to compromise a Backend Operator, but in that case the Backend Operator is not considered a Bystander.
 
 ### Developer
 
-Those building OONIB and the core client for OONI-probe.
+**Behavior:** A Developer develops the `ooni-probe` and `oonib` software.
 
 ### `mlab-ns` Operator
 
-The principal that maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB (Not to be confused with `DNS`).
+**Behavior:** The `mlab-ns` Operator maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB.
 
-### Probe operator
+*Note:* `mlab-ns` should not to be confused with `DNS`.
 
-Someone running an Ooni client and receiving real-time test results.
+### Probe Operator
+
+**Behavior:** A Probe Operator runs `ooni-probe` and typically examines test results, as well as publishing them to a collector.
 
 ### Publisher
 
-The principal that stores and makes the collected OONI data available to the public.
+**Behavior:** A Publisher stores and makes the collected OONI data available to the public, including Analysts.
 
 ### Reader
 
-Anyone who accesses published Ooni data or an analysis thereof.
+**Behavior:** A Reader accesses published Ooni data or an Analysis thereof.  An Analyst is therefore also a Reader.
 
 
 ## TODO
