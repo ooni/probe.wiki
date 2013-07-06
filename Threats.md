@@ -12,21 +12,31 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Bad Report Data
 
-**Inaccurate Data**
+**Inaccurate Report Data** - which is inaccurate or elided leading to inaccurate analyses.
+
   - Inaccuracy due to Accident
 
     + **Accidentally False Report Data** - incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.
     + **Accidentally Bug-Elided Report Data** - data loss due to a bug -- *eg* a bug in report file management overwrites a previous report.
     + **Accidentally Operationally-Elided Report Data** - data lost due to an accidental service outage, or infrastructure failure.
+    + **Ill-Specified Report Data** - Someone misconceives available tests to detect a particular kind of network interference, but the test actually does not detect that kind of interference.
 
   - Inaccuracy due to Malice
 
-    + Malicious behavior from outside -- the attacker does not operate any components
+    + Malicious behavior from outside attackers leveraging bugs in Ooni
 
-      * **Maliciously Internally Falsified Report Data** - incorrect due to a successful attack on Ooni software itself -- *eg* a collector bug allows overwriting specific fields in previously collected reports.
-      * **Maliciously Externally Falsified Report Data** - incorrect due to target networks or hosts identifying and behaving exceptionally to Ooni traffic.
+      * **Maliciously Bug-Falsified Report Data** - incorrect due to a successful attack on Ooni software itself -- *eg* a collector bug allows overwriting specific fields in previously collected reports.
       * **Maliciously Bug-Elided Report Data** - a vulnerability allows removal of report data -- *eg* the collector allows an attacker to specify report file names, so they choose a colliding name to overwrite a target report.  *eg* a report aggregation acknowledgement protocol is exposed to an attacker, allowing them to cause reports to be removed from a local machine prior to copy to Data Publisher storage.
+
+    + Malicious behavior from outside attackers leveraging operational vulnerabilities
+
+      * **Maliciously Operationally-Falsified Report Data** - operational compromise leading to report modification -- *eg* DOS against a collector during a net-test run results in specific report field inaccuracies.
       * **Maliciously Operationally-Elided Report Data** - operational compromise leading to report loss -- *eg* DOS against a collector during a net-test run.
+
+    + Malicious behavior from outside attackers leveraging control of non-Ooni-related network infrastructure
+
+      * **Maliciously Network-Falsified Report Data** - incorrect due to target networks or hosts identifying and behaving exceptionally to Ooni traffic.
+      * **Maliciously Network-Elided Report Data** - incorrect due to target networks or hosts identifying and behaving exceptionally to Ooni traffic.
 
     + Malicious behavior from inside -- the attacker operates one or more components
 
@@ -39,15 +49,13 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
       * **Maliciously Analyst-Falsified Reports** - Reports are maliciously modified by an Analyst
       * **Maliciously Analyst-Elided Reports** - Reports are maliciously elided by an Analyst
 
-FIXME: out-of-date below:
+**"Toxic" Report Data** - whose contents is a risk for someone, even when accurate.
 
-  * Confounded report data (manipulated by network infrastructure)
-    * The network detects a probe (by fingerprinting and/or identifying clients) and behaves differently
-    * Someone relies on or expects available tests to detect a particular kind of network interference, but they actually don't
+  - Privacy-compromising (actual and perceived)
+    + **Probe Operator Usage Exposure** - Reports exposing that a Probe Operator uses Ooni Probe
+    + **Probe Operator Personal Exposure** - Reports exposing personal information of the Probe Operator
 
-* "Toxic" report data (which may also be false or confounded)
-  * Privacy-compromising (actual and perceived)
-    * Exposing personal information of the probe runner/user (other than that they have used Ooni)
+
     * Exposing the fact that someone has used Ooni probe. (See also below, about the threat of something other than stored data exposing the fact that someone has used Ooni probe.)
     * Exposing the fact that someone has run a Ooni backend. (See also below, about the threat of something other than stored data exposing the fact that someone has run an Ooni backend.)
     * Exposing personal information of others (bystanders, for example if exposed or implicated by test inputs)
