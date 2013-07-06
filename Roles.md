@@ -28,9 +28,15 @@ This section defines roles and has details about what features and security prop
 
 This is distinct from all other roles.  For example, a vulnerability in `oonib` could allow an attacker to compromise a Backend Operator, but in that case the Backend Operator is not considered a Bystander.
 
-### Developer
+### Core Developer
 
-**Behavior:** A Developer develops the `ooni-probe` and `oonib` software.
+**Behavior:** A Core Developer develops the `ooni-probe` and `oonib` core software.
+
+### Net-Test Developer
+
+**Behavior:** A Net-Test Developer develops Net-Tests which measure specific network behavior.
+
+This role is distinct from Core Developer because we anticipate Net-Test contributions from a large community.
 
 ### `mlab-ns` Operator
 
