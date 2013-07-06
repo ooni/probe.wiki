@@ -27,7 +27,7 @@ Future Release Use Cases
 ------------------------
 
 * Historical data about the functionality of the Ooni service allows a data consumer to identify which parts of the data may be unreliable.
-* A test developer can implement and run their own Ooni tests.
+* A NetTest developer can implement and run their own Ooni tests.
 * A human rights organization views Ooni data in a visualization and query-support tool.
 * Analysis of data produced by Ooni allows us to reach useful conclusions about censorship.
 * A citizen in an oppressive regime can use Ooni safely.
