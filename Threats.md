@@ -16,19 +16,17 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
   - Inaccuracy due to Accident
 
     + **Accidentally False Report Data** - incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.
-    + **Accidentally Bug-Elided Report Data** - data loss due to a bug -- eg: a bug in report file management overwrites a previous report.
+    + **Accidentally Bug-Elided Report Data** - data loss due to a bug -- *eg* a bug in report file management overwrites a previous report.
     + **Accidentally Operationally-Elided Report Data** - data lost due to an accidental service outage, or infrastructure failure.
 
   - Inaccuracy due to Malice
 
     + Malicious behavior from outside -- the attacker does not operate any components
 
-      * **Maliciously Internally Falsified Report Data** - incorrect due to a successful attack on Ooni software itself -- eg: a collector bug allows overwriting specific fields in previously collected reports.
+      * **Maliciously Internally Falsified Report Data** - incorrect due to a successful attack on Ooni software itself -- *eg* a collector bug allows overwriting specific fields in previously collected reports.
       * **Maliciously Externally Falsified Report Data** - incorrect due to target networks or hosts identifying and behaving exceptionally to Ooni traffic.
-      * **Maliciously Bug-Elided Report Data** - a vulnerability allows removal of report data
-        * eg: the collector allows an attacker to specify report file names, so they choose a colliding name to overwrite a target report.
-        * eg: a report aggregation acknowledgement protocol is exposed to an attacker, allowing them to cause reports to be removed from a local machine prior to copy to Data Publisher storage.
-      * **Maliciously Operationally-Elided Report Data** - operational compromise leading to report loss -- eg: DOS against a collector during a net-test run.
+      * **Maliciously Bug-Elided Report Data** - a vulnerability allows removal of report data -- *eg* the collector allows an attacker to specify report file names, so they choose a colliding name to overwrite a target report.  *eg* a report aggregation acknowledgement protocol is exposed to an attacker, allowing them to cause reports to be removed from a local machine prior to copy to Data Publisher storage.
+      * **Maliciously Operationally-Elided Report Data** - operational compromise leading to report loss -- *eg* DOS against a collector during a net-test run.
 
     + Malicious behavior from inside -- the attacker operates one or more components
 
