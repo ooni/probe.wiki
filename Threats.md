@@ -12,6 +12,8 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Bad Report Data
 
+*Note:* This section is about *report* data.  See [Bad Non-Report Data](Threats#wiki-bad-non-report-data)
+
 **Inaccurate Report Data** - which is inaccurate or elided leading to inaccurate analyses.
 
   - Inaccuracy due to Accident
@@ -54,14 +56,16 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
   - Privacy-compromising (actual and perceived)
     + **Probe Operator Usage Exposure** - Reports exposing that a Probe Operator uses Ooni Probe
     + **Probe Operator Personal Exposure** - Reports exposing personal information of the Probe Operator
+    + **Backend Operator Usage Exposure** - Reports exposing that a Backend Operator uses Ooni Probe
+    + **Backend Operator Personal Exposure** - Reports exposing personal information of the Backend Operator
+    + **Bystander Personal Exposure** - Reports exposing personal information of arbitrary Bystanders
+    + **Private Infrastructure Exposure** - Reports exposing private infrastructure details -- *eg* a report includes traceroute output which reveals internal IP addresses near the Probe Operator.
+  - **Illegal Data** - Illegal data distinct from privacy exposing data -- *eg* child pornography
+  - **Injection-Attack Data** - Data containing injection attacks -- *eg* XSS vectors which end up in published analysis websites.  *eg* Terminal escape vectors which compromise Backend Operators when viewing logs.
 
+### Bad Non-Report Data
 
-    * Exposing the fact that someone has used Ooni probe. (See also below, about the threat of something other than stored data exposing the fact that someone has used Ooni probe.)
-    * Exposing the fact that someone has run a Ooni backend. (See also below, about the threat of something other than stored data exposing the fact that someone has run an Ooni backend.)
-    * Exposing personal information of others (bystanders, for example if exposed or implicated by test inputs)
-    * Of infrastructure on the traffic paths of the probe (exposing greater attack surface)
-  * Other illegal data, e.g. child pornography
-  * Malicious data (injection attacks)
+*FIXME* put stuff here.
 
 ### Network Threats
 
