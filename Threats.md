@@ -69,6 +69,8 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Network Threats
 
+*FIXME* This section is out of date and doesn't follow the format above.
+
   * OONI could make non-OONI assets vulnerable
     * Other resources on the site running Ooni backend
     * Other resources on the site running Ooni-probe
