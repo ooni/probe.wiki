@@ -19,6 +19,7 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
       + **Accidentally Operationally-Elided Report Data** - data lost due to an accidental service outage, or infrastructure failure.
 
     - Inaccuracy due to Malice
+
       + Malicious behavior from outside -- the attacker does not operate any components
 
         * **Maliciously Internally Falsified Report Data** - incorrect due to a successful attack on Ooni software itself -- eg: a collector bug allows overwriting specific fields in previously collected reports.
