@@ -63,7 +63,7 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
     + **Bystander Personal Exposure** - Reports exposing personal information of arbitrary Bystanders
     + **Private Infrastructure Exposure** - Reports exposing private infrastructure details -- *eg* a report includes traceroute output which reveals internal IP addresses near the Probe Operator.
   - **Illegal Data** - Illegal data distinct from privacy exposing data -- *eg* child pornography
-  - **Injection-Attack Data** - Data containing injection attacks -- *eg* XSS vectors which end up in published analysis websites.  *eg* Terminal escape vectors which compromise Backend Operators when viewing logs.
+  - **Injection-Attack Data** - Data containing injection attacks -- *eg* XSS vectors which end up in published analysis websites.  *eg* Terminal escape vectors which compromise Backend Operators when viewing logs.  *eg* A maliciously crafted test deck compromises Ooni-Probe or a test helper due to parsing bugs or similar attack vectors.
 
 ### Bad Non-Report Data
 
@@ -82,22 +82,37 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Resource Abuse
 
-*FIXME* This section is out of date and doesn't follow the format above.
+*Note:* This section is about abusing resources independent of report data or non-report data privacy issues.  Threats involving report or non-report data often also involve resource abuse, so these are distinct, but non-overlapping categories of threat.
 
-  * OONI could make non-OONI assets vulnerable
-    * Other resources on the site running Ooni backend
-    * Other resources on the site running Ooni-probe
-    * MLab nameserver (distinct from DNS)
-    * Other infrastructure abuse (bounce attack using a test helper)
-    * Other infrastructure abuse (bounce attack using Ooni-probe, e.g. via malicious input)
-  * DoS
-    * Of Ooni client, of Ooni backend server, of MLab name server
-    * An attacker uses an Ooni backend to DoS others
-    * An attacker uses an Ooni client to DoS others, e.g. via malicious input
-    * A test accidentally causes DoS on non-Ooni resources (origin servers, proxies, or network infrastructure)
-    * Data destruction (DoSing datastore to prevent access to specific data)
-  * MLab name server could be compromised to point to malicious or unintended collectors and/or test helpers
-  * The fact that the user is using Ooni probe could be revealed to an attacker, via "out of report" data, such as router logs, http proxy logs, etc... (See also above for the threat that stored report data could reveal that a user uses Ooni probe.)
+**Direct Compromise**
+
+  - **Ooni-Probe Compromise via Net-Test** - A vulnerability in a Net-Test allows the network or measurement target hosts to compromise the Ooni-Probe host.
+  - **Ooni-Probe Compromise via Collector** - A vulnerability in the Collector lookup mechanism, or Collector client allows a malicious lookup service (such as `mlab-ns`) or collector to compromise the Ooni-Probe host.
+  - **oonib Compromise via Test Helper** - A vulnerability in a test helper allows a remote attacker to compromise the oonib host.
+  - **oonib Compromise via Collector** - A vulnerability in the collector allows a remote attacker to compromise the oonib host.
+  - **`mlab-ns` Compromise via client** - A vulnerability in `mlab-ns` allows a remote attacker to compromise the `mlab-ns` host.
+
+**Direct Denial of Service** <a id="direct-denial-of-service"></a>
+
+*Note:* This section excludes DOS against non-Ooni infrastructure which is leveraged by Ooni infrastructure.  See [Leveraged Attacks](Threats#wiki-leveraged-attacks) below.
+
+  - **Ooni-Probe DOS** - Resource usage patterns of Ooni-Probe allow remote attackers to incapacitate the host it runs on. *eg* An `HTTP` net test reads and stores an HTTP response of arbirarily large size, and a malicious web server consumes all disk on the Ooni-Probe host.
+  - **Test Helper DOS** - Resource usage patterns of a test helper allow remote attackers to incapacitate the host it runs on. *eg* An `HTTP` test helper reads and stores an HTTP request of arbirarily large size, and a malicious web server consumes all disk on the test helper host. *eg* A test helper performs reverse DNS lookups based on an incoming request, and the time or other cost of the DNS lookup is larger than the initial malicious client's request; meanwhile an unlimited number of client requests are accepted and honored.
+  - **Collector DOS** - Resource usage patterns of a collector allow remote attackers to incapacitate the host it runs on. *eg* Recording an infinitely long report fills up the disk, preventing other reporting.
+  - **`mlab-ns` DOS** - Resource usage patterns of `mlab-ns` allow remote attackers to incapacitate the host it runs on. *eg* Malicious clients open and hold a large number of `TCP` connections without making a request until the `mlab-ns` host runs out of available sockets, preventing legitimate requests.
+
+**Leveraged Attacks** <a id="leveraged-attacks"></a>
+
+These threats involve abusing Ooni infrastructure to attack other systems.
+
+*Note:* This includes DOS against external services, in contrast to [Direct Denial of Service](Threats#wiki-direct-denial-of-service) above.
+
+  - **Ooni-Probe Intra-Host Leveraged Attack** - A vulnerability in Ooni-Probe allows a remote attacker to attack other processes on the Ooni-Probe host. *eg* A user is running a service which accepts connections only from localhost, and a malicious test input causes Ooni-Probe to reflect an attack vector to that internal third-party service.
+  - **Ooni-Probe Extra-Host Leveraged Attack** - A vulnerability in Ooni-Probe allows a remote attacker to attack other hosts via the Ooni-Probe process. *eg* A malicious input causes Ooni-Probe to forware a remote expoit to a vulnerable third party web server.
+  - **oonib Shared Virtual Machine Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other resources on the same virtual machine. *eg* A single VM hosts both oonib and an unrelated service, and a test helper provides a proxy service which is used to connect to the other service through `localhost`.
+  - **oonib Shared Hardware Leveraged Attack** - A vulnerability in an oonib VM allows compromise of a service on a separate VM on the same hardware. *eg* The virtualization on a hardware host insufficiently protects resources between VMs, and an oonib vulnerability allows a remote attacker to consume so many resources as to DOS the other VMs. *eg* The virtualization has a vulnerability allowing a compromised oonib vm to compromise other vms or the base OS.
+  - **`mlab-ns` Intra-Host Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
+  - **`mlab-ns` Extra-Host Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on different hosts. *eg* A network vulnerability in `mlab-ns` allows a remote attacker to forward traffic to another host on the same internal network. *eg* A vulnerability in `mlab-ns` allows an attacker to supply malicious test helper or collector addresses to Ooni-Probe to leverage a DOS or other attack.
 
 
 ## Impacts
