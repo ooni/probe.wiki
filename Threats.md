@@ -12,7 +12,7 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Bad Report Data
 
-*Note:* This section is about *report* data.  See [Bad Non-Report Data](Threats#wiki-bad-non-report-data)
+*Note:* This section is about *report* data.  See [Bad Non-Report Data](Threats#bad-non-report-data)
 
 **Inaccurate Report Data** - which is inaccurate or elided leading to inaccurate analyses.
 
