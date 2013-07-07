@@ -12,7 +12,9 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Bad Report Data
 
-*Note:* This section is about *report* data.  See [Bad Non-Report Data](Threats#bad-non-report-data)
+*Note:* These threats involve the production or consumption of report data itself.  An attacker may attempt to modify or influence report data, *or* they may use report data to compromise privacy.
+
+*Note:* These threats are distinct from [Resource Abuse](Threats#resource-abuse) in which an attacker compromises Ooni-related infrastructure, or other infrastructure for general abuse.
 
 **Inaccurate Report Data** - which is inaccurate or elided leading to inaccurate analyses.
 
@@ -65,9 +67,20 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Bad Non-Report Data
 
-*FIXME* put stuff here.
+**"Toxic" Non-Report Data** - This potential data gathered "out of band" represents a risk to various roles.
 
-### Network Threats
+*Note:* This is distinct from [Bad Report Data](Threats#bad-report-data).  In the case of Bad Report Data, an attacker manipulates the storage/publication of the data, *or* they use the publicly available report data to subvert privacy assumptions.  In this section, an attacker relies on non-report data such as web server logs, proxy logs, etc...
+
+  - Privacy-compromising (actual and perceived)
+    + **Probe Operator Usage Exposure From Traffic** - Network traffic exposing that a Probe Operator uses Ooni Probe -- *eg* An HTTP Net-Test has an identifiable signature gathered from the target web server.  *eg* An SSL Net-Test has an identifiable signature gathered from passive traffic recording of a handshake.
+    + **Probe Operator Usage Exposure From Local Forensics** - A forensic examination of a Probe Operator's host reveals the use and history of Ooni Probe operation.
+    + **Probe Operator Personal Exposure From Traffic** - Network traffic exposing personal information of the Probe Operator -- *eg* Net-Test traffic includes filesystem paths, revealing the user name.
+    + **Backend Operator Usage Exposure From Traffic** - Network hardware may passively log connections to a test helper, collector, `mlab-ns`, or any other relevant infrastructure, revealing that the Backend Operator runs those services.
+    + **Backend Operator Personal Exposure From Traffic** - Network hardware may passively log connections to a test helper, leading to identification of the Backend Operator -- *eg* An `http` test helper includes operating system fingerprints in response headers.
+    + **Bystander Personal Exposure From Traffic** - Network traffic exposes personal information of arbitrary Bystanders, for example, due to net test inputs supplied to a test deck. *eg* A Probe Operator provides the URL for a specific Facebook user to Ooni-Probe, and a search over passive network logs matches that particular FaceBook account.
+    + **Private Infrastructure Exposure From Traffic** - Network traffic exposing private infrastructure details -- *eg* an `HTTP` net test passes through a Bystander's transparent proxy which adds a header with its IP address.
+
+### Resource Abuse
 
 *FIXME* This section is out of date and doesn't follow the format above.
 
@@ -85,7 +98,6 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
     * Data destruction (DoSing datastore to prevent access to specific data)
   * MLab name server could be compromised to point to malicious or unintended collectors and/or test helpers
   * The fact that the user is using Ooni probe could be revealed to an attacker, via "out of report" data, such as router logs, http proxy logs, etc... (See also above for the threat that stored report data could reveal that a user uses Ooni probe.)
-  * The fact that the user is running an Ooni backend could be revealed to an attacker, via "out of report" data, such as router logs, http proxy logs, etc... (See also above for the threat that stored report data could reveal that a user runs an Ooni backend.)
 
 
 ## Impacts
