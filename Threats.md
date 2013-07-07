@@ -102,6 +102,8 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ## Impacts
 
+*FIXME:* This table is out-of-date versus the threat taxonomy above...
+
 This table contains a brainstorm of potential threats along with which roles are impacted.  If the impact is not obvious, the [footnotes](#footnotes) below spell out special cases.
 
 | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader | Threat |
