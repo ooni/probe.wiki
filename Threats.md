@@ -20,7 +20,7 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
   - Inaccuracy due to Accident
 
-    + <a id="accidentally-false-report-data" href="#wiki-accidentally-false-report-data">Accidentally False Report Data</a> - incorrect due to bug in any part of system - client, oonib, server, pipeline, data compression algorithm, etc. [impact](Threats#wiki-impact-of-accidentally-false-report-data)
+    + <a id="accidentally-false-report-data" href="#wiki-accidentally-false-report-data">Accidentally False Report Data</a> - incorrect due to bug in any part of system - client, oonib, server, pipeline, data compression algorithm, etc. [&#x5b;impact&#x5d;](Threats#wiki-impact-of-accidentally-false-report-data)
     + <a id="accidentally-bug-elided-report-data" href="#wiki-accidentally-bug-elided-report-data">Accidentally Bug-Elided Report Data</a> - data loss due to a bug -- *eg* a bug in report file management overwrites a previous report.
     + <a id="accidentally-operationally-elided-report-data" href="#wiki-accidentally-operationally-elided-report-data">Accidentally Operationally-Elided Report Data</a> - data lost due to an accidental service outage, or infrastructure failure.
     + <a id="ill-specified-report-data" href="#wiki-ill-specified-report-data">Ill-Specified Report Data</a> - Someone misconceives available tests to detect a particular kind of network interference, but the test actually does not detect that kind of interference.
