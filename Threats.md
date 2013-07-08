@@ -197,11 +197,11 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-ooni-probe-compromise-via-net-test"></a>[Ooni-Probe Compromise via Net-Test](Threats#wiki-ooni-probe-compromise-via-net-test) |   |   |   | ✓ XXX |   | ✓ |   |   |
 | <a id="impact-of-ooni-probe-compromise-via-collector"></a>[Ooni-Probe Compromise via Collector](Threats#wiki-ooni-probe-compromise-via-collector) |   | [☠](Threats#wiki-impact-innate) |   | ✓ XXX |   | ✓ |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
-| <a id="impact-of-oonib-compromise-via-test-helper"></a>[oonib Compromise via Test Helper](Threats#wiki-oonib-compromise-via-test-helper) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
-| <a id="impact-of-oonib-compromise-via-collector"></a>[oonib Compromise via Collector](Threats#wiki-oonib-compromise-via-collector) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
-| <a id="impact-of-mlab-ns-compromise-via-client"></a>[mlab-ns Compromise via client](Threats#wiki-mlab-ns-compromise-via-client) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
-| <a id="impact-of-ooni-probe-dos"></a>[Ooni-Probe DOS](Threats#wiki-ooni-probe-dos) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
-| <a id="impact-of-test-helper-dos"></a>[Test Helper DOS](Threats#wiki-test-helper-dos) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
+| <a id="impact-of-oonib-compromise-via-test-helper"></a>[oonib Compromise via Test Helper](Threats#wiki-oonib-compromise-via-test-helper) |   | ✓ |   |   |   |   |   |   |
+| <a id="impact-of-oonib-compromise-via-collector"></a>[oonib Compromise via Collector](Threats#wiki-oonib-compromise-via-collector) |   | ✓ |   |   |   |   |   |   |
+| <a id="impact-of-mlab-ns-compromise-via-client"></a>[mlab-ns Compromise via client](Threats#wiki-mlab-ns-compromise-via-client) |   |   | ✓ XXX (other MLab services) |   | ✓ |   |   |   |
+| <a id="impact-of-ooni-probe-dos"></a>[Ooni-Probe DOS](Threats#wiki-ooni-probe-dos) |   |   |   | ✓ XXX |   | ✓ |   |   |
+| <a id="impact-of-test-helper-dos"></a>[Test Helper DOS](Threats#wiki-test-helper-dos) |   | ✓ |   | ✓ XXX |   |   |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-collector-dos"></a>[Collector DOS](Threats#wiki-collector-dos) | ✓ |   |   | ✓ |   |   | ✓ | ✓ |
 | <a id="impact-of-publisher-dos"></a>[Publisher DOS](Threats#wiki-publisher-dos) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
