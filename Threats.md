@@ -179,11 +179,11 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-illegal-data"></a>[Illegal Data](Threats#wiki-illegal-data) | ✓ | ✓ [D](#wiki-impact-d) |   | ✓ |   |   | ✓ [K](#wiki-impact-k) | ✓ |
 | <a id="impact-of-injection-attack-data"></a>[Injection-Attack Data](Threats#wiki-injection-attack-data) | ✓ | ✓ |   |   |   | ✓ | ✓ | ✓ |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
-| <a id="impact-of-probe-operator-usage-exposure-from-traffic"></a>[Probe Operator Usage Exposure From Traffic](Threats#wiki-probe-operator-usage-exposure-from-traffic) |   |   |   | ✓ |   | ✓ |   |   |
-| <a id="impact-of-probe-operator-usage-exposure-from-local-forensics"></a>[Probe Operator Usage Exposure From Local Forensics](Threats#wiki-probe-operator-usage-exposure-from-local-forensics) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
-| <a id="impact-of-probe-operator-personal-exposure-from-traffic"></a>[Probe Operator Personal Exposure From Traffic](Threats#wiki-probe-operator-personal-exposure-from-traffic) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
+| <a id="impact-of-probe-operator-usage-exposure-from-traffic"></a>[Probe Operator Usage Exposure From Traffic](Threats#wiki-probe-operator-usage-exposure-from-traffic) |   |   |   | ✓ XXX |   | ✓ |   |   |
+| <a id="impact-of-probe-operator-usage-exposure-from-local-forensics"></a>[Probe Operator Usage Exposure From Local Forensics](Threats#wiki-probe-operator-usage-exposure-from-local-forensics) |   |   |   | ✓ XXX |   | ✓ |   |   |
+| <a id="impact-of-probe-operator-personal-exposure-from-traffic"></a>[Probe Operator Personal Exposure From Traffic](Threats#wiki-probe-operator-personal-exposure-from-traffic) |   |   |   | ✓ XXX |   | ✓ |   |   |
 | <a id="impact-of-backend-operator-usage-exposure-from-traffic"></a>[Backend Operator Usage Exposure From Traffic](Threats#wiki-backend-operator-usage-exposure-from-traffic) |   | ✓ |   | ✓ |   |   |   |   |
-| <a id="impact-of-backend-operator-personal-exposure-from-traffic"></a>[Backend Operator Personal Exposure From Traffic](Threats#wiki-backend-operator-personal-exposure-from-traffic) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
+| <a id="impact-of-backend-operator-personal-exposure-from-traffic"></a>[Backend Operator Personal Exposure From Traffic](Threats#wiki-backend-operator-personal-exposure-from-traffic) |   | ✓ |   | ✓ |   |   |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-bystander-personal-exposure-from-traffic"></a>[Bystander Personal Exposure From Traffic](Threats#wiki-bystander-personal-exposure-from-traffic) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
 | <a id="impact-of-private-infrastructure-exposure-from-traffic"></a>[Private Infrastructure Exposure From Traffic](Threats#wiki-private-infrastructure-exposure-from-traffic) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
