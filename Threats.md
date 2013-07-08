@@ -8,7 +8,7 @@ Security vulnerabilities do not go here!  They should be tracked as [issue ticke
 
 ## Taxonomy
 
-This taxonomy comes from a brainstorm of potential threats.  If you realize potential threats not covered here, or you propose a more useful organization, let [Nathan](Communication#nathan-wilcox-least-authority) know. (*FIXME:* Add Daira link.)
+This taxonomy comes from a brainstorm of potential threats.  If you realize potential threats not covered here, or you propose a more useful organization, let [Nathan](Communication#nathan-wilcox-least-authority) or [Daira](Communication#daira-hopwood-least-authority) know.
 
 ### Bad Report Data
 
