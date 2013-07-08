@@ -60,7 +60,7 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
     + **Probe Operator Personal Exposure** - Reports exposing personal information of the Probe Operator
     + **Backend Operator Usage Exposure** - Reports exposing that a Backend Operator uses Ooni Probe
     + **Backend Operator Personal Exposure** - Reports exposing personal information of the Backend Operator
-    + **Bystander Personal Exposure** - Reports exposing personal information of arbitrary Bystanders (*FIXME:* Add example.)
+    + **Bystander Personal Exposure** - Reports exposing personal information of arbitrary Bystanders -- *eg* a test measurement makes a request to a specific user's Facebook page and includes the result in a report.
     + **Private Infrastructure Exposure** - Reports exposing private infrastructure details -- *eg* a report includes traceroute output which reveals internal IP addresses near the Probe Operator.
   - **Illegal Data** - Illegal data distinct from privacy exposing data -- *eg* child pornography
   - **Injection-Attack Data** - Data containing injection attacks -- *eg* XSS vectors which end up in published analysis websites.  *eg* Terminal escape vectors which compromise Backend Operators when viewing logs.  *eg* A maliciously crafted test deck compromises Ooni-Probe or a test helper due to parsing bugs or similar attack vectors.
