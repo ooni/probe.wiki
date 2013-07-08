@@ -210,10 +210,10 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-ooni-probe-extra-host-leveraged-attack"></a>[Ooni-Probe Extra-Host Leveraged Attack](Threats#wiki-ooni-probe-extra-host-leveraged-attack) |   | ✓ [E](#wiki-impact-e) |   | ✓ |   | ✓ |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-oonib-localhost-leveraged-attack"></a>[oonib localhost Leveraged Attack](Threats#wiki-oonib-localhost-leveraged-attack) |   | ✓ |   | ✓ |   |   |   |   |
-| <a id="impact-of-oonib-shared-hardware-leveraged-attack"></a>[oonib Shared Hardware Leveraged Attack](Threats#wiki-oonib-shared-hardware-leveraged-attack) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
+| <a id="impact-of-oonib-shared-hardware-leveraged-attack"></a>[oonib Shared Hardware Leveraged Attack](Threats#wiki-oonib-shared-hardware-leveraged-attack) |   | ✓ | ✓ XXX (other mlab apps) | ✓ |   |   |   |   |
 | <a id="impact-of-oonib-extra-host-leveraged-attack"></a>[oonib Extra-Host Leveraged Attack](Threats#wiki-oonib-extra-host-leveraged-attack) |   | ✓ | ✓ [E](#wiki-impact-e) [H](#wiki-impact-h) | ✓ |   |   |   |   |
-| <a id="impact-of-mlab-ns-localhost-leveraged-attack"></a>[mlab-ns localhost Leveraged Attack](Threats#wiki-mlab-ns-localhost-leveraged-attack) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
-| <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[mlab-ns Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
+| <a id="impact-of-mlab-ns-localhost-leveraged-attack"></a>[mlab-ns localhost Leveraged Attack](Threats#wiki-mlab-ns-localhost-leveraged-attack) |   |   | ✓ XXX (other mlab app) |   | ✓ |   |   |   |
+| <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[mlab-ns Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) |   |   | ✓ XXX (other mlab app or arbitrary bystander) |   | ✓ |   |   |   |
 
 
 *FIXME:* Out of Date below -- These rows haven't been incorporated into the new threat taxonomy:
