@@ -105,8 +105,6 @@ This category represents a risk to privacy due to correlation from multiple data
 
 **Direct Denial of Service** <a id="direct-denial-of-service"></a>
 
-*FIXME:* What about Publisher, distinct from Collector?  Separate those roles.
-
 *Note:* This section excludes DOS against non-Ooni infrastructure which is leveraged by Ooni infrastructure.  See [Leveraged Attacks](Threats#wiki-leveraged-attacks) below.
 
   - **Ooni-Probe DOS** - Resource usage patterns of Ooni-Probe allow remote attackers to incapacitate the host it runs on. *eg* An `HTTP` net test reads and stores an HTTP response of arbirarily large size, and a malicious web server consumes all disk on the Ooni-Probe host.
