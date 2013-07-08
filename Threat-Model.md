@@ -38,6 +38,7 @@ We're developing a threat model following this process:
 1. ☐ Provide an **architectural overview**, showing the justification for each component or implementation detail in terms of the prerequisite role reliances.  One component may rely on some properties of another due to the reliance of one or more roles.  (Pick the correct page for this.)
 
 Once a threat model is specified, a repeated audit cycle improves security:
+
 1. **Audit** the design and code in terms of the above to identify security vulnerabilities.
 1. **Mitigate** discovered vulnerabilities, by code patches, mitigation work around announcements, documentation, or other means.
 1. **Refine the Threat Model** as each new issue is discovered and mitigated. This keeps it accurate and relevant.
