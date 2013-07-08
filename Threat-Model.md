@@ -19,7 +19,7 @@ This page is an overview defining the goals and process.  See also:
 
 ### Goals
 
-The three primary goals of this document are:
+The three primary goals of this threat model are:
 
 1. *Role and Use Case Definition* - To define which assumptions different users of Ooni can justifiably rely upon, depending on their particular roles, use cases, and risk tolerances;
 2. *Scope Definition* - For the Ooni developers and operators to decide which of these reliance relationships are technical goals for Ooni through its development; and
@@ -37,10 +37,10 @@ Also, this document will not contain vulnerability details.  Instead, vulnerabil
 
 We're developing a threat model following this process:
 
-1. ☑ **Brainstorm** about use cases, roles, and potential threats.
-1. ☑ For each threat, determine which roles are **impacted**.  See [Impacts](Threats#impacts)
+1. ☑ **Brainstorm** about use cases, roles, and potential [threats](Threats).
+1. ☑ For each threat, determine the [impacts](Threats#impacts) on each role.
 1. ☐ Define **reliances** by determining, for each threat and each affected role, what assumption that role depends on which is violated. (This will live in [[Roles]])
-1. ☐ Provide a **concise description of roles**, and for each describe what assumptions that role relies on.  (See [[Roles]])
+1. ☐ Provide **a concise description of roles**, and for each describe what assumptions that role relies on.  (See [[Roles]])
 1. ☐ **Simplify use cases** as much as possible, referring to the roles involved at each step, and what assumptions are relied upon.  (See [[Use-Cases]])
 1. ☐ Provide an **architectural overview**, showing the justification for each component or implementation detail in terms of the prerequisite role reliances.  One component may rely on some properties of another due to the reliance of one or more roles.  (Pick the correct page for this.)
 
