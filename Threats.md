@@ -146,7 +146,7 @@ These threats involve abusing Ooni infrastructure to attack other systems.
 
 *FIXME:* This table is out-of-date versus the threat taxonomy above...
 
-This table shows concisely which roles are affected by threats.  If the impact is not obvious, the [footnotes](#footnotes) below spell out special cases.
+This table shows concisely which roles are affected by threats.  If the impact is not obvious, the [footnotes](Threats#footnotes) below spell out special cases.
 
 | Threat | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader |
 |:------ |:-------:|:----------------:|:---------:|:---------:|:------------------:|:--------------:|:---------:|:------:|
