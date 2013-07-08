@@ -57,5 +57,5 @@ This will always be incomplete, so there's an ongoing process of improving this 
 - ☐ @nathan-at-least - Solicit feedback on this doc.
 - ☐ @nathan-at-least - Continue with the process.
 - ☐ Ask MLab about “data publisher” liability as distinct from “data analyst” in the case of false data.  (Put this off until later.)
-- ☐ Make the terminology consist “client” versus “probe”, “nameserver” versus “mlab-ns”, etc...
+- ☐ Make the terminology consistent, *eg* “client” versus “probe”, “nameserver” versus “mlab-ns”, etc...
 
