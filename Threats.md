@@ -1,3 +1,15 @@
+**Contents**
+ - [Threats](Threats#threats)
+   + [Taxonomy](Threats#taxonomy)
+     * [Bad Report Data](Threats#bad-report-data)
+     * [Bad Non-Report Data](Threats#bad-non-report-data)
+     * [Deanonymizing Data Correlation](Threats#deanonymizing-data-correlation)
+     * [Resource Abuse](Threats#resource-abuse)
+   + [Impacts](Threats#impacts)
+     * [Footnotes](Threats#footnotes)
+   + [TODO](Threats#todo)
+
+
 # Threats
 
 This is part of Ooni's [[Threat-Model]].
