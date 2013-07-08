@@ -67,8 +67,6 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Bad Non-Report Data
 
-*FIXME:* What about linking or correlating different data sources, such as to deanonymize various roles?
-
 **"Toxic" Non-Report Data** - This potential data gathered "out of band" represents a risk to various roles.
 
 *Note:* This is distinct from [Bad Report Data](Threats#bad-report-data).  In the case of Bad Report Data, an attacker manipulates the storage/publication of the data, *or* they use the publicly available report data to subvert privacy assumptions.  In this section, an attacker relies on non-report data such as web server logs, proxy logs, etc...
@@ -81,6 +79,17 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
     + **Backend Operator Personal Exposure From Traffic** - Network hardware may passively log connections to a test helper, leading to identification of the Backend Operator -- *eg* An `http` test helper includes operating system fingerprints in response headers.
     + **Bystander Personal Exposure From Traffic** - Network traffic exposes personal information of arbitrary Bystanders, for example, due to net test inputs supplied to a test deck. *eg* A Probe Operator provides the URL for a specific Facebook user to Ooni-Probe, and a search over passive network logs matches that particular FaceBook account.
     + **Private Infrastructure Exposure From Traffic** - Network traffic exposing private infrastructure details -- *eg* an `HTTP` net test passes through a Bystander's transparent proxy which adds a header with its IP address.
+
+### Deanonymizing Data Correlation
+
+This category represents a risk to privacy due to correlation from multiple data sources, including report and non-report data.
+
+    + **Probe Operator Usage Exposure From Correlation**
+    + **Probe Operator Personal Exposure From Correlation**
+    + **Backend Operator Usage Exposure From Correlation**
+    + **Backend Operator Personal Exposure From Correlation**
+    + **Bystander Personal Exposure From Correlation**
+    + **Private Infrastructure Exposure From Correlation**
 
 ### Resource Abuse
 
