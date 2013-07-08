@@ -36,7 +36,11 @@ We're developing a threat model following this process:
 1. ☐ Provide a **concise description of roles**, and for each describe what assumptions that role relies on.  (See [[Roles]])
 1. ☐ **Simplify use cases** as much as possible, referring to the roles involved at each step, and what assumptions are relied upon.  (See [[Use-Cases]])
 1. ☐ Provide an **architectural overview**, showing the justification for each component or implementation detail in terms of the prerequisite role reliances.  One component may rely on some properties of another due to the reliance of one or more roles.  (Pick the correct page for this.)
-1. ☐ **Audit** the design and code in terms of the above to identify security vulnerabilities.
+
+Once a threat model is specified, a repeated audit cycle improves security:
+1. **Audit** the design and code in terms of the above to identify security vulnerabilities.
+1. **Mitigate** discovered vulnerabilities, by code patches, mitigation work around announcements, documentation, or other means.
+1. **Refine the Threat Model** as each new issue is discovered and mitigated. This keeps it accurate and relevant.
 
 The end result is a document which everyone can refer to when considering threats.  The focus on reliance helps clarify reasoning about potential attacks: Select one or more relied upon assumptions, then determine how to violate them with the current architecture or implementation.
 
