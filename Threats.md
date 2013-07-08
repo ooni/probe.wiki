@@ -151,7 +151,6 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | The network detects a probe (by fingerprinting and/or identifying clients) and behaves differently to confound reports. | ✓ |   | ✓ [f](#wiki-impact-f) |   |   | ✓ | ✓ [l](#wiki-impact-l) | ✓ |
 | Someone relies on or expects available tests to detect a particular kind of network interference, but they actually do not. | ✓ |   |   | ✓ [j](#wiki-impact-j) |   | ✓ | ✓ [j](#wiki-impact-j) | ✓ |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
-|:------ |:-------:|:----------------:|:---------:|:---------:|:------------------:|:--------------:|:---------:|:------:|
 | Report data reveals personal information of the Probe Operator (other than that they have used Ooni) | ✓ [c](#wiki-impact-c) | ✓ [d](#wiki-impact-d) | ✓ | ✓ [i](#wiki-impact-i) |   | ✓ | ✓ | ✓ |
 | Report data exposes the fact that someone has used Ooni probe. (See also below, about the threat of something other than stored data exposing the fact that someone has used Ooni probe.) | ✓ | ✓ [d](#wiki-impact-d) | ✓ [g](#wiki-impact-g) | ✓ [j](#wiki-impact-j) |   | ✓ | ✓ | ✓ |
 | Report data exposes the fact that someone has run a Ooni backend. (See also below, about the threat of something other than stored data exposing the fact that someone has run an Ooni backend.) | ✓ | ✓ | ✓ [g](#wiki-impact-g) | ✓ [j](#wiki-impact-j) | ✓ |   | ✓ |   |
