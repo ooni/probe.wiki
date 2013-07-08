@@ -1,3 +1,19 @@
+**Contents**
+ - [Roles](Roles#roles)
+   + [What is a role?](Roles#what-is-a-role?)
+   + [Role Definitions](Roles#role-definitions)
+     * [Analyst](Roles#analyst)
+     * [Backend operator](Roles#backend-operator)
+     * [Bystanders](Roles#bystanders)
+     * [Core Developer](Roles#core-developer)
+     * [Net-Test Developer](Roles#net-test-developer)
+     * [`mlab-ns` Operator](Roles#`mlab-ns`-operator)
+     * [Probe Operator](Roles#probe-operator)
+     * [Publisher](Roles#publisher)
+     * [Reader](Roles#reader)
+   + [TODO](Roles#todo)
+
+
 # Roles
 
 This page defines general roles associated with Ooni's development and operation.  The [[Use-Cases]], [[Threat-Model]], [[Threats]], [issue tickets](https://github.com/TheTorProject/ooni-probe/issues?page=1&state=open), and other documentation can refer to these roles for clarity and specificity.
