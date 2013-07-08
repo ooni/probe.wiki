@@ -8,7 +8,7 @@ Security vulnerabilities do not go here!  They should be tracked as [issue ticke
 
 ## Taxonomy
 
-This taxonomy comes from a brainstorm of potential threats.  If you realize potential threats not covered here, or you propose a more useful organization, let [Nathan](Communication#nathan-wilcox-least-authority) know.
+This taxonomy comes from a brainstorm of potential threats.  If you realize potential threats not covered here, or you propose a more useful organization, let [Nathan](Communication#nathan-wilcox-least-authority) know. (*FIXME:* Add Daira link.)
 
 ### Bad Report Data
 
@@ -60,12 +60,14 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
     + **Probe Operator Personal Exposure** - Reports exposing personal information of the Probe Operator
     + **Backend Operator Usage Exposure** - Reports exposing that a Backend Operator uses Ooni Probe
     + **Backend Operator Personal Exposure** - Reports exposing personal information of the Backend Operator
-    + **Bystander Personal Exposure** - Reports exposing personal information of arbitrary Bystanders
+    + **Bystander Personal Exposure** - Reports exposing personal information of arbitrary Bystanders (*FIXME:* Add example.)
     + **Private Infrastructure Exposure** - Reports exposing private infrastructure details -- *eg* a report includes traceroute output which reveals internal IP addresses near the Probe Operator.
   - **Illegal Data** - Illegal data distinct from privacy exposing data -- *eg* child pornography
   - **Injection-Attack Data** - Data containing injection attacks -- *eg* XSS vectors which end up in published analysis websites.  *eg* Terminal escape vectors which compromise Backend Operators when viewing logs.  *eg* A maliciously crafted test deck compromises Ooni-Probe or a test helper due to parsing bugs or similar attack vectors.
 
 ### Bad Non-Report Data
+
+*FIXME:* What about linking or correlating different data sources, such as to deanonymize various roles?
 
 **"Toxic" Non-Report Data** - This potential data gathered "out of band" represents a risk to various roles.
 
@@ -94,6 +96,8 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 **Direct Denial of Service** <a id="direct-denial-of-service"></a>
 
+*FIXME:* What about Publisher, distinct from Collector?  Separate those roles.
+
 *Note:* This section excludes DOS against non-Ooni infrastructure which is leveraged by Ooni infrastructure.  See [Leveraged Attacks](Threats#wiki-leveraged-attacks) below.
 
   - **Ooni-Probe DOS** - Resource usage patterns of Ooni-Probe allow remote attackers to incapacitate the host it runs on. *eg* An `HTTP` net test reads and stores an HTTP response of arbirarily large size, and a malicious web server consumes all disk on the Ooni-Probe host.
@@ -103,14 +107,17 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 **Leveraged Attacks** <a id="leveraged-attacks"></a>
 
+*FIXME:* Add "unintended DOS" cases.
+
 These threats involve abusing Ooni infrastructure to attack other systems.
 
 *Note:* This includes DOS against external services, in contrast to [Direct Denial of Service](Threats#wiki-direct-denial-of-service) above.
 
   - **Ooni-Probe Intra-Host Leveraged Attack** - A vulnerability in Ooni-Probe allows a remote attacker to attack other processes on the Ooni-Probe host. *eg* A user is running a service which accepts connections only from localhost, and a malicious test input causes Ooni-Probe to reflect an attack vector to that internal third-party service.
   - **Ooni-Probe Extra-Host Leveraged Attack** - A vulnerability in Ooni-Probe allows a remote attacker to attack other hosts via the Ooni-Probe process. *eg* A malicious input causes Ooni-Probe to forware a remote expoit to a vulnerable third party web server.
-  - **oonib Shared Virtual Machine Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other resources on the same virtual machine. *eg* A single VM hosts both oonib and an unrelated service, and a test helper provides a proxy service which is used to connect to the other service through `localhost`.
+  - **oonib Intra-Host Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other resources on the same virtual machine. *eg* A single VM hosts both oonib and an unrelated service, and a test helper provides a proxy service which is used to connect to the other service through `localhost`.
   - **oonib Shared Hardware Leveraged Attack** - A vulnerability in an oonib VM allows compromise of a service on a separate VM on the same hardware. *eg* The virtualization on a hardware host insufficiently protects resources between VMs, and an oonib vulnerability allows a remote attacker to consume so many resources as to DOS the other VMs. *eg* The virtualization has a vulnerability allowing a compromised oonib vm to compromise other vms or the base OS.
+  - **oonib Extra-Host Attack** - *FIXME:* Define this.
   - **`mlab-ns` Intra-Host Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
   - **`mlab-ns` Extra-Host Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on different hosts. *eg* A network vulnerability in `mlab-ns` allows a remote attacker to forward traffic to another host on the same internal network. *eg* A vulnerability in `mlab-ns` allows an attacker to supply malicious test helper or collector addresses to Ooni-Probe to leverage a DOS or other attack.
 
@@ -156,7 +163,7 @@ This table contains a brainstorm of potential threats along with which roles are
 
 These are potential exceptions or edgecases in the impacts above.
 
-<a id="impact-a">a.</a> The Analyst is affected if liable for explosing Probe network infrastructure.
+<a id="impact-a">a.</a> The Analyst is affected if liable for exposing Probe network infrastructure.
 
 <a id="impact-b">b.</a> The Analyst or Publisher is affected if held liable for inaccurate data.
 

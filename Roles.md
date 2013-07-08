@@ -40,6 +40,8 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 
 ### `mlab-ns` Operator
 
+*FIXME:* Change this to generic "directory service operator".
+
 **Behavior:** The `mlab-ns` Operator maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB.
 
 *Note:* `mlab-ns` should not to be confused with `DNS`.
@@ -49,6 +51,8 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 **Behavior:** A Probe Operator runs `ooni-probe` and typically examines test results, as well as publishing them to a collector.
 
 ### Publisher
+
+*FIXME:* The Publisher publishes data from collectors.
 
 **Behavior:** A Publisher stores and makes the collected OONI data available to the public, including Analysts.
 
