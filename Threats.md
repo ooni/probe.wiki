@@ -101,7 +101,7 @@ This category represents a risk to privacy due to correlation from multiple data
   - **Ooni-Probe Compromise via Collector** - A vulnerability in the Collector lookup mechanism, or Collector client allows a malicious lookup service (such as `mlab-ns`) or collector to compromise the Ooni-Probe host.
   - **oonib Compromise via Test Helper** - A vulnerability in a test helper allows a remote attacker to compromise the oonib host.
   - **oonib Compromise via Collector** - A vulnerability in the collector allows a remote attacker to compromise the oonib host.
-  - **`mlab-ns` Compromise via client** - A vulnerability in `mlab-ns` allows a remote attacker to compromise the `mlab-ns` host.
+  - **mlab-ns Compromise via client** - A vulnerability in `mlab-ns` allows a remote attacker to compromise the `mlab-ns` host.
 
 **Direct Denial of Service** <a id="direct-denial-of-service"></a>
 
@@ -111,7 +111,7 @@ This category represents a risk to privacy due to correlation from multiple data
   - **Test Helper DOS** - Resource usage patterns of a test helper allow remote attackers to incapacitate the host it runs on. *eg* An `HTTP` test helper reads and stores an HTTP request of arbirarily large size, and a malicious web server consumes all disk on the test helper host. *eg* A test helper performs reverse DNS lookups based on an incoming request, and the time or other cost of the DNS lookup is larger than the initial malicious client's request; meanwhile an unlimited number of client requests are accepted and honored.
   - **Collector DOS** - Resource usage patterns of a collector allow remote attackers to incapacitate the host it runs on. *eg* Recording an infinitely long report fills up the disk, preventing other reporting.
   - **Publisher DOS** - Resource usage patterns of Publisher infrastructure allow remote attackers to incapacitate that infrastructure -- *eg* Report aggregation decompresses data in reports and a malicious report contains a compression bomb, leading to DOS of space or memory in Publisher infrastructure.
-  - **`mlab-ns` DOS** - Resource usage patterns of `mlab-ns` allow remote attackers to incapacitate the host it runs on. *eg* Malicious clients open and hold a large number of `TCP` connections without making a request until the `mlab-ns` host runs out of available sockets, preventing legitimate requests.
+  - **mlab-ns DOS** - Resource usage patterns of `mlab-ns` allow remote attackers to incapacitate the host it runs on. *eg* Malicious clients open and hold a large number of `TCP` connections without making a request until the `mlab-ns` host runs out of available sockets, preventing legitimate requests.
 
 **Leveraged Attacks** <a id="leveraged-attacks"></a>
 
@@ -126,8 +126,8 @@ These threats involve abusing Ooni infrastructure to attack other systems.
   - **oonib localhost Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other resources on the same virtual machine. *eg* A single VM hosts both oonib and an unrelated service, and a test helper provides a proxy service which is used to connect to the other service through `localhost`.
   - **oonib Shared Hardware Leveraged Attack** - A vulnerability in an oonib VM allows compromise of a service on a separate VM on the same hardware. *eg* The virtualization on a hardware host insufficiently protects resources between VMs, and an oonib vulnerability allows a remote attacker to consume so many resources as to DOS the other VMs. *eg* The virtualization has a vulnerability allowing a compromised oonib vm to compromise other vms or the base OS.
   - **oonib Extra-Host Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other hosts.
-  - **`mlab-ns` localhost Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
-  - **`mlab-ns` Extra-Host Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on different hosts. *eg* A network vulnerability in `mlab-ns` allows a remote attacker to forward traffic to another host on the same internal network. *eg* A vulnerability in `mlab-ns` allows an attacker to supply malicious test helper or collector addresses to Ooni-Probe to leverage a DOS or other attack.
+  - **mlab-ns localhost Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
+  - **mlab-ns Extra-Host Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on different hosts. *eg* A network vulnerability in `mlab-ns` allows a remote attacker to forward traffic to another host on the same internal network. *eg* A vulnerability in `mlab-ns` allows an attacker to supply malicious test helper or collector addresses to Ooni-Probe to leverage a DOS or other attack.
 
 
 ## Impacts
