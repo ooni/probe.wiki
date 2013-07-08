@@ -173,8 +173,8 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-probe-operator-personal-exposure"></a>[Probe Operator Personal Exposure](Threats#wiki-probe-operator-personal-exposure) | ✓ XXX |   |   |   |   | ✓ | ✓ XXX |   |
 | <a id="impact-of-backend-operator-usage-exposure"></a>[Backend Operator Usage Exposure](Threats#wiki-backend-operator-usage-exposure) | ✓ XXX | ✓ |   |   |   |   | ✓ XXX |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
-| <a id="impact-of-backend-operator-personal-exposure"></a>[Backend Operator Personal Exposure](Threats#wiki-backend-operator-personal-exposure) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
-| <a id="impact-of-bystander-personal-exposure"></a>[Bystander Personal Exposure](Threats#wiki-bystander-personal-exposure) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
+| <a id="impact-of-backend-operator-personal-exposure"></a>[Backend Operator Personal Exposure](Threats#wiki-backend-operator-personal-exposure) | ✓ XXX | ✓ |   |   |   |   | ✓ XXX |   |
+| <a id="impact-of-bystander-personal-exposure"></a>[Bystander Personal Exposure](Threats#wiki-bystander-personal-exposure) | ✓ XXX |   | ✓ |   |   |   | ✓ XXX |   |
 | <a id="impact-of-private-infrastructure-exposure"></a>[Private Infrastructure Exposure](Threats#wiki-private-infrastructure-exposure) | ✓ [A](#wiki-impact-a) | ✓ [D](#wiki-impact-d) | ✓ [G](#wiki-impact-g) | ✓ |   |   | ✓ |   |
 | <a id="impact-of-illegal-data"></a>[Illegal Data](Threats#wiki-illegal-data) | ✓ | ✓ [D](#wiki-impact-d) |   | ✓ |   |   | ✓ [K](#wiki-impact-k) | ✓ |
 | <a id="impact-of-injection-attack-data"></a>[Injection-Attack Data](Threats#wiki-injection-attack-data) | ✓ | ✓ |   |   |   | ✓ | ✓ | ✓ |
