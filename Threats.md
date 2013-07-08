@@ -138,13 +138,8 @@ This table shows concisely which roles are affected by threats.  If the impact i
 
 | Threat | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader |
 |:------ |:-------:|:----------------:|:---------:|:---------:|:------------------:|:--------------:|:---------:|:------:|
-| <a id="impact-of-accidentally-false-report-data"></a><a href="Threats#wiki-accidentally-false-report-data">Accidentally False Report Data</a> | ✓ |   |   |   |   | ✓ | ✓ [b](#wiki-impact-b) | ✓ |
-| <a id="impact-of-accidentally-bug-elided-report-data"></a><a href="Threats#wiki-accidentally-bug-elided-report-data">Accidentally Bug-Elided Report Data</a> | ✓ |   |   |   |   | ✓ | ✓ [b](#wiki-impact-b) | ✓ |
-
-| Threat | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader |
-|:------ |:-------:|:----------------:|:---------:|:---------:|:------------------:|:--------------:|:---------:|:------:|
-| <a id="impact-of-accidentally-false-report-data"></a>[Accidentally False Report Data](Threats#wiki-accidentally-false-report-data) | ? | ? | ? | ? | ? | ? | ? | ? |
-| <a id="impact-of-accidentally-bug-elided-report-data"></a>[Accidentally Bug-Elided Report Data](Threats#wiki-accidentally-bug-elided-report-data) | ? | ? | ? | ? | ? | ? | ? | ? |
+| <a id="impact-of-accidentally-false-report-data"></a>[Accidentally False Report Data](Threats#wiki-accidentally-false-report-data) | ✓ |   |   |   |   | ✓ | ✓ [b](#wiki-impact-b) | ✓ |
+| <a id="impact-of-accidentally-bug-elided-report-data"></a>[Accidentally Bug-Elided Report Data](Threats#wiki-accidentally-bug-elided-report-data) | ✓ |   |   |   |   | ✓ | ✓ [b](#wiki-impact-b) | ✓ |
 | <a id="impact-of-accidentally-operationally-elided-report-data"></a>[Accidentally Operationally-Elided Report Data](Threats#wiki-accidentally-operationally-elided-report-data) | ? | ? | ? | ? | ? | ? | ? | ? |
 | <a id="impact-of-ill-specified-report-data"></a>[Ill-Specified Report Data](Threats#wiki-ill-specified-report-data) | ✓ |   |   | ✓ [j](#wiki-impact-j) |   | ✓ | ✓ [j](#wiki-impact-j) | ✓ |
 | <a id="impact-of-maliciously-bug-falsified-report-data"></a>[Maliciously Bug-Falsified Report Data](Threats#wiki-maliciously-bug-falsified-report-data) | ? | ? | ? | ? | ? | ? | ? | ? |
