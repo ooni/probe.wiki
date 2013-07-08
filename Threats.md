@@ -146,7 +146,7 @@ These threats involve abusing Ooni infrastructure to attack other systems.
 
 This table shows concisely which roles are affected by threats.  If the impact is not obvious, the [footnotes](Threats#footnotes) below spell out special cases.
 
-| Threat | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader |
+| Threat | [Analyst](Roles#analyst) | [Backend Operator](Roles#backend-operator) | [Bystander](Roles#bystander) | [Developer](Roles#core-developer) | [`mlab-ns` Operator](Roles#mlab-ns-operator) | [Probe Operator](Roles#probe-operator) | [Publisher](Roles#publisher) | [Reader](Roles#reader) |
 |:------ |:-------:|:----------------:|:---------:|:---------:|:------------------:|:--------------:|:---------:|:------:|
 | <a id="impact-of-accidentally-false-report-data"></a>[Accidentally False Report Data](Threats#wiki-accidentally-false-report-data) | ✓ |   |   |   |   | ✓ | ✓ [B](#wiki-impact-b) | ✓ |
 | <a id="impact-of-accidentally-bug-elided-report-data"></a>[Accidentally Bug-Elided Report Data](Threats#wiki-accidentally-bug-elided-report-data) | ✓ |   |   |   |   | ✓ | ✓ [B](#wiki-impact-b) | ✓ |
