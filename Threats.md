@@ -144,8 +144,6 @@ These threats involve abusing Ooni infrastructure to attack other systems.
 
 ## Impacts
 
-*FIXME:* This table is out-of-date versus the threat taxonomy above...
-
 This table shows concisely which roles are affected by threats.  If the impact is not obvious, the [footnotes](Threats#footnotes) below spell out special cases.
 
 | Threat | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader |
@@ -218,7 +216,7 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[mlab-ns Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) | ? | ? | ? | ? | ? | ? | ? | ? |
 
 
--- Out of Date below --
+*FIXME:* Out of Date below -- These rows haven't been incorporated into the new threat taxonomy:
 
 | Threat | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader |
 |:------ |:-------:|:----------------:|:---------:|:---------:|:------------------:|:--------------:|:---------:|:------:|
