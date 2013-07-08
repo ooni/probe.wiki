@@ -1,3 +1,12 @@
+**Contents**
+ - [Threat Model](Threat-Model#threat-model)
+   + [Overview](Threat-Model#overview)
+     * [Goals](Threat-Model#goals)
+     * [Scope](Threat-Model#scope)
+     * [Process](Threat-Model#process)
+   + [TODO](Threat-Model#todo)
+
+
 # Threat Model
 
 The Threat Model is always a work in progress. Please help improve this document if you notice unaddressed relevant security aspects.
