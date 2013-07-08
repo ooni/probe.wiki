@@ -84,12 +84,12 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 This category represents a risk to privacy due to correlation from multiple data sources, including report and non-report data.
 
-    + <a id="probe-operator-usage-exposure-from-correlation" href="#wiki-probe-operator-usage-exposure-from-correlation">Probe Operator Usage Exposure From Correlation</a>
-    + <a id="probe-operator-personal-exposure-from-correlation" href="#wiki-probe-operator-personal-exposure-from-correlation">Probe Operator Personal Exposure From Correlation</a>
-    + <a id="backend-operator-usage-exposure-from-correlation" href="#wiki-backend-operator-usage-exposure-from-correlation">Backend Operator Usage Exposure From Correlation</a>
-    + <a id="backend-operator-personal-exposure-from-correlation" href="#wiki-backend-operator-personal-exposure-from-correlation">Backend Operator Personal Exposure From Correlation</a>
-    + <a id="bystander-personal-exposure-from-correlation" href="#wiki-bystander-personal-exposure-from-correlation">Bystander Personal Exposure From Correlation</a>
-    + <a id="private-infrastructure-exposure-from-correlation" href="#wiki-private-infrastructure-exposure-from-correlation">Private Infrastructure Exposure From Correlation</a>
+  - <a id="probe-operator-usage-exposure-from-correlation" href="#wiki-probe-operator-usage-exposure-from-correlation">Probe Operator Usage Exposure From Correlation</a>
+  - <a id="probe-operator-personal-exposure-from-correlation" href="#wiki-probe-operator-personal-exposure-from-correlation">Probe Operator Personal Exposure From Correlation</a>
+  - <a id="backend-operator-usage-exposure-from-correlation" href="#wiki-backend-operator-usage-exposure-from-correlation">Backend Operator Usage Exposure From Correlation</a>
+  - <a id="backend-operator-personal-exposure-from-correlation" href="#wiki-backend-operator-personal-exposure-from-correlation">Backend Operator Personal Exposure From Correlation</a>
+  - <a id="bystander-personal-exposure-from-correlation" href="#wiki-bystander-personal-exposure-from-correlation">Bystander Personal Exposure From Correlation</a>
+  - <a id="private-infrastructure-exposure-from-correlation" href="#wiki-private-infrastructure-exposure-from-correlation">Private Infrastructure Exposure From Correlation</a>
 
 ### Resource Abuse
 
