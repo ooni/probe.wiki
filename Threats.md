@@ -20,50 +20,50 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
   - Inaccuracy due to Accident
 
-    + **Accidentally False Report Data** - incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.
-    + **Accidentally Bug-Elided Report Data** - data loss due to a bug -- *eg* a bug in report file management overwrites a previous report.
-    + **Accidentally Operationally-Elided Report Data** - data lost due to an accidental service outage, or infrastructure failure.
-    + **Ill-Specified Report Data** - Someone misconceives available tests to detect a particular kind of network interference, but the test actually does not detect that kind of interference.
+    + <a id="accidentally-false-report-data" href="#wiki-accidentally-false-report-data">Accidentally False Report Data</a> - incorrect due to bug in any part of system -- client, oonib, server, pipeline, data compression algorithm, etc.
+    + <a id="accidentally-bug-elided-report-data" href="#wiki-accidentally-bug-elided-report-data">Accidentally Bug-Elided Report Data</a> - data loss due to a bug -- *eg* a bug in report file management overwrites a previous report.
+    + <a id="accidentally-operationally-elided-report-data" href="#wiki-accidentally-operationally-elided-report-data">Accidentally Operationally-Elided Report Data</a> - data lost due to an accidental service outage, or infrastructure failure.
+    + <a id="ill-specified-report-data" href="#wiki-ill-specified-report-data">Ill-Specified Report Data</a> - Someone misconceives available tests to detect a particular kind of network interference, but the test actually does not detect that kind of interference.
 
   - Inaccuracy due to Malice
 
     + Malicious behavior from outside attackers leveraging bugs in Ooni
 
-      * **Maliciously Bug-Falsified Report Data** - incorrect due to a successful attack on Ooni software itself -- *eg* a collector bug allows overwriting specific fields in previously collected reports.
-      * **Maliciously Bug-Elided Report Data** - a vulnerability allows removal of report data -- *eg* the collector allows an attacker to specify report file names, so they choose a colliding name to overwrite a target report.  *eg* a report aggregation acknowledgement protocol is exposed to an attacker, allowing them to cause reports to be removed from a local machine prior to copy to Data Publisher storage.
+      * <a id="maliciously-bug-falsified-report-data" href="#wiki-maliciously-bug-falsified-report-data">Maliciously Bug-Falsified Report Data</a> - incorrect due to a successful attack on Ooni software itself -- *eg* a collector bug allows overwriting specific fields in previously collected reports.
+      * <a id="maliciously-bug-elided-report-data" href="#wiki-maliciously-bug-elided-report-data">Maliciously Bug-Elided Report Data</a> - a vulnerability allows removal of report data -- *eg* the collector allows an attacker to specify report file names, so they choose a colliding name to overwrite a target report.  *eg* a report aggregation acknowledgement protocol is exposed to an attacker, allowing them to cause reports to be removed from a local machine prior to copy to Data Publisher storage.
 
     + Malicious behavior from outside attackers leveraging operational vulnerabilities
 
-      * **Maliciously Operationally-Falsified Report Data** - operational compromise leading to report modification -- *eg* DOS against a collector during a net-test run results in specific report field inaccuracies.
-      * **Maliciously Operationally-Elided Report Data** - operational compromise leading to report loss -- *eg* DOS against a collector during a net-test run.
+      * <a id="maliciously-operationally-falsified-report-data" href="#wiki-maliciously-operationally-falsified-report-data">Maliciously Operationally-Falsified Report Data</a> - operational compromise leading to report modification -- *eg* DOS against a collector during a net-test run results in specific report field inaccuracies.
+      * <a id="maliciously-operationally-elided-report-data" href="#wiki-maliciously-operationally-elided-report-data">Maliciously Operationally-Elided Report Data</a> - operational compromise leading to report loss -- *eg* DOS against a collector during a net-test run.
 
     + Malicious behavior from outside attackers leveraging control of non-Ooni-related network infrastructure
 
-      * **Maliciously Network-Falsified Report Data** - incorrect due to target networks or hosts identifying and behaving exceptionally to Ooni traffic.
-      * **Maliciously Network-Elided Report Data** - incorrect due to target networks or hosts identifying and behaving exceptionally to Ooni traffic.
+      * <a id="maliciously-network-falsified-report-data" href="#wiki-maliciously-network-falsified-report-data">Maliciously Network-Falsified Report Data</a> - incorrect due to target networks or hosts identifying and behaving exceptionally to Ooni traffic.
+      * <a id="maliciously-network-elided-report-data" href="#wiki-maliciously-network-elided-report-data">Maliciously Network-Elided Report Data</a> - incorrect due to target networks or hosts identifying and behaving exceptionally to Ooni traffic.
 
     + Malicious behavior from inside -- the attacker operates one or more components
 
-      * **Maliciously Probe Falsified Reports** - Generated by a malicious Probe Operator
-      * **Maliciously Probe Elided Reports** - A Probe Operator maliciously witholds report data from a collector.
-      * **Maliciously Collector-Falsified Reports** - Reports are maliciously modified by a Backend Operator
-      * **Maliciously Collector-Elided Reports** - Reports are maliciously dropped or removed by a Backend Operator
-      * **Maliciously Publisher-Falsified Reports** - Reports are maliciously modified by a Publisher
-      * **Maliciously Publisher-Elided Reports** - Reports are maliciously dropped or removed by a Publisher
-      * **Maliciously Analyst-Falsified Reports** - Reports are maliciously modified by an Analyst
-      * **Maliciously Analyst-Elided Reports** - Reports are maliciously elided by an Analyst
+      * <a id="maliciously-probe-falsified-reports" href="#wiki-maliciously-probe-falsified-reports">Maliciously Probe Falsified Reports</a> - Generated by a malicious Probe Operator
+      * <a id="maliciously-probe-elided-reports" href="#wiki-maliciously-probe-elided-reports">Maliciously Probe Elided Reports</a> - A Probe Operator maliciously witholds report data from a collector.
+      * <a id="maliciously-collector-falsified-reports" href="#wiki-maliciously-collector-falsified-reports">Maliciously Collector-Falsified Reports</a> - Reports are maliciously modified by a Backend Operator
+      * <a id="maliciously-collector-elided-reports" href="#wiki-maliciously-collector-elided-reports">Maliciously Collector-Elided Reports</a> - Reports are maliciously dropped or removed by a Backend Operator
+      * <a id="maliciously-publisher-falsified-reports" href="#wiki-maliciously-publisher-falsified-reports">Maliciously Publisher-Falsified Reports</a> - Reports are maliciously modified by a Publisher
+      * <a id="maliciously-publisher-elided-reports" href="#wiki-maliciously-publisher-elided-reports">Maliciously Publisher-Elided Reports</a> - Reports are maliciously dropped or removed by a Publisher
+      * <a id="maliciously-analyst-falsified-reports" href="#wiki-maliciously-analyst-falsified-reports">Maliciously Analyst-Falsified Reports</a> - Reports are maliciously modified by an Analyst
+      * <a id="maliciously-analyst-elided-reports" href="#wiki-maliciously-analyst-elided-reports">Maliciously Analyst-Elided Reports</a> - Reports are maliciously elided by an Analyst
 
 **"Toxic" Report Data** - whose contents is a risk for someone, even when accurate.
 
   - Privacy-compromising (actual and perceived)
-    + **Probe Operator Usage Exposure** - Reports exposing that a Probe Operator uses Ooni Probe
-    + **Probe Operator Personal Exposure** - Reports exposing personal information of the Probe Operator
-    + **Backend Operator Usage Exposure** - Reports exposing that a Backend Operator uses Ooni Probe
-    + **Backend Operator Personal Exposure** - Reports exposing personal information of the Backend Operator
-    + **Bystander Personal Exposure** - Reports exposing personal information of arbitrary Bystanders -- *eg* a test measurement makes a request to a specific user's Facebook page and includes the result in a report.
-    + **Private Infrastructure Exposure** - Reports exposing private infrastructure details -- *eg* a report includes traceroute output which reveals internal IP addresses near the Probe Operator.
-  - **Illegal Data** - Illegal data distinct from privacy exposing data -- *eg* child pornography
-  - **Injection-Attack Data** - Data containing injection attacks -- *eg* XSS vectors which end up in published analysis websites.  *eg* Terminal escape vectors which compromise Backend Operators when viewing logs.  *eg* A maliciously crafted test deck compromises Ooni-Probe or a test helper due to parsing bugs or similar attack vectors.
+    + <a id="probe-operator-usage-exposure" href="#wiki-probe-operator-usage-exposure">Probe Operator Usage Exposure</a> - Reports exposing that a Probe Operator uses Ooni Probe
+    + <a id="probe-operator-personal-exposure" href="#wiki-probe-operator-personal-exposure">Probe Operator Personal Exposure</a> - Reports exposing personal information of the Probe Operator
+    + <a id="backend-operator-usage-exposure" href="#wiki-backend-operator-usage-exposure">Backend Operator Usage Exposure</a> - Reports exposing that a Backend Operator uses Ooni Probe
+    + <a id="backend-operator-personal-exposure" href="#wiki-backend-operator-personal-exposure">Backend Operator Personal Exposure</a> - Reports exposing personal information of the Backend Operator
+    + <a id="bystander-personal-exposure" href="#wiki-bystander-personal-exposure">Bystander Personal Exposure</a> - Reports exposing personal information of arbitrary Bystanders -- *eg* a test measurement makes a request to a specific user's Facebook page and includes the result in a report.
+    + <a id="private-infrastructure-exposure" href="#wiki-private-infrastructure-exposure">Private Infrastructure Exposure</a> - Reports exposing private infrastructure details -- *eg* a report includes traceroute output which reveals internal IP addresses near the Probe Operator.
+  - <a id="illegal-data" href="#wiki-illegal-data">Illegal Data</a> - Illegal data distinct from privacy exposing data -- *eg* child pornography
+  - <a id="injection-attack-data" href="#wiki-injection-attack-data">Injection-Attack Data</a> - Data containing injection attacks -- *eg* XSS vectors which end up in published analysis websites.  *eg* Terminal escape vectors which compromise Backend Operators when viewing logs.  *eg* A maliciously crafted test deck compromises Ooni-Probe or a test helper due to parsing bugs or similar attack vectors.
 
 ### Bad Non-Report Data
 
@@ -72,24 +72,24 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 *Note:* This is distinct from [Bad Report Data](Threats#bad-report-data).  In the case of Bad Report Data, an attacker manipulates the storage/publication of the data, *or* they use the publicly available report data to subvert privacy assumptions.  In this section, an attacker relies on non-report data such as web server logs, proxy logs, etc...
 
   - Privacy-compromising (actual and perceived)
-    + **Probe Operator Usage Exposure From Traffic** - Network traffic exposing that a Probe Operator uses Ooni Probe -- *eg* An HTTP Net-Test has an identifiable signature gathered from the target web server.  *eg* An SSL Net-Test has an identifiable signature gathered from passive traffic recording of a handshake.
-    + **Probe Operator Usage Exposure From Local Forensics** - A forensic examination of a Probe Operator's host reveals the use and history of Ooni Probe operation.
-    + **Probe Operator Personal Exposure From Traffic** - Network traffic exposing personal information of the Probe Operator -- *eg* Net-Test traffic includes filesystem paths, revealing the user name.
-    + **Backend Operator Usage Exposure From Traffic** - Network hardware may passively log connections to a test helper, collector, `mlab-ns`, or any other relevant infrastructure, revealing that the Backend Operator runs those services.
-    + **Backend Operator Personal Exposure From Traffic** - Network hardware may passively log connections to a test helper, leading to identification of the Backend Operator -- *eg* An `http` test helper includes operating system fingerprints in response headers.
-    + **Bystander Personal Exposure From Traffic** - Network traffic exposes personal information of arbitrary Bystanders, for example, due to net test inputs supplied to a test deck. *eg* A Probe Operator provides the URL for a specific Facebook user to Ooni-Probe, and a search over passive network logs matches that particular FaceBook account.
-    + **Private Infrastructure Exposure From Traffic** - Network traffic exposing private infrastructure details -- *eg* an `HTTP` net test passes through a Bystander's transparent proxy which adds a header with its IP address.
+    + <a id="probe-operator-usage-exposure-from-traffic" href="#wiki-probe-operator-usage-exposure-from-traffic">Probe Operator Usage Exposure From Traffic</a> - Network traffic exposing that a Probe Operator uses Ooni Probe -- *eg* An HTTP Net-Test has an identifiable signature gathered from the target web server.  *eg* An SSL Net-Test has an identifiable signature gathered from passive traffic recording of a handshake.
+    + <a id="probe-operator-usage-exposure-from-local-forensics" href="#wiki-probe-operator-usage-exposure-from-local-forensics">Probe Operator Usage Exposure From Local Forensics</a> - A forensic examination of a Probe Operator's host reveals the use and history of Ooni Probe operation.
+    + <a id="probe-operator-personal-exposure-from-traffic" href="#wiki-probe-operator-personal-exposure-from-traffic">Probe Operator Personal Exposure From Traffic</a> - Network traffic exposing personal information of the Probe Operator -- *eg* Net-Test traffic includes filesystem paths, revealing the user name.
+    + <a id="backend-operator-usage-exposure-from-traffic" href="#wiki-backend-operator-usage-exposure-from-traffic">Backend Operator Usage Exposure From Traffic</a> - Network hardware may passively log connections to a test helper, collector, `mlab-ns`, or any other relevant infrastructure, revealing that the Backend Operator runs those services.
+    + <a id="backend-operator-personal-exposure-from-traffic" href="#wiki-backend-operator-personal-exposure-from-traffic">Backend Operator Personal Exposure From Traffic</a> - Network hardware may passively log connections to a test helper, leading to identification of the Backend Operator -- *eg* An `http` test helper includes operating system fingerprints in response headers.
+    + <a id="bystander-personal-exposure-from-traffic" href="#wiki-bystander-personal-exposure-from-traffic">Bystander Personal Exposure From Traffic</a> - Network traffic exposes personal information of arbitrary Bystanders, for example, due to net test inputs supplied to a test deck. *eg* A Probe Operator provides the URL for a specific Facebook user to Ooni-Probe, and a search over passive network logs matches that particular FaceBook account.
+    + <a id="private-infrastructure-exposure-from-traffic" href="#wiki-private-infrastructure-exposure-from-traffic">Private Infrastructure Exposure From Traffic</a> - Network traffic exposing private infrastructure details -- *eg* an `HTTP` net test passes through a Bystander's transparent proxy which adds a header with its IP address.
 
 ### Deanonymizing Data Correlation
 
 This category represents a risk to privacy due to correlation from multiple data sources, including report and non-report data.
 
-    + **Probe Operator Usage Exposure From Correlation**
-    + **Probe Operator Personal Exposure From Correlation**
-    + **Backend Operator Usage Exposure From Correlation**
-    + **Backend Operator Personal Exposure From Correlation**
-    + **Bystander Personal Exposure From Correlation**
-    + **Private Infrastructure Exposure From Correlation**
+    + <a id="probe-operator-usage-exposure-from-correlation" href="#wiki-probe-operator-usage-exposure-from-correlation">Probe Operator Usage Exposure From Correlation</a>
+    + <a id="probe-operator-personal-exposure-from-correlation" href="#wiki-probe-operator-personal-exposure-from-correlation">Probe Operator Personal Exposure From Correlation</a>
+    + <a id="backend-operator-usage-exposure-from-correlation" href="#wiki-backend-operator-usage-exposure-from-correlation">Backend Operator Usage Exposure From Correlation</a>
+    + <a id="backend-operator-personal-exposure-from-correlation" href="#wiki-backend-operator-personal-exposure-from-correlation">Backend Operator Personal Exposure From Correlation</a>
+    + <a id="bystander-personal-exposure-from-correlation" href="#wiki-bystander-personal-exposure-from-correlation">Bystander Personal Exposure From Correlation</a>
+    + <a id="private-infrastructure-exposure-from-correlation" href="#wiki-private-infrastructure-exposure-from-correlation">Private Infrastructure Exposure From Correlation</a>
 
 ### Resource Abuse
 
@@ -97,21 +97,21 @@ This category represents a risk to privacy due to correlation from multiple data
 
 **Direct Compromise**
 
-  - **Ooni-Probe Compromise via Net-Test** - A vulnerability in a Net-Test allows the network or measurement target hosts to compromise the Ooni-Probe host.
-  - **Ooni-Probe Compromise via Collector** - A vulnerability in the Collector lookup mechanism, or Collector client allows a malicious lookup service (such as `mlab-ns`) or collector to compromise the Ooni-Probe host.
-  - **oonib Compromise via Test Helper** - A vulnerability in a test helper allows a remote attacker to compromise the oonib host.
-  - **oonib Compromise via Collector** - A vulnerability in the collector allows a remote attacker to compromise the oonib host.
-  - **mlab-ns Compromise via client** - A vulnerability in `mlab-ns` allows a remote attacker to compromise the `mlab-ns` host.
+  - <a id="ooni-probe-compromise-via-net-test" href="#wiki-ooni-probe-compromise-via-net-test">Ooni-Probe Compromise via Net-Test</a> - A vulnerability in a Net-Test allows the network or measurement target hosts to compromise the Ooni-Probe host.
+  - <a id="ooni-probe-compromise-via-collector" href="#wiki-ooni-probe-compromise-via-collector">Ooni-Probe Compromise via Collector</a> - A vulnerability in the Collector lookup mechanism, or Collector client allows a malicious lookup service (such as `mlab-ns`) or collector to compromise the Ooni-Probe host.
+  - <a id="oonib-compromise-via-test-helper" href="#wiki-oonib-compromise-via-test-helper">oonib Compromise via Test Helper</a> - A vulnerability in a test helper allows a remote attacker to compromise the oonib host.
+  - <a id="oonib-compromise-via-collector" href="#wiki-oonib-compromise-via-collector">oonib Compromise via Collector</a> - A vulnerability in the collector allows a remote attacker to compromise the oonib host.
+  - <a id="mlab-ns-compromise-via-client" href="#wiki-mlab-ns-compromise-via-client">mlab-ns Compromise via client</a> - A vulnerability in `mlab-ns` allows a remote attacker to compromise the `mlab-ns` host.
 
 **Direct Denial of Service** <a id="direct-denial-of-service"></a>
 
 *Note:* This section excludes DOS against non-Ooni infrastructure which is leveraged by Ooni infrastructure.  See [Leveraged Attacks](Threats#wiki-leveraged-attacks) below.
 
-  - **Ooni-Probe DOS** - Resource usage patterns of Ooni-Probe allow remote attackers to incapacitate the host it runs on. *eg* An `HTTP` net test reads and stores an HTTP response of arbirarily large size, and a malicious web server consumes all disk on the Ooni-Probe host.
-  - **Test Helper DOS** - Resource usage patterns of a test helper allow remote attackers to incapacitate the host it runs on. *eg* An `HTTP` test helper reads and stores an HTTP request of arbirarily large size, and a malicious web server consumes all disk on the test helper host. *eg* A test helper performs reverse DNS lookups based on an incoming request, and the time or other cost of the DNS lookup is larger than the initial malicious client's request; meanwhile an unlimited number of client requests are accepted and honored.
-  - **Collector DOS** - Resource usage patterns of a collector allow remote attackers to incapacitate the host it runs on. *eg* Recording an infinitely long report fills up the disk, preventing other reporting.
-  - **Publisher DOS** - Resource usage patterns of Publisher infrastructure allow remote attackers to incapacitate that infrastructure -- *eg* Report aggregation decompresses data in reports and a malicious report contains a compression bomb, leading to DOS of space or memory in Publisher infrastructure.
-  - **mlab-ns DOS** - Resource usage patterns of `mlab-ns` allow remote attackers to incapacitate the host it runs on. *eg* Malicious clients open and hold a large number of `TCP` connections without making a request until the `mlab-ns` host runs out of available sockets, preventing legitimate requests.
+  - <a id="ooni-probe-dos" href="#wiki-ooni-probe-dos">Ooni-Probe DOS</a> - Resource usage patterns of Ooni-Probe allow remote attackers to incapacitate the host it runs on. *eg* An `HTTP` net test reads and stores an HTTP response of arbirarily large size, and a malicious web server consumes all disk on the Ooni-Probe host.
+  - <a id="test-helper-dos" href="#wiki-test-helper-dos">Test Helper DOS</a> - Resource usage patterns of a test helper allow remote attackers to incapacitate the host it runs on. *eg* An `HTTP` test helper reads and stores an HTTP request of arbirarily large size, and a malicious web server consumes all disk on the test helper host. *eg* A test helper performs reverse DNS lookups based on an incoming request, and the time or other cost of the DNS lookup is larger than the initial malicious client's request; meanwhile an unlimited number of client requests are accepted and honored.
+  - <a id="collector-dos" href="#wiki-collector-dos">Collector DOS</a> - Resource usage patterns of a collector allow remote attackers to incapacitate the host it runs on. *eg* Recording an infinitely long report fills up the disk, preventing other reporting.
+  - <a id="publisher-dos" href="#wiki-publisher-dos">Publisher DOS</a> - Resource usage patterns of Publisher infrastructure allow remote attackers to incapacitate that infrastructure -- *eg* Report aggregation decompresses data in reports and a malicious report contains a compression bomb, leading to DOS of space or memory in Publisher infrastructure.
+  - <a id="mlab-ns-dos" href="#wiki-mlab-ns-dos">mlab-ns DOS</a> - Resource usage patterns of `mlab-ns` allow remote attackers to incapacitate the host it runs on. *eg* Malicious clients open and hold a large number of `TCP` connections without making a request until the `mlab-ns` host runs out of available sockets, preventing legitimate requests.
 
 **Leveraged Attacks** <a id="leveraged-attacks"></a>
 
@@ -121,13 +121,13 @@ These threats involve abusing Ooni infrastructure to attack other systems.
 
 *Note:* This includes DOS against external services, in contrast to [Direct Denial of Service](Threats#wiki-direct-denial-of-service) above.
 
-  - **Ooni-Probe localhost Leveraged Attack** - A vulnerability in Ooni-Probe allows a remote attacker to attack other processes on the Ooni-Probe host. *eg* A user is running a service which accepts connections only from localhost, and a malicious test input causes Ooni-Probe to reflect an attack vector to that internal third-party service.
-  - **Ooni-Probe Extra-Host Leveraged Attack** - A vulnerability in Ooni-Probe allows a remote attacker to attack other hosts via the Ooni-Probe process. *eg* A malicious input causes Ooni-Probe to forware a remote expoit to a vulnerable third party web server.
-  - **oonib localhost Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other resources on the same virtual machine. *eg* A single VM hosts both oonib and an unrelated service, and a test helper provides a proxy service which is used to connect to the other service through `localhost`.
-  - **oonib Shared Hardware Leveraged Attack** - A vulnerability in an oonib VM allows compromise of a service on a separate VM on the same hardware. *eg* The virtualization on a hardware host insufficiently protects resources between VMs, and an oonib vulnerability allows a remote attacker to consume so many resources as to DOS the other VMs. *eg* The virtualization has a vulnerability allowing a compromised oonib vm to compromise other vms or the base OS.
-  - **oonib Extra-Host Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other hosts.
-  - **mlab-ns localhost Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
-  - **mlab-ns Extra-Host Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on different hosts. *eg* A network vulnerability in `mlab-ns` allows a remote attacker to forward traffic to another host on the same internal network. *eg* A vulnerability in `mlab-ns` allows an attacker to supply malicious test helper or collector addresses to Ooni-Probe to leverage a DOS or other attack.
+  - <a id="ooni-probe-localhost-leveraged-attack" href="#wiki-ooni-probe-localhost-leveraged-attack">Ooni-Probe localhost Leveraged Attack</a> - A vulnerability in Ooni-Probe allows a remote attacker to attack other processes on the Ooni-Probe host. *eg* A user is running a service which accepts connections only from localhost, and a malicious test input causes Ooni-Probe to reflect an attack vector to that internal third-party service.
+  - <a id="ooni-probe-extra-host-leveraged-attack" href="#wiki-ooni-probe-extra-host-leveraged-attack">Ooni-Probe Extra-Host Leveraged Attack</a> - A vulnerability in Ooni-Probe allows a remote attacker to attack other hosts via the Ooni-Probe process. *eg* A malicious input causes Ooni-Probe to forware a remote expoit to a vulnerable third party web server.
+  - <a id="oonib-localhost-leveraged-attack" href="#wiki-oonib-localhost-leveraged-attack">oonib localhost Leveraged Attack</a> - A vulnerability in oonib allows an attacker to leverage an attack on other resources on the same virtual machine. *eg* A single VM hosts both oonib and an unrelated service, and a test helper provides a proxy service which is used to connect to the other service through `localhost`.
+  - <a id="oonib-shared-hardware-leveraged-attack" href="#wiki-oonib-shared-hardware-leveraged-attack">oonib Shared Hardware Leveraged Attack</a> - A vulnerability in an oonib VM allows compromise of a service on a separate VM on the same hardware. *eg* The virtualization on a hardware host insufficiently protects resources between VMs, and an oonib vulnerability allows a remote attacker to consume so many resources as to DOS the other VMs. *eg* The virtualization has a vulnerability allowing a compromised oonib vm to compromise other vms or the base OS.
+  - <a id="oonib-extra-host-leveraged-attack" href="#wiki-oonib-extra-host-leveraged-attack">oonib Extra-Host Leveraged Attack</a> - A vulnerability in oonib allows an attacker to leverage an attack on other hosts.
+  - <a id="mlab-ns-localhost-leveraged-attack" href="#wiki-mlab-ns-localhost-leveraged-attack">mlab-ns localhost Leveraged Attack</a> - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
+  - <a id="mlab-ns-extra-host-leveraged-attack" href="#wiki-mlab-ns-extra-host-leveraged-attack">mlab-ns Extra-Host Leveraged Attack</a> - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on different hosts. *eg* A network vulnerability in `mlab-ns` allows a remote attacker to forward traffic to another host on the same internal network. *eg* A vulnerability in `mlab-ns` allows an attacker to supply malicious test helper or collector addresses to Ooni-Probe to leverage a DOS or other attack.
 
 
 ## Impacts
