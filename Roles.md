@@ -30,6 +30,8 @@ Roles are abstract, and do not refer to individuals or organizations.  A particu
 
 This section defines roles and has details about what features and security properties each role relies on.  (*Note:* Feature and security property reliance is not complete; see [TODO](Roles#todo).)
 
+The potential security risk for each role is represented as a column in the [Impacts](Threats#impacts) table.
+
 ### Analyst
 
 **Behavior:** An Analyst examines Ooni data and publishes their analysis.
