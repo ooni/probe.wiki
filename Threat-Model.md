@@ -9,8 +9,6 @@
 
 # Threat Model
 
-The Threat Model is always a work in progress. Please help improve this document if you notice unaddressed relevant security aspects.
-
 This page is an overview defining the goals and process.  See also:
 
 * [[Roles]]
@@ -23,9 +21,9 @@ This page is an overview defining the goals and process.  See also:
 
 The three primary goals of this document are:
 
-1. To define which assumptions different users of Ooni can justifiably rely upon, depending on their particular roles, use cases, and risk tolerances;
-2. For the Ooni developers and operators to decide which of these reliance relationships are technical goals for Ooni through its development; and
-3. To reason about security issues such as evaluating a potential vulnerability, either post-hoc or in an anticipatory manner.
+1. *Role and Use Case Definition* - To define which assumptions different users of Ooni can justifiably rely upon, depending on their particular roles, use cases, and risk tolerances;
+2. *Scope Definition* - For the Ooni developers and operators to decide which of these reliance relationships are technical goals for Ooni through its development; and
+3. *Security Evaluation* - To reason about security issues such as evaluating a potential vulnerability, either post-hoc or in an anticipatory manner.
 
 ### Scope
 
