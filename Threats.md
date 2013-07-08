@@ -159,7 +159,7 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-maliciously-operationally-elided-report-data"></a>[Maliciously Operationally-Elided Report Data](Threats#wiki-maliciously-operationally-elided-report-data) | ✓ | ✓ |   |   |   |   | ✓ [B](#wiki-impact-b) | ✓ |
 | <a id="impact-of-maliciously-network-falsified-report-data"></a>[Maliciously Network-Falsified Report Data](Threats#wiki-maliciously-network-falsified-report-data) | ✓ |   | ✓ [F](#wiki-impact-f) |   |   | ✓ | ✓ [L](#wiki-impact-l) | ✓ |
 | <a id="impact-of-maliciously-network-elided-report-data"></a>[Maliciously Network-Elided Report Data](Threats#wiki-maliciously-network-elided-report-data) | ✓ |   | ✓ [F](#wiki-impact-f) |   |   | ✓ | ✓ [L](#wiki-impact-l) | ✓ |
-| <a id="impact-of-maliciously-probe-falsified-reports"></a>[Maliciously Probe-Falsified Reports](Threats#wiki-maliciously-probe-falsified-reports) | ✓ |   |   |   |   |   | ✓ [L](#wiki-impact-l) | ✓ |
+| <a id="impact-of-maliciously-probe-falsified-reports"></a>[Maliciously Probe-Falsified Reports](Threats#wiki-maliciously-probe-falsified-reports) | ✓ |   |   |   |   | [☠](Threats#wiki-impact-innate)  | ✓ [L](#wiki-impact-l) | ✓ |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-maliciously-probe-elided-reports"></a>[Maliciously Probe Elided Reports](Threats#wiki-maliciously-probe-elided-reports) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
 | <a id="impact-of-maliciously-collector-falsified-reports"></a>[Maliciously Collector-Falsified Reports](Threats#wiki-maliciously-collector-falsified-reports) | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ | ?✓ |
@@ -233,6 +233,7 @@ This table shows concisely which roles are affected by threats.  If the impact i
 
 These are potential exceptions or edgecases in the impacts above.
 
+ - <a id="impact-innate">☠.</a> The given role is operated by a malicious inside attacker in these cases.
  - <a id="impact-a">A.</a> The Analyst is affected if liable for exposing Probe network infrastructure.
  - <a id="impact-b">B.</a> The Analyst or Publisher is affected if held liable for inaccurate data.
  - <a id="impact-c">C.</a> The Analyst may be affected if data synthesis causes personal information to be more exposed.
