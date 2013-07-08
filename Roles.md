@@ -34,9 +34,20 @@ This section defines roles and has details about what features and security prop
 
 **Behavior:** An Analyst examines Ooni data and publishes their analysis.
 
+**Reliances:** An Analyst relies on:
+
+ - The [Publisher](Roles#publisher) to provide accurate, complete data.
+ - The [Net-Test Developer](Roles#net-test-developer) to provide accurate descriptions of test specifications.
+ - The [Publisher](Roles#publisher) and [Net-Test Developer](Roles#net-test-developer) to provide report data that:
+   + protects the privacy of [Probe Operator](Roles#probe-operator) and [Bystander](Roles#bystander), including both personal information as well as private network infrastructure data.
+   + is free from injection attack vectors (such as [XSS](https://en.wikipedia.org/wiki/Cross-site_scripting) vectors).
+   + is free from illegal data such as child pornography.
+
 ### Backend operator
 
 **Behavior:** A Backend Operator runs `oonib` and maintains the required infrastructure to support that.
+
+**Reliances:** *FIXME*
 
 ### Bystanders
 
@@ -44,15 +55,21 @@ This section defines roles and has details about what features and security prop
 
 This is distinct from all other roles.  For example, a vulnerability in `oonib` could allow an attacker to compromise a Backend Operator, but in that case the Backend Operator is not considered a Bystander.
 
+**Reliances:** *FIXME*
+
 ### Core Developer
 
 **Behavior:** A Core Developer develops the `ooni-probe` and `oonib` core software.
+
+**Reliances:** *FIXME*
 
 ### Net-Test Developer
 
 **Behavior:** A Net-Test Developer develops Net-Tests which measure specific network behavior.
 
 This role is distinct from Core Developer because we anticipate Net-Test contributions from a large community.
+
+**Reliances:** *FIXME*
 
 ### `mlab-ns` Operator
 
@@ -62,9 +79,13 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 
 *Note:* `mlab-ns` should not to be confused with `DNS`.
 
+**Reliances:** *FIXME*
+
 ### Probe Operator
 
 **Behavior:** A Probe Operator runs `ooni-probe` and typically examines test results, as well as publishing them to a collector.
+
+**Reliances:** *FIXME*
 
 ### Publisher
 
@@ -72,9 +93,13 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 
 **Behavior:** A Publisher stores and makes the collected OONI data available to the public, including Analysts.
 
+**Reliances:** *FIXME*
+
 ### Reader
 
 **Behavior:** A Reader accesses published Ooni data or an Analysis thereof.  An Analyst is therefore also a Reader.
+
+**Reliances:** *FIXME*
 
 
 ## TODO
