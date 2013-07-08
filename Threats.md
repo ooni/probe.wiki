@@ -115,18 +115,18 @@ This category represents a risk to privacy due to correlation from multiple data
 
 **Leveraged Attacks** <a id="leveraged-attacks"></a>
 
-*FIXME:* Add "unintended DOS" cases.
+*FIXME:* Add "unintended DOS" cases - These would be DOS problems due to accident or bugs, rather than malice.
 
 These threats involve abusing Ooni infrastructure to attack other systems.
 
 *Note:* This includes DOS against external services, in contrast to [Direct Denial of Service](Threats#wiki-direct-denial-of-service) above.
 
-  - **Ooni-Probe Intra-Host Leveraged Attack** - A vulnerability in Ooni-Probe allows a remote attacker to attack other processes on the Ooni-Probe host. *eg* A user is running a service which accepts connections only from localhost, and a malicious test input causes Ooni-Probe to reflect an attack vector to that internal third-party service.
+  - **Ooni-Probe localhost Leveraged Attack** - A vulnerability in Ooni-Probe allows a remote attacker to attack other processes on the Ooni-Probe host. *eg* A user is running a service which accepts connections only from localhost, and a malicious test input causes Ooni-Probe to reflect an attack vector to that internal third-party service.
   - **Ooni-Probe Extra-Host Leveraged Attack** - A vulnerability in Ooni-Probe allows a remote attacker to attack other hosts via the Ooni-Probe process. *eg* A malicious input causes Ooni-Probe to forware a remote expoit to a vulnerable third party web server.
-  - **oonib Intra-Host Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other resources on the same virtual machine. *eg* A single VM hosts both oonib and an unrelated service, and a test helper provides a proxy service which is used to connect to the other service through `localhost`.
+  - **oonib localhost Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other resources on the same virtual machine. *eg* A single VM hosts both oonib and an unrelated service, and a test helper provides a proxy service which is used to connect to the other service through `localhost`.
   - **oonib Shared Hardware Leveraged Attack** - A vulnerability in an oonib VM allows compromise of a service on a separate VM on the same hardware. *eg* The virtualization on a hardware host insufficiently protects resources between VMs, and an oonib vulnerability allows a remote attacker to consume so many resources as to DOS the other VMs. *eg* The virtualization has a vulnerability allowing a compromised oonib vm to compromise other vms or the base OS.
-  - **oonib Extra-Host Attack** - *FIXME:* Define this.
-  - **`mlab-ns` Intra-Host Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
+  - **oonib Extra-Host Leveraged Attack** - A vulnerability in oonib allows an attacker to leverage an attack on other hosts.
+  - **`mlab-ns` localhost Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
   - **`mlab-ns` Extra-Host Leveraged Attack** - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on different hosts. *eg* A network vulnerability in `mlab-ns` allows a remote attacker to forward traffic to another host on the same internal network. *eg* A vulnerability in `mlab-ns` allows an attacker to supply malicious test helper or collector addresses to Ooni-Probe to leverage a DOS or other attack.
 
 
