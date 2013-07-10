@@ -79,6 +79,8 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Bad Non-Report Data
 
+*FIXME:* Add injection attacks here.
+
 **"Toxic" Non-Report Data** - This potential data gathered "out of band" represents a risk to various roles.
 
 *Note:* This is distinct from [Bad Report Data](Threats#bad-report-data).  In the case of Bad Report Data, an attacker manipulates the storage/publication of the data, *or* they use the publicly available report data to subvert privacy assumptions.  In this section, an attacker relies on non-report data such as web server logs, proxy logs, etc...
