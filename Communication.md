@@ -2,14 +2,14 @@
  - [Communication Venues](Communication#communication-venues)
    + [Weekly Meeting](Communication#weekly-meeting)
    + [Team Contact Info](Communication#team-contact-info)
-     * [[Tom Lowenthal](http://tomlowenthal.com)](Communication#[tom-lowenthal](http://tomlowenthal.com))
-     * [Nathan Wilcox ([Least Authority](https://leastauthority.com))](Communication#nathan-wilcox-([least-authority](https://leastauthority.com)))
-     * [Daira Hopwood ([Least Authority](https://leastauthority.com))](Communication#daira-hopwood-([least-authority](https://leastauthority.com)))
-     * [Stephen Soltesz ([MLab](http://measurementlab.net/))](Communication#stephen-soltesz-([mlab](http://measurementlab.net/)))
-     * [Meredith Whittaker ([MLab](http://measurementlab.net/))](Communication#meredith-whittaker-([mlab](http://measurementlab.net/)))
-     * [Isis Agora Lovecruft ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))](Communication#isis-agora-lovecruft-([tor](https://www.torproject.org)/[ooni](https://ooni.torproject.org)))
-     * [Jacob Appelbaum  ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))](Communication#jacob-appelbaum--([tor](https://www.torproject.org)/[ooni](https://ooni.torproject.org)))
-     * [Aaron Gibson  ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))](Communication#aaron-gibson--([tor](https://www.torproject.org)/[ooni](https://ooni.torproject.org)))
+     * [Tom Lowenthal](Communication#tom-lowenthal)
+     * [Nathan Wilcox](Communication#nathan-wilcox-least-authority) ([Least Authority](https://leastauthority.com))
+     * [Daira Hopwood](Communication#daira-hopwood-least-authority) ([Least Authority](https://leastauthority.com))
+     * [Stephen Soltesz](Communication#stephen-soltesz-mlab) ([MLab](http://measurementlab.net/))
+     * [Meredith Whittaker](Communication#meredith-whittaker-mlab) ([MLab](http://measurementlab.net/))
+     * [Isis Agora Lovecruft](Communication#isis-agora-lovecruft-torooni) ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
+     * [Jacob Appelbaum](Communication#jacob-appelbaum-torooni) ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
+     * [Aaron Gibson](Communication#aaron-gibson-torooni) ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
 
 
 # Communication Venues
@@ -61,14 +61,14 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * Google Hangouts: <isisgrimalkin@gmail.com>
 
 
-### Jacob Appelbaum  ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
+### Jacob Appelbaum ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
 * email: <jacob@appelbaum.net>
 * GPG fingerprint: 228F AD20 3DE9 AE7D 84E2  5265 CF9A 6F91 4193 A197
 * calendar, hangouts: <ioerror@gmail.com>
 * github: [ioerror](https://www.github.com/ioerror)
 
 
-### Aaron Gibson  ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
+### Aaron Gibson ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
 * email: <aagbsn@torproject.org>
 * github: [aagbsn](https://github.com/aagbsn)
 * hangouts: <aagbsn@extc.org>
