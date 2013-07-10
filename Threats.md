@@ -6,6 +6,7 @@
      * [Deanonymizing Data Correlation](Threats#deanonymizing-data-correlation)
      * [Resource Abuse](Threats#resource-abuse)
    + [Impacts](Threats#impacts)
+     * [Unincorporated Impacts](Threats#unincorporated-impacts)
      * [Footnotes](Threats#footnotes)
    + [TODO](Threats#todo)
 
