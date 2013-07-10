@@ -218,6 +218,8 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[mlab-ns Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) |   |   | ✓ XXX (other mlab app or arbitrary bystander) |   | ✓ |   |   |   |
 
 
+### Unincorporated Impacts
+
 *FIXME:* Out of Date below -- These rows haven't been incorporated into the new threat taxonomy:
 
 | Threat | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader |
