@@ -1,4 +1,14 @@
-Ooni's main communication tool is the [ooni-dev mailing list](https://lists.torproject.org/cgi-bin/mailman/listinfo/ooni-dev) which is [archived](https://lists.torproject.org/pipermail/ooni-dev/) publicly. The `#ooni` IRC channel on [OFTC](http://www.oftc.net/) is Ooni's main venue for real-time chat. Github is canonical code repository, issue tracker, code review tool, and documentation hub for Ooni.
+# Communication Venues
+
+ * Mailing List: [ooni-dev mailing list](https://lists.torproject.org/cgi-bin/mailman/listinfo/ooni-dev) and [web archives](https://lists.torproject.org/pipermail/ooni-dev/) - This is the main communication tool.
+ * IRC channel: `#ooni` on [OFTC](http://www.oftc.net/) - Main real-time chat venue.
+ * Code Repository, Issue Tracker, Code Review Tool, and Documentation: on [github's TheTorProject](https://github.com/TheTorProject/) organization.
+   * [ooni-probe](https://github.com/TheTorProject/ooni-probe) houses `ooni-probe` code, and the [primary wiki](https://github.com/TheTorProject/ooni-probe/wiki/_pages)
+   * [ooni-backend](https://github.com/TheTorProject/ooni-backend) houses `oonib` code.
+   * [ooni-spec](https://github.com/TheTorProject/ooni-spec) has specification documents. **Note:** These will migrate into the [primary wiki](https://github.com/TheTorProject/ooni-probe/wiki/_pages)
+   * [ooni](https://github.com/TheTorProject/ooni) seems vestigial and unused.  **FIXME:** Can someone fix this or delete that repository?
+
+## Weekly Meeting
 
 Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Eastern time, 5pm in the UK, and 6pm in central Europe. The call is held on a Google Hangout; if there are more than ten participants, we'll fall back to Uberconference. Tom sends out an agenda for the upcoming meeting during his Thursday afternoon. The meeting is open to all respectful contributors.
 
