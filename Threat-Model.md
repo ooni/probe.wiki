@@ -4,7 +4,6 @@
      * [Goals](Threat-Model#goals)
      * [Scope](Threat-Model#scope)
      * [Process](Threat-Model#process)
-   + [TODO](Threat-Model#todo)
 
 
 # Threat Model
@@ -53,16 +52,3 @@ Once a threat model is specified, a repeated audit cycle improves security:
 The end result is a document which everyone can refer to when considering threats.  The focus on reliance helps clarify reasoning about potential attacks: Select one or more relied upon assumptions, then determine how to violate them with the current architecture or implementation.
 
 This will always be incomplete, so there's an ongoing process of improving this document.  New roles, use cases, reliance assumptions, or threats may pop up.  Any time an issue isn't captured here, we augment the document and proceed through the process again for the new change.
-
-
-## TODO
-
-
-- ☑ @nathan-at-least - Transcribe the use cases, roles, and potential threats from other docs.
-- ☑ @nathan-at-least - Reformat as a table.
-- ☒ @nathan-at-least - ~~Make github issue tickets for the tasks in this document (pending team acceptance).~~
-- ☐ @nathan-at-least - Solicit feedback on this doc.
-- ☐ @nathan-at-least - Continue with the process.
-- ☐ Ask MLab about “data publisher” liability as distinct from “data analyst” in the case of false data.  (Put this off until later.)
-- ☐ Make the terminology consistent, *eg* “client” versus “probe”, “nameserver” versus “mlab-ns”, etc...
-
