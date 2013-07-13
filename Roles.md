@@ -11,7 +11,6 @@
      * [Probe Operator](Roles#probe-operator)
      * [Publisher](Roles#publisher)
      * [Reader](Roles#reader)
-   + [TODO](Roles#todo)
 
 
 # Roles
@@ -28,7 +27,7 @@ Roles are abstract, and do not refer to individuals or organizations.  A particu
 
 ## Role Definitions
 
-This section defines roles and has details about what features and security properties each role relies on.  (*Note:* Feature and security property reliance is not complete; see [TODO](Roles#todo).)
+This section defines roles and has details about what features and security properties each role relies on.  (*Note:* Feature and security property reliance is not complete; see [Ticket 135](https://github.com/TheTorProject/ooni-probe/issues/135)
 
 The potential security risk for each role is represented as a column in the [Impacts](Threats#impacts) table.
 
@@ -102,9 +101,3 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 **Behavior:** A Reader accesses published Ooni data or an Analysis thereof.  An Analyst is therefore also a Reader.
 
 **Reliances:** *FIXME*
-
-
-## TODO
-
-- ☐ @nathan-at-least - Add features and security reliance properties to each role.
-
