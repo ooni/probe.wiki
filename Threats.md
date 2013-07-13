@@ -8,7 +8,6 @@
    + [Impacts](Threats#impacts)
      * [Unincorporated Impacts](Threats#unincorporated-impacts)
      * [Footnotes](Threats#footnotes)
-   + [TODO](Threats#todo)
 
 
 # Threats
@@ -252,11 +251,3 @@ These are potential exceptions or edgecases in the impacts above.
  - <a id="impact-k">K.</a> The Publisher or Analyst may be affected if report findings contain "illegal data" in various jurisdictions.
  - <a id="impact-l">L.</a> The Publisher is affected if held liable for maliciously false data.
  - <a id="impact-m">M.</a> The Publisher is affected if held liable for maliciously incomplete data.
-
-
-## TODO
-
-- ☐ Put confidential developer contact information next to any reference to confidential disclosure.
-- ☐ Ask MLab about “data publisher” liability as distinct from “data analyst” in the case of false data.  (Put this off until later.)
-- ☐ Make the terminology consist “client” versus “probe”, “nameserver” versus “mlab-ns”, etc...
-
