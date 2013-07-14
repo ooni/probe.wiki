@@ -5,16 +5,41 @@ Initial Release Use Cases
 
 ### User Features
 
-* A field operator downloads and installs Ooni on a dedicated test-bench machine, goes to a specific location on the network and tests against M-Lab backends.
-* Ooni runs on the command line, on a Debian stable laptop.
+A field operator, who is well trained [Probe Operator](Roles#probe-operator), downloads and installs `ooni-probe` on a dedicated test-bench machine, goes to a specific location on the network and tests against `oonib` on M-Lab infrastructure, provided by the [Backend Operator](Roles#backend-operator):
+
+1. The [Probe Operator](Roles#probe-operator) installs `ooni-probe` on a dedicated test-bench machine.
+  * This machine is configured to minimize interference with `ooni-probe` measurements.  For example, it should not run other networking applications.
+1. The [Probe Operator](Roles#probe-operator) invokes `ooni-probe` with an MLab-specific configuration which includes directory service connection details.
+  1. `ooni-probe` contacts a directory service, provided by the [`mlab-ns` Operator](Roles#mlab-ns-operator), and learns connection info for collector(s) and test helpers.
+  1. `ooni-probe` contacts a collector, provided by a [Backend Operator](Roles#backend-operator), to fetch test deck(s).
+  1. `ooni-probe` executes net-tests as specified by the test deck; these may interact test helpers, provided by a [Backend Operator]; they also interact with unaffiliated sites and network infrastructure.
+  1. As `ooni-probe` executes net-tests, it updates a report on the collector, provided by the [Backend Operator](Roles#backend-operator).
+1. If the [Probe Operator](Roles#probe-operator) is sensitive to [forensics risk](Threats#wiki-probe-operator-usage-exposure-from-local-forensics), they take precautions to sanitize the probe machine or network infrastructure.
+
+* **Note:** `ooni-probe` runs on the command line, on a Debian stable laptop.
 
 
 ### M-Lab Deployment & Management
 
-* The Ooni/M-Lab team  are aware of the overall level of functionality of Ooni across M-Lab.
+* The Ooni/M-Lab team are aware of the overall level of functionality of Ooni across M-Lab.
 * The Ooni/M-Lab team identify a new build of Ooni, and conclude that it is stable and ready to deploy on M-Lab.
 * The Ooni/M-Lab team non-destructively upgrade all of M-Lab infrastructure to a new stable build of Ooni.
 
+**Roles:**
+* The Ooni team plays the role of [Core Developer](Roles#core-developer) and is responsible for clearly documenting `oonib`, `ooni-probe`, and the integration interface with `mlab-ns`.
+* The MLab team plays the role of [Publisher](Roles#publisher), and is responsible for aggregating reports from `oonib` collectors and publishing that data.
+* *Both* teams play the role of [Backend Operator](Roles#backend-operator), responsible for operational management of `oonib`.  The responsibilities are distributed thusly:
+  * MLab - verifying official test inputs & test decks.
+  * Ooni - release schedule.
+  * Ooni - unit testing, package-management testing.
+  * MLab - deployment integration testing - ensuring a new release will properly deploy on MLab infrastructure.
+  * MLab - executing deployments and upgrades of new `oonib` software onto live "staging" infrastructure.
+    * MLab - Ensuring `oonib` collectors are correctly configured to serve the blessed test decks.
+  * Ooni - operational integration testing - ensuring a live staging environment performs as expected.
+  * MLab - executing deployments and upgrades of new `oonib` software onto live "production" infrastructure.
+  * Ooni - operational smoke testing - ensuring a live production environment passes basic sanity checks.
+  * MLab & Ooni - monitoring - noticing when something goes wrong.
+  * MLab & Ooni - diagnosis - determining the cause of a problem.
 
 ### Record Quality & Usefulness
 
