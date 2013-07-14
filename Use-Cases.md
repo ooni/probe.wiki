@@ -32,7 +32,7 @@ A field operator, who is well trained [Probe Operator](Roles#probe-operator), do
 
 * The Ooni team plays the role of [Core Developer](Roles#core-developer) and [Net-Test Developer](Roles#net-test-developer), so they are responsible for clearly documenting `oonib`, `ooni-probe`, and the integration interface with `mlab-ns`.
 * The MLab team plays the role of [Publisher](Roles#publisher), and is responsible for aggregating reports from `oonib` collectors and publishing that data.
-* *Both* teams play the role of [Backend Operator](Roles#backend-operator), responsible for operational management of `oonib`.  The responsibilities are distributed thusly:
+* *Both* teams play the role of [Backend Operator](Roles#backend-operator), responsible for operational management of `oonib`.  The responsibilities are separated out as follows so that there is a single organization solely responsible for a given detail.  (This reduces confusion, especially in the case of emergencies.)
   * MLab - verifying official test inputs & test decks.
   * Ooni - release schedule.
   * Ooni - unit testing, package-management testing.
