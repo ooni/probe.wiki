@@ -15,9 +15,10 @@ please take a few moments to step through this mental process:
 1. Do you understand all of the affected people's risk tolerances?
 
 If the answer to any of these is not "Yes, without doubt", then please
-disclose this issue [confidentially](Disclosure#confidential-disclosure).  Even if
-the issue seems minor, please consider the potential situations of the
-userbase, and remember that you may not be aware of who those people are.
+disclose this issue [confidentially](Disclosure#confidential-disclosure).
+Even if the issue seems minor, please consider the potential situations
+of the userbase, and remember that you may not be aware of who those
+people are.
 
 Remember, if you are too cautious, the worse that happens is a developers
 just create a bug ticket for your issue.  If you are too incautious,
