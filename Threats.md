@@ -196,8 +196,8 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-backend-operator-personal-exposure-from-correlation"></a>[Backend Operator Personal Exposure From Correlation](Threats#wiki-backend-operator-personal-exposure-from-correlation) | ✓ | ✓ | ✓ [I](#wiki-impact-i) | ✓ | ✓ |   | ✓ |   |
 | <a id="impact-of-bystander-personal-exposure-from-correlation"></a>[Bystander Personal Exposure From Correlation](Threats#wiki-bystander-personal-exposure-from-correlation) | ✓ [D](#wiki-impact-d) | ✓ | ✓ | ✓ |   | ✓ | ✓ | ✓ |
 | <a id="impact-of-private-infrastructure-exposure-from-correlation"></a>[Private Infrastructure Exposure From Correlation](Threats#wiki-private-infrastructure-exposure-from-correlation) |   | ✓ | ✓ | ✓ [K](#wiki-impact-k) | ✓ | ✓ |   |   |
-| <a id="impact-of-ooni-probe-compromise-via-net-test"></a>[Ooni-Probe Compromise via Net-Test](Threats#wiki-ooni-probe-compromise-via-net-test) |   |   |   | ✓ XXX |   | ✓ |   |   |
-| <a id="impact-of-ooni-probe-compromise-via-collector"></a>[Ooni-Probe Compromise via Collector](Threats#wiki-ooni-probe-compromise-via-collector) |   | [☠](Threats#wiki-impact-innate) |   | ✓ XXX |   | ✓ |   |   |
+| <a id="impact-of-ooni-probe-compromise-via-net-test"></a>[Ooni-Probe Compromise via Net-Test](Threats#wiki-ooni-probe-compromise-via-net-test) |   |   |   |   |   | ✓ |   |   |
+| <a id="impact-of-ooni-probe-compromise-via-collector"></a>[Ooni-Probe Compromise via Collector](Threats#wiki-ooni-probe-compromise-via-collector) |   | [☠](Threats#wiki-impact-innate) |   |   |   | ✓ |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-oonib-compromise-via-test-helper"></a>[oonib Compromise via Test Helper](Threats#wiki-oonib-compromise-via-test-helper) |   | ✓ |   |   |   |   |   |   |
 | <a id="impact-of-oonib-compromise-via-collector"></a>[oonib Compromise via Collector](Threats#wiki-oonib-compromise-via-collector) |   | ✓ |   |   |   |   |   |   |
