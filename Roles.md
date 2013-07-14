@@ -35,6 +35,8 @@ The potential security risk for each role is represented as a column in the [Imp
 
 **Behavior:** An Analyst examines Ooni data and publishes their analysis.
 
+**Responsiblity:** To publish accurate analyses.
+
 **Reliances:** An Analyst relies on:
 
  - The [Publisher](Roles#publisher) to provide accurate, complete data.
@@ -48,7 +50,12 @@ The potential security risk for each role is represented as a column in the [Imp
 
 **Behavior:** A Backend Operator runs `oonib` and maintains the required infrastructure to support that.
 
-**Reliances:** *FIXME*
+**Responsibilities:** To ensure `oonib` provides test helpers and collects reports from `ooni-probe`
+
+**Reliances:** The Backend Operator relies on:
+ - The [Probe Operator](Roles#probe-operator) to deliver accurate report data.
+ - The [Publisher](Roles#publisher) to aggregate and report data and make it public.
+ - The [`mlab-ns` Operator](Roles#mlab-ns-operator) to ensure their `oonib` instance connection details are distributed to `ooni-probe` instances.
 
 ### Bystanders
 
@@ -56,48 +63,84 @@ The potential security risk for each role is represented as a column in the [Imp
 
 This is distinct from all other roles.  For example, a vulnerability in `oonib` could allow an attacker to compromise a Backend Operator, but in that case the Backend Operator is not considered a Bystander.
 
-**Reliances:** *FIXME*
+**Responsibilities:** None.
+
+**Reliances:** Bystanders rely on all other roles to prevent abuse.
 
 ### Core Developer
 
 **Behavior:** A Core Developer develops the `ooni-probe` and `oonib` core software.
 
-**Reliances:** *FIXME*
+**Responsibilities:**
+ - Precisely document Ooni's design so that other roles understand its operation and risks.
+ - Implement `ooni-probe` and `oonib` according to the documentation.
+ - Notice discrepencies between documentation and implementation.
+ - Evaluate the impact of newly discovered security risks.
+
+**Reliances:** Core Developers rely on:
+ - The [Publisher](Roles#publisher) to vet specifications such that they can assume liability for published data.
 
 ### Net-Test Developer
 
 **Behavior:** A Net-Test Developer develops Net-Tests which measure specific network behavior.
 
-This role is distinct from Core Developer because we anticipate Net-Test contributions from a large community.
+This role is distinct from Core Developer because we anticipate Net-Test contributions from a wider community.
 
-**Reliances:** *FIXME*
+**Responsibilities:**
+ - Precisely document the design of particular net-tests so that other roles understand what it measures, its operational characteristics, and risks in running the particular net-tests.
+ - Implement net tests according to the documentation.
+ - Notice discrepencies between documentation and implementation.
+
+**Reliances:**
+ - The [Publisher](Roles#publisher) to vet specifications such that they can assume liability for published data.
 
 ### `mlab-ns` Operator
 
-*FIXME:* Change this to generic "directory service operator".
+[Issue #136](https://github.com/TheTorProject/ooni-probe/issues/136): Change this to generic "directory service operator".
 
 **Behavior:** The `mlab-ns` Operator maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB.
 
 *Note:* `mlab-ns` should not to be confused with `DNS`.
 
-**Reliances:** *FIXME*
+**Responsibilities:** Ensure `mlab-ns` correctly distributes connection details for `oonib` instances.
+
+**Reliances:** The `mlab-ns` Operator relies on:
+ - The [Backend Operator](Roles#backend-operator) to configure `oonib` to correctly register connection details.
+ - The [Core Developer](Roles#core-developer) to document operational risks to `mlab-ns` and to reduce the designed impact when possible.
 
 ### Probe Operator
 
 **Behavior:** A Probe Operator runs `ooni-probe` and typically examines test results, as well as publishing them to a collector.
 
-**Reliances:** *FIXME*
+**Responsibilities:**
+ - Have a general understanding of the potential operational impact of `ooni-probe` and the net-tests involved in the selected test deck.
+ - Execute `ooni-probe` in relevant network locations to generate report data.
+
+**Reliances:** The Probe Operator relies on:
+ - The [`mlab-ns` Operator](Roles#mlab-ns-operator) to configure `mlab-ns` to return appropriate `oonib` connection details.
+ - The [Backend Operator](Roles#backend-operator) to configure `oonib` to return appropriate test decks.  (*Note:* This assumes a use case of non-probe-operator-specified inputs.)
+ - The [Core Developer](Roles#core-developer) to document operational risks, including forensic risk if that is a concern for a particular Probe Operator.
 
 ### Publisher
 
-*FIXME:* The Publisher publishes data from collectors.
+**Behavior:** A Publisher stores and makes the collected Ooni data available to the public.
 
-**Behavior:** A Publisher stores and makes the collected OONI data available to the public, including Analysts.
+**Responsibilities:**
+ - The provide Ooni report data for [Analysts](Roles#analyst).
+ - To assume liability associated with publishing data.
+ - To vet test specifications in order to evaluate the liability they imply.
+ - To vet test decks in order to evaluate the liability particular inputs imply.
 
-**Reliances:** *FIXME*
+**Reliances:** A Publisher relies on:
+ - The [Net-Test Developer](Roles#net-test-developer) to document potential liability data collected from particular net-tests.
+ - The [Core Developer](Roles#core-developer) to document operational risks related to collecting data from `oonib`.
 
 ### Reader
 
 **Behavior:** A Reader accesses published Ooni data or an Analysis thereof.  An Analyst is therefore also a Reader.
 
-**Reliances:** *FIXME*
+**Responsibilities:** To read and learn from analyses.
+
+**Reliances:** A Reader relies on:
+ - The [Analyst](Roles#analyst) to provide accurate analyses.
+ - The [Publisher](Roles#publisher) and/or [Probe Operator](Roles#core-developer) to select relevant test inputs, such that analyses are biased as little as possible.
