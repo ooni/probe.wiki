@@ -39,8 +39,9 @@ A field operator, who is well trained [Probe Operator](Roles#probe-operator), do
   * Ooni - operational integration testing - ensuring a live staging environment performs as expected.
   * MLab - executing deployments and upgrades of new `oonib` software onto live "production" infrastructure.
   * Ooni - operational smoke testing - ensuring a live production environment passes basic sanity checks.
-  * MLab & Ooni - monitoring - noticing when something goes wrong.
-  * MLab & Ooni - diagnosis - determining the cause of a problem.
+  * MLab - infrastructure monitoring - noticing when something goes wrong with MLab networking, VM resources, etc...
+  * Ooni - application monitoring - noticing when a collector or net-test is behaving unexpectedly.
+  * MLab - Fire Fighting - Quickly responding to emergency situations.
 
 ### Record Quality & Usefulness
 
