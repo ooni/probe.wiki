@@ -15,6 +15,7 @@ A field operator, who is well trained [Probe Operator](Roles#probe-operator), do
   1. `ooni-probe` executes net-tests as specified by the test deck; these may interact test helpers, provided by a [Backend Operator](Roles#backend-operator); they also interact with unaffiliated sites and network infrastructure.
   1. As `ooni-probe` executes net-tests, it updates a report on the collector, provided by the [Backend Operator](Roles#backend-operator).
 1. If the [Probe Operator](Roles#probe-operator) is sensitive to [forensics risk](Threats#wiki-probe-operator-usage-exposure-from-local-forensics), they take precautions to sanitize the probe machine or network infrastructure.
+  * [Issue #145](https://github.com/TheTorProject/ooni-probe/issues/145): Is this an "Initial Release" use case?  If so, do we need documentation for this?
 
 * **Note:** `ooni-probe` runs on the command line, on a Debian stable laptop.
 
