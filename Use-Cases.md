@@ -27,7 +27,7 @@ A field operator, who is well trained [Probe Operator](Roles#probe-operator), do
 * The Ooni/M-Lab team non-destructively upgrade all of M-Lab infrastructure to a new stable build of Ooni.
 
 **Roles:**
-* The Ooni team plays the role of [Core Developer](Roles#core-developer) and is responsible for clearly documenting `oonib`, `ooni-probe`, and the integration interface with `mlab-ns`.
+* The Ooni team plays the role of [Core Developer](Roles#core-developer) and [Net-Test Developer](Roles#net-test-developer), so they are responsible for clearly documenting `oonib`, `ooni-probe`, and the integration interface with `mlab-ns`.
 * The MLab team plays the role of [Publisher](Roles#publisher), and is responsible for aggregating reports from `oonib` collectors and publishing that data.
 * *Both* teams play the role of [Backend Operator](Roles#backend-operator), responsible for operational management of `oonib`.  The responsibilities are distributed thusly:
   * MLab - verifying official test inputs & test decks.
