@@ -153,35 +153,35 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-accidentally-false-report-data"></a>[Accidentally False Report Data](Threats#wiki-accidentally-false-report-data) | ✓ |   |   |   |   | ✓ | ✓ [B](#wiki-impact-b) | ✓ |
 | <a id="impact-of-accidentally-bug-elided-report-data"></a>[Accidentally Bug-Elided Report Data](Threats#wiki-accidentally-bug-elided-report-data) | ✓ |   |   |   |   | ✓ | ✓ [B](#wiki-impact-b) | ✓ |
 | <a id="impact-of-accidentally-operationally-elided-report-data"></a>[Accidentally Operationally-Elided Report Data](Threats#wiki-accidentally-operationally-elided-report-data) | ✓ | ✓ |   |   |   |   | ✓ [B](#wiki-impact-b) | ✓ |
-| <a id="impact-of-ill-specified-report-data"></a>[Ill-Specified Report Data](Threats#wiki-ill-specified-report-data) | ✓ |   |   | ✓ [K](#wiki-impact-k) |   | ✓ | ✓ [K](#wiki-impact-k) | ✓ |
+| <a id="impact-of-ill-specified-report-data"></a>[Ill-Specified Report Data](Threats#wiki-ill-specified-report-data) | ✓ |   |   | ✓ [L](#wiki-impact-l) |   | ✓ | ✓ [L](#wiki-impact-l) | ✓ |
 | <a id="impact-of-maliciously-bug-falsified-report-data"></a>[Maliciously Bug-Falsified Report Data](Threats#wiki-maliciously-bug-falsified-report-data) | ✓ | ✓ |   |   |   |   | ✓ [B](#wiki-impact-b) | ✓ |
 | <a id="impact-of-maliciously-bug-elided-report-data"></a>[Maliciously Bug-Elided Report Data](Threats#wiki-maliciously-bug-elided-report-data) | ✓ | ✓ |   |   |   |   | ✓ [B](#wiki-impact-b) | ✓ |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-maliciously-operationally-falsified-report-data"></a>[Maliciously Operationally-Falsified Report Data](Threats#wiki-maliciously-operationally-falsified-report-data) | ✓ | ✓ |   |   |   |   | ✓ [B](#wiki-impact-b) | ✓ |
 | <a id="impact-of-maliciously-operationally-elided-report-data"></a>[Maliciously Operationally-Elided Report Data](Threats#wiki-maliciously-operationally-elided-report-data) | ✓ | ✓ |   |   |   |   | ✓ [B](#wiki-impact-b) | ✓ |
-| <a id="impact-of-maliciously-network-falsified-report-data"></a>[Maliciously Network-Falsified Report Data](Threats#wiki-maliciously-network-falsified-report-data) | ✓ |   | ✓ [G](#wiki-impact-g) |   |   | ✓ | ✓ [M](#wiki-impact-m) | ✓ |
-| <a id="impact-of-maliciously-network-elided-report-data"></a>[Maliciously Network-Elided Report Data](Threats#wiki-maliciously-network-elided-report-data) | ✓ |   | ✓ [G](#wiki-impact-g) |   |   | ✓ | ✓ [M](#wiki-impact-m) | ✓ |
-| <a id="impact-of-maliciously-probe-falsified-reports"></a>[Maliciously Probe-Falsified Reports](Threats#wiki-maliciously-probe-falsified-reports) | ✓ |   |   |   |   | [☠](Threats#wiki-impact-innate)  | ✓ [M](#wiki-impact-m) | ✓ |
+| <a id="impact-of-maliciously-network-falsified-report-data"></a>[Maliciously Network-Falsified Report Data](Threats#wiki-maliciously-network-falsified-report-data) | ✓ |   | ✓ [H](#wiki-impact-h) |   |   | ✓ | ✓ [N](#wiki-impact-n) | ✓ |
+| <a id="impact-of-maliciously-network-elided-report-data"></a>[Maliciously Network-Elided Report Data](Threats#wiki-maliciously-network-elided-report-data) | ✓ |   | ✓ [H](#wiki-impact-h) |   |   | ✓ | ✓ [N](#wiki-impact-n) | ✓ |
+| <a id="impact-of-maliciously-probe-falsified-reports"></a>[Maliciously Probe-Falsified Reports](Threats#wiki-maliciously-probe-falsified-reports) | ✓ |   |   |   |   | [☠](Threats#wiki-impact-innate)  | ✓ [N](#wiki-impact-n) | ✓ |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
-| <a id="impact-of-maliciously-probe-elided-reports"></a>[Maliciously Probe Elided Reports](Threats#wiki-maliciously-probe-elided-reports) | ✓ |   |   |   |   | [☠](Threats#wiki-impact-innate)  | ✓ [M](#wiki-impact-m) | ✓ |
-| <a id="impact-of-maliciously-collector-falsified-reports"></a>[Maliciously Collector-Falsified Reports](Threats#wiki-maliciously-collector-falsified-reports) | ✓ | [☠](Threats#wiki-impact-innate) |   |   |   | ✓ | ✓ [M](#wiki-impact-m) | ✓ |
-| <a id="impact-of-maliciously-collector-elided-reports"></a>[Maliciously Collector-Elided Reports](Threats#wiki-maliciously-collector-elided-reports) | ✓ | [☠](Threats#wiki-impact-innate) |   |   |   | ✓ | ✓ [M](#wiki-impact-m) | ✓ |
+| <a id="impact-of-maliciously-probe-elided-reports"></a>[Maliciously Probe Elided Reports](Threats#wiki-maliciously-probe-elided-reports) | ✓ |   |   |   |   | [☠](Threats#wiki-impact-innate)  | ✓ [N](#wiki-impact-n) | ✓ |
+| <a id="impact-of-maliciously-collector-falsified-reports"></a>[Maliciously Collector-Falsified Reports](Threats#wiki-maliciously-collector-falsified-reports) | ✓ | [☠](Threats#wiki-impact-innate) |   |   |   | ✓ | ✓ [N](#wiki-impact-n) | ✓ |
+| <a id="impact-of-maliciously-collector-elided-reports"></a>[Maliciously Collector-Elided Reports](Threats#wiki-maliciously-collector-elided-reports) | ✓ | [☠](Threats#wiki-impact-innate) |   |   |   | ✓ | ✓ [N](#wiki-impact-n) | ✓ |
 | <a id="impact-of-maliciously-publisher-falsified-reports"></a>[Maliciously Publisher-Falsified Reports](Threats#wiki-maliciously-publisher-falsified-reports) | ✓ | ✓ |   |   |   | ✓ | [☠](Threats#wiki-impact-innate) | ✓ |
 | <a id="impact-of-maliciously-publisher-elided-reports"></a>[Maliciously Publisher-Elided Reports](Threats#wiki-maliciously-publisher-elided-reports) | ✓ | ✓ |   |   |   | ✓ | [☠](Threats#wiki-impact-innate) | ✓ |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
-| <a id="impact-of-maliciously-analyst-falsified-reports"></a>[Maliciously Analyst-Falsified Reports](Threats#wiki-maliciously-analyst-falsified-reports) | [☠](Threats#wiki-impact-innate) |   |   |   |   | ✓ | ✓ [M](#wiki-impact-m) | ✓ |
-| <a id="impact-of-maliciously-analyst-elided-reports"></a>[Maliciously Analyst-Elided Reports](Threats#wiki-maliciously-analyst-elided-reports) | [☠](Threats#wiki-impact-innate) |   |   |   |   | ✓ | ✓ [M](#wiki-impact-m) | ✓ |
+| <a id="impact-of-maliciously-analyst-falsified-reports"></a>[Maliciously Analyst-Falsified Reports](Threats#wiki-maliciously-analyst-falsified-reports) | [☠](Threats#wiki-impact-innate) |   |   |   |   | ✓ | ✓ [N](#wiki-impact-n) | ✓ |
+| <a id="impact-of-maliciously-analyst-elided-reports"></a>[Maliciously Analyst-Elided Reports](Threats#wiki-maliciously-analyst-elided-reports) | [☠](Threats#wiki-impact-innate) |   |   |   |   | ✓ | ✓ [N](#wiki-impact-n) | ✓ |
 | <a id="impact-of-probe-operator-usage-exposure"></a>[Probe Operator Usage Exposure](Threats#wiki-probe-operator-usage-exposure) | ✓ [C](#wiki-impact-c) |   |   |   |   | ✓ | ✓ [C](#wiki-impact-c) |   |
 | <a id="impact-of-probe-operator-personal-exposure"></a>[Probe Operator Personal Exposure](Threats#wiki-probe-operator-personal-exposure) | ✓ [C](#wiki-impact-c) |   |   |   |   | ✓ | ✓ [C](#wiki-impact-c) |   |
 | <a id="impact-of-backend-operator-usage-exposure"></a>[Backend Operator Usage Exposure](Threats#wiki-backend-operator-usage-exposure) | ✓ [C](#wiki-impact-c) | ✓ |   |   |   |   | ✓ [C](#wiki-impact-c) |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-backend-operator-personal-exposure"></a>[Backend Operator Personal Exposure](Threats#wiki-backend-operator-personal-exposure) | ✓ [C](#wiki-impact-c) | ✓ |   |   |   |   | ✓ [C](#wiki-impact-c) |   |
 | <a id="impact-of-bystander-personal-exposure"></a>[Bystander Personal Exposure](Threats#wiki-bystander-personal-exposure) | ✓ [C](#wiki-impact-c) |   | ✓ |   |   |   | ✓ [C](#wiki-impact-c) |   |
-| <a id="impact-of-private-infrastructure-exposure"></a>[Private Infrastructure Exposure](Threats#wiki-private-infrastructure-exposure) | ✓ [A](#wiki-impact-a) | ✓ [E](#wiki-impact-e) | ✓ [H](#wiki-impact-h) | ✓ |   |   | ✓ |   |
-| <a id="impact-of-illegal-data"></a>[Illegal Data](Threats#wiki-illegal-data) | ✓ | ✓ [E](#wiki-impact-e) |   | ✓ |   |   | ✓ [L](#wiki-impact-l) | ✓ |
+| <a id="impact-of-private-infrastructure-exposure"></a>[Private Infrastructure Exposure](Threats#wiki-private-infrastructure-exposure) | ✓ [A](#wiki-impact-a) | ✓ [F](#wiki-impact-f) | ✓ [I](#wiki-impact-i) | ✓ |   |   | ✓ |   |
+| <a id="impact-of-illegal-data"></a>[Illegal Data](Threats#wiki-illegal-data) | ✓ | ✓ [F](#wiki-impact-f) |   | ✓ |   |   | ✓ [M](#wiki-impact-m) | ✓ |
 | <a id="impact-of-injection-attack-data"></a>[Injection-Attack Data](Threats#wiki-injection-attack-data) | ✓ | ✓ |   |   |   | ✓ | ✓ | ✓ |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
-| <a id="impact-of-probe-operator-usage-exposure-from-traffic"></a>[Probe Operator Usage Exposure From Traffic](Threats#wiki-probe-operator-usage-exposure-from-traffic) |   |   |   | ✓ XXX |   | ✓ |   |   |
+| <a id="impact-of-probe-operator-usage-exposure-from-traffic"></a>[Probe Operator Usage Exposure From Traffic](Threats#wiki-probe-operator-usage-exposure-from-traffic) |   |   |   | ✓ [E](#wiki-impact-e) |   | ✓ |   |   |
 | <a id="impact-of-probe-operator-usage-exposure-from-local-forensics"></a>[Probe Operator Usage Exposure From Local Forensics](Threats#wiki-probe-operator-usage-exposure-from-local-forensics) |   |   |   | ✓ XXX |   | ✓ |   |   |
 | <a id="impact-of-probe-operator-personal-exposure-from-traffic"></a>[Probe Operator Personal Exposure From Traffic](Threats#wiki-probe-operator-personal-exposure-from-traffic) |   |   |   | ✓ XXX |   | ✓ |   |   |
 | <a id="impact-of-backend-operator-usage-exposure-from-traffic"></a>[Backend Operator Usage Exposure From Traffic](Threats#wiki-backend-operator-usage-exposure-from-traffic) |   | ✓ |   | ✓ |   |   |   |   |
@@ -189,11 +189,11 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-bystander-personal-exposure-from-traffic"></a>[Bystander Personal Exposure From Traffic](Threats#wiki-bystander-personal-exposure-from-traffic) |   |   | ✓ | ✓ |   | ✓ XXX |   |   |
 | <a id="impact-of-private-infrastructure-exposure-from-traffic"></a>[Private Infrastructure Exposure From Traffic](Threats#wiki-private-infrastructure-exposure-from-traffic) |   | ✓ | ✓ | ✓ XXX | ✓ | ✓ |   |   |
-| <a id="impact-of-probe-operator-usage-exposure-from-correlation"></a>[Probe Operator Usage Exposure From Correlation](Threats#wiki-probe-operator-usage-exposure-from-correlation) | ✓ | ✓ [E](#wiki-impact-e) | ✓ [H](#wiki-impact-h) | ✓ |   | ✓ | ✓ | ✓ |
-| <a id="impact-of-probe-operator-personal-exposure-from-correlation"></a>[Probe Operator Personal Exposure From Correlation](Threats#wiki-probe-operator-personal-exposure-from-correlation) | ✓ [D](#wiki-impact-d) | ✓ [E](#wiki-impact-e) | ✓ | ✓ [J](#wiki-impact-j) |   | ✓ | ✓ | ✓ |
-| <a id="impact-of-backend-operator-usage-exposure-from-correlation"></a>[Backend Operator Usage Exposure From Correlation](Threats#wiki-backend-operator-usage-exposure-from-correlation) | ✓ | ✓ | ✓ [H](#wiki-impact-h) | ✓ | ✓ |   | ✓ |   |
+| <a id="impact-of-probe-operator-usage-exposure-from-correlation"></a>[Probe Operator Usage Exposure From Correlation](Threats#wiki-probe-operator-usage-exposure-from-correlation) | ✓ | ✓ [F](#wiki-impact-f) | ✓ [I](#wiki-impact-i) | ✓ |   | ✓ | ✓ | ✓ |
+| <a id="impact-of-probe-operator-personal-exposure-from-correlation"></a>[Probe Operator Personal Exposure From Correlation](Threats#wiki-probe-operator-personal-exposure-from-correlation) | ✓ [D](#wiki-impact-d) | ✓ [F](#wiki-impact-f) | ✓ | ✓ [K](#wiki-impact-k) |   | ✓ | ✓ | ✓ |
+| <a id="impact-of-backend-operator-usage-exposure-from-correlation"></a>[Backend Operator Usage Exposure From Correlation](Threats#wiki-backend-operator-usage-exposure-from-correlation) | ✓ | ✓ | ✓ [I](#wiki-impact-i) | ✓ | ✓ |   | ✓ |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
-| <a id="impact-of-backend-operator-personal-exposure-from-correlation"></a>[Backend Operator Personal Exposure From Correlation](Threats#wiki-backend-operator-personal-exposure-from-correlation) | ✓ | ✓ | ✓ [H](#wiki-impact-h) | ✓ | ✓ |   | ✓ |   |
+| <a id="impact-of-backend-operator-personal-exposure-from-correlation"></a>[Backend Operator Personal Exposure From Correlation](Threats#wiki-backend-operator-personal-exposure-from-correlation) | ✓ | ✓ | ✓ [I](#wiki-impact-i) | ✓ | ✓ |   | ✓ |   |
 | <a id="impact-of-bystander-personal-exposure-from-correlation"></a>[Bystander Personal Exposure From Correlation](Threats#wiki-bystander-personal-exposure-from-correlation) | ✓ [D](#wiki-impact-d) | ✓ | ✓ | ✓ |   | ✓ | ✓ | ✓ |
 | <a id="impact-of-private-infrastructure-exposure-from-correlation"></a>[Private Infrastructure Exposure From Correlation](Threats#wiki-private-infrastructure-exposure-from-correlation) |   | ✓ | ✓ | ✓ XXX | ✓ | ✓ |   |   |
 | <a id="impact-of-ooni-probe-compromise-via-net-test"></a>[Ooni-Probe Compromise via Net-Test](Threats#wiki-ooni-probe-compromise-via-net-test) |   |   |   | ✓ XXX |   | ✓ |   |   |
@@ -209,11 +209,11 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-publisher-dos"></a>[Publisher DOS](Threats#wiki-publisher-dos) | ✓ |   |   |   |   |   | ✓ |   |
 | <a id="impact-of-mlab-ns-dos"></a>[mlab-ns DOS](Threats#wiki-mlab-ns-dos) | ✓ |   | ✓ XXX (other mlab apps)  |   | ✓ |   | ✓ |   |
 | <a id="impact-of-ooni-probe-localhost-leveraged-attack"></a>[Ooni-Probe localhost Leveraged Attack](Threats#wiki-ooni-probe-localhost-leveraged-attack) |   |   |   | ✓ |   | ✓ |   |   |
-| <a id="impact-of-ooni-probe-extra-host-leveraged-attack"></a>[Ooni-Probe Extra-Host Leveraged Attack](Threats#wiki-ooni-probe-extra-host-leveraged-attack) |   | ✓ [F](#wiki-impact-f) |   | ✓ |   | ✓ |   |   |
+| <a id="impact-of-ooni-probe-extra-host-leveraged-attack"></a>[Ooni-Probe Extra-Host Leveraged Attack](Threats#wiki-ooni-probe-extra-host-leveraged-attack) |   | ✓ [G](#wiki-impact-g) |   | ✓ |   | ✓ |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **`mlab-ns` Operator** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-oonib-localhost-leveraged-attack"></a>[oonib localhost Leveraged Attack](Threats#wiki-oonib-localhost-leveraged-attack) |   | ✓ |   | ✓ |   |   |   |   |
 | <a id="impact-of-oonib-shared-hardware-leveraged-attack"></a>[oonib Shared Hardware Leveraged Attack](Threats#wiki-oonib-shared-hardware-leveraged-attack) |   | ✓ | ✓ XXX (other mlab apps) | ✓ |   |   |   |   |
-| <a id="impact-of-oonib-extra-host-leveraged-attack"></a>[oonib Extra-Host Leveraged Attack](Threats#wiki-oonib-extra-host-leveraged-attack) |   | ✓ | ✓ [F](#wiki-impact-f) [I](#wiki-impact-i) | ✓ |   |   |   |   |
+| <a id="impact-of-oonib-extra-host-leveraged-attack"></a>[oonib Extra-Host Leveraged Attack](Threats#wiki-oonib-extra-host-leveraged-attack) |   | ✓ | ✓ [G](#wiki-impact-g) [J](#wiki-impact-j) | ✓ |   |   |   |   |
 | <a id="impact-of-mlab-ns-localhost-leveraged-attack"></a>[mlab-ns localhost Leveraged Attack](Threats#wiki-mlab-ns-localhost-leveraged-attack) |   |   | ✓ XXX (other mlab app) |   | ✓ |   |   |   |
 | <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[mlab-ns Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) |   |   | ✓ XXX (other mlab app or arbitrary bystander) |   | ✓ |   |   |   |
 
@@ -224,12 +224,12 @@ This table shows concisely which roles are affected by threats.  If the impact i
 
 | Threat | Analyst | Backend Operator | Bystander | Developer | `mlab-ns` Operator | Probe Operator | Publisher | Reader |
 |:------ |:-------:|:----------------:|:---------:|:---------:|:------------------:|:--------------:|:---------:|:------:|
-| Unauthorized deletion of data | ✓ |   |   |   |   |   | ✓ [N](#wiki-impact-n) | ✓ |
+| Unauthorized deletion of data | ✓ |   |   |   |   |   | ✓ [O](#wiki-impact-o) | ✓ |
 | An Ooni vulnerability exposes `mlab-ns` |   |   |   | ✓ | ✓ | ✓ |   |   |
-| A test helper is abused to expose other infrastructure |   | ✓ | ✓ [F](#wiki-impact-f) | ✓ | ✓ |   |   |   |
-| Ooni-probe is abused to expose other infrastructure (eg malicious inputs) |   |   | ✓ [F](#wiki-impact-f) | ✓ |   | ✓ |   | ✓ |
-| DoS of Ooni client, Ooni backend server, or `mlab-ns` |   | ✓ |   [F](#wiki-impact-f) | ✓ | ✓ | ✓ |   |   |
-| A test accidentally causes DoS on non-Ooni resources (origin servers, proxies, or network infrastructure) | ✓ [B](#wiki-impact-b) | ✓ | ✓ [F](#wiki-impact-f) [I](#wiki-impact-i) | ✓ |   | ✓ | ✓ | ✓ |
+| A test helper is abused to expose other infrastructure |   | ✓ | ✓ [G](#wiki-impact-g) | ✓ | ✓ |   |   |   |
+| Ooni-probe is abused to expose other infrastructure (eg malicious inputs) |   |   | ✓ [G](#wiki-impact-g) | ✓ |   | ✓ |   | ✓ |
+| DoS of Ooni client, Ooni backend server, or `mlab-ns` |   | ✓ |   [G](#wiki-impact-g) | ✓ | ✓ | ✓ |   |   |
+| A test accidentally causes DoS on non-Ooni resources (origin servers, proxies, or network infrastructure) | ✓ [B](#wiki-impact-b) | ✓ | ✓ [G](#wiki-impact-g) [J](#wiki-impact-j) | ✓ |   | ✓ | ✓ | ✓ |
 | A compromised `mlab-ns` points to unintended collector or test helper endpoints | ✓ |   |   | ✓ | ✓ | ✓ |   | ✓ |
 
 
@@ -242,13 +242,14 @@ These are potential exceptions or edgecases in the impacts above.
  - <a id="impact-b">B.</a> The Analyst or Publisher is affected if held liable for inaccurate data.
  - <a id="impact-c">C.</a> Analyst or Publisher is affected if held liable for exposing personal information
  - <a id="impact-d">D.</a> The Analyst may be affected if data synthesis causes personal information to be more exposed.
- - <a id="impact-e">E.</a> The Backend Operator is be affected if they are liable for improperly sanitizing data.
- - <a id="impact-f">F.</a> The Backend Operator or the Bystander may be affected if the target of network abuse.
- - <a id="impact-g">G.</a> The Bystander is affected if the different behaviour is not limited to the probe.
- - <a id="impact-h">H.</a> The Bystander is be affected if a censor misidentifies them as a Probe Operator.
- - <a id="impact-i">I.</a> The Bystander may be affected if using a DOS'd service.
- - <a id="impact-j">J.</a> The Developer is be affected if liable for improperly documenting Probe Operator exposure.
- - <a id="impact-k">K.</a> This case suggests Developers or Publishers need clearer public explanations of net tests.
- - <a id="impact-l">L.</a> The Publisher or Analyst may be affected if report findings contain "illegal data" in various jurisdictions.
- - <a id="impact-m">M.</a> The Publisher is affected if held liable for maliciously false data.
- - <a id="impact-n">N.</a> The Publisher is affected if held liable for maliciously incomplete data.
+ - <a id="impact-e">E.</a> The Probe Operator may be liable for selecting inputs which expose bystander personal details.
+ - <a id="impact-f">F.</a> The Backend Operator is be affected if they are liable for improperly sanitizing data.
+ - <a id="impact-g">G.</a> The Backend Operator or the Bystander may be affected if the target of network abuse.
+ - <a id="impact-h">H.</a> The Bystander is affected if the different behaviour is not limited to the probe.
+ - <a id="impact-i">I.</a> The Bystander is be affected if a censor misidentifies them as a Probe Operator.
+ - <a id="impact-j">J.</a> The Bystander may be affected if using a DOS'd service.
+ - <a id="impact-k">K.</a> The Developer is be affected if liable for improperly documenting Probe Operator exposure.
+ - <a id="impact-l">L.</a> This case suggests Developers or Publishers need clearer public explanations of net tests.
+ - <a id="impact-m">M.</a> The Publisher or Analyst may be affected if report findings contain "illegal data" in various jurisdictions.
+ - <a id="impact-n">N.</a> The Publisher is affected if held liable for maliciously false data.
+ - <a id="impact-o">O.</a> The Publisher is affected if held liable for maliciously incomplete data.
