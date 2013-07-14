@@ -16,7 +16,7 @@ This is part of Ooni's [[Threat-Model]].
 
 This document outlines hypothetical security risks for Ooni's associated [[Roles]].
 
-Security vulnerabilities do not go here!  They should be tracked as [issue tickets](https://github.com/TheTorProject/ooni-probe/issues?state=open) or if they are sensitive, please [contact the developers](Communication#team-contact-info) confidentially.  **FIXME:** Add a "confidential disclosure" page with clear instructions about how to do this - see [Ticket #141](https://github.com/TheTorProject/ooni-probe/issues/141).
+Security vulnerabilities do not go here!  They should be tracked as [issue tickets](https://github.com/TheTorProject/ooni-probe/issues?state=open) or if they are sensitive, please see [[Disclosure]].
 
 ## Taxonomy
 

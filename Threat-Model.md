@@ -13,6 +13,7 @@ This page is an overview defining the goals and process.  See also:
 * [[Roles]]
 * [[Use-Cases]]
 * [[Threats]]
+* [[Disclosure]]
 
 ## Overview
 
@@ -30,7 +31,7 @@ Given the goals above, we should emphasize a few things about the scope of this 
 
 It will necessarily include use cases, roles, or relied upon security properties which *are not* current goals for Ooni.  We want to ensure we *first* have a clear description, and *then* decide whether or not to adopt a goal for the next Ooni release.  Conflating definition and acceptance is a common source of confusion.
 
-Also, this document will not contain vulnerability details.  Instead, vulnerability descriptions should refer to this document and should either be confidentially disclosed to the developers or entered into issue tracking when the risk is low.
+Also, this document will not contain vulnerability details.  Instead, vulnerability descriptions should refer to this document and should either be [confidentially disclosed](Disclosure) to the developers or entered into issue tracking when the risk is low.
 
 ### Process
 
