@@ -48,9 +48,9 @@ A field operator, who is well trained [Probe Operator](Roles#probe-operator), do
 
 ### Record Quality & Usefulness
 
-* An employee of a human rights organization downloads tarballs of Ooni records from M-Lab. Their highly-technical analyst unpacks and examines them.
-* Published data includes only records of client-initiated active measurements.
-* Ooni's records include both the probe and backend version numbers.
+1. An [Analyst](Roles#analyst), such as an employee of a human rights organization, downloads tarballs of Ooni records from M-Lab, which serves as the [Publisher](Roles#publisher).
+1. As the [Publisher](Roles#publisher), MLab is responsible to ensure data includes only records of client-initiated active measurements.
+1. The Ooni [Core Developers](Roles#core-developer) ensures Ooni's records include both `ooni-probe` and `oonib` version numbers (for both collectors and test helpers).
 
 
 Future Release Use Cases
