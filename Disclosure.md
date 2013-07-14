@@ -45,7 +45,7 @@ Unfortunately, selecting secure software and installing it security is
 highly error prone process which depends greatly on your background and
 computer access.  We recommend joining #ooni on the `oftc.net` IRC network
 (here is a [webclient](https://webchat.oftc.net)) to ask for advice on
-security installing OTR software.
+securely installing OTR software.
 
 *Pitfall:* Do not disclose sensitive details throught this IRC channel!
 
