@@ -53,6 +53,7 @@ securely installing OTR software.
 
 Please disclose your security issue to a someone on the [[Communication]] page who:
 
+1. Is labelled as a `Disclosure Contact`
 1. Is in the ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org)) organization; *and*
 1. Has a listed OTR fingerprint.
 
@@ -78,7 +79,7 @@ below for advice.
 To increase your confidence in OTR fingerprints, and to help overcome
 the risks mentioned above, the best strategy is to distribute and share
 those fingerprints in multiple channels using decoupled technology.
-For example, check the [[Contacts]] page, and ask for confirmation in IRC,
+For example, check the [[Communication]] page, and ask for confirmation in IRC,
 and ask for confirmation in mailing lists.  This wiki is available as a
 `git` repository, so those who clone that history to a local machine
 can notice suspicious edits.
