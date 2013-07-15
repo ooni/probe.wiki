@@ -5,14 +5,14 @@ Initial Release Use Cases
 
 ### User Features
 
-A field operator, who is well trained [Probe Operator](Roles#probe-operator), downloads and installs `ooni-probe` on a dedicated test-bench machine, goes to a specific location on the network and tests against `oonib` on M-Lab infrastructure, provided by the [Backend Operator](Roles#backend-operator):
+A field operator, who is a well trained [Probe Operator](Roles#probe-operator), downloads and installs `ooni-probe` on a dedicated test-bench machine, goes to a specific location on the network and tests against `oonib` on M-Lab infrastructure, provided by the [Backend Operator](Roles#backend-operator):
 
 1. The [Probe Operator](Roles#probe-operator) installs `ooni-probe` on a dedicated test-bench machine.
   * This machine is configured to minimize interference with `ooni-probe` measurements.  For example, it should not run other networking applications.
 1. The [Probe Operator](Roles#probe-operator) invokes `ooni-probe` with an MLab-specific configuration which includes directory service connection details.
   1. `ooni-probe` contacts a directory service, provided by the [`mlab-ns` Operator](Roles#mlab-ns-operator), and learns connection info for collector(s) and test helpers.
   1. `ooni-probe` contacts a collector, provided by a [Backend Operator](Roles#backend-operator), to fetch test deck(s).
-  1. `ooni-probe` executes net-tests as specified by the test deck; these may interact test helpers, provided by a [Backend Operator](Roles#backend-operator); they also interact with unaffiliated sites and network infrastructure.
+  1. `ooni-probe` executes net-tests as specified by the test deck; these may interact with test helpers, provided by a [Backend Operator](Roles#backend-operator); they also interact with unaffiliated sites and network infrastructure.
   1. As `ooni-probe` executes net-tests, it updates a report on the collector, provided by the [Backend Operator](Roles#backend-operator).
 1. If the [Probe Operator](Roles#probe-operator) is sensitive to [forensics risk](Threats#wiki-probe-operator-usage-exposure-from-local-forensics), they take precautions to sanitize the probe machine or network infrastructure.
   * [Issue #145](https://github.com/TheTorProject/ooni-probe/issues/145): Is this an "Initial Release" use case?  If so, do we need documentation for this?
@@ -28,7 +28,7 @@ A field operator, who is well trained [Probe Operator](Roles#probe-operator), do
 
 **Roles:**
 
-*Note:* These responsibility proscriptions may not be accurate.  See [Ticket #146](https://github.com/TheTorProject/ooni-probe/issues/146).
+*Note:* These responsibility prescriptions may not be accurate.  See [Ticket #146](https://github.com/TheTorProject/ooni-probe/issues/146).
 
 * The Ooni team plays the role of [Core Developer](Roles#core-developer) and [Net-Test Developer](Roles#net-test-developer), so they are responsible for clearly documenting `oonib`, `ooni-probe`, and the integration interface with `mlab-ns`.
 * The MLab team plays the role of [Publisher](Roles#publisher), and is responsible for aggregating reports from `oonib` collectors and publishing that data.
