@@ -35,6 +35,16 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * calendar & hangouts: <flamsmark@gmail.com>
 * github: [flamsmark](https://github.com/flamsmark)
 
+### Arturo Filastò ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
+
+`Disclosure Contact` - see [[Disclosure]]
+
+* email: <art@torproject.org>
+* Jabber + OTR: hellais@jabber.ccc.de `B0EE2E75 DE462529 70AF939B 64A63547 A9528C1E`
+* GPG fingerprint: `46E5 EF37 DE26 4EA6 8DCF  53EA E3A2 1297 150F E210`
+* calendar & hangouts: ???
+* github: [hellais](https://github.com/hellais)
+
 ### Isis Agora Lovecruft ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
 * email: <isis@torproject.org>
 * GPG fingerprint: 0A6A 58A1 4B59 46AB DE18  E207 A3AD B67A 2CDB 8B35
