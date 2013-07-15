@@ -42,7 +42,7 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * email: <art@torproject.org>
 * Jabber + OTR: hellais@jabber.ccc.de `B0EE2E75 DE462529 70AF939B 64A63547 A9528C1E`
 * GPG fingerprint: `46E5 EF37 DE26 4EA6 8DCF  53EA E3A2 1297 150F E210`
-* calendar & hangouts: ???
+* calendar & hangouts: hellais@gmail.com
 * github: [hellais](https://github.com/hellais)
 
 ### Isis Agora Lovecruft ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
