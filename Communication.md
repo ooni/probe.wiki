@@ -74,6 +74,7 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 ### Daira Hopwood ([Least Authority](https://leastauthority.com))
 * email: <daira@leastauthority.com>
 * calendar, hangouts, XMPP: <davidsarah.hopwood@googlemail.com>
+* alternative XMPP: <daira@jabber.ccc.de>
 * GPG: `3D6A 08E9 1262 3E9A 00B2 1BDC 067F 4920 98CF 2762`
 * github: [daira](https://github.com/daira)
 
