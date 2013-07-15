@@ -30,29 +30,10 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 
 *Note:* We need to select and label individuals as official `Disclosure Contact` s.  See [Ticket #147](https://github.com/TheTorProject/ooni-probe/issues/147)
 
-### [Tom Lowenthal](http://tomlowenthal.com)
+### [Tom Lowenthal](http://tomlowenthal.com) ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
 * email: <me@tomlowenthal.com>
 * calendar & hangouts: <flamsmark@gmail.com>
 * github: [flamsmark](https://github.com/flamsmark)
-
-### Nathan Wilcox ([Least Authority](https://leastauthority.com))
-* email, calendar, hangouts: <nathan@leastauthority.com>
-* GPG: 7BA3 EB26 E259 A568 AE0B  8C51 17AD FC7E F191 1390
-* github: [nathan-at-least](https://github.com/nathan-at-least)
-
-### Daira Hopwood ([Least Authority](https://leastauthority.com))
-* email: <daira@leastauthority.com>
-* calendar, hangouts, XMPP: <davidsarah.hopwood@googlemail.com>
-* GPG: 3D6A 08E9 1262 3E9A 00B2 1BDC 067F 4920 98CF 2762
-* github: [daira](https://github.com/daira)
-
-### Stephen Soltesz ([MLab](http://measurementlab.net/))
-* email, calendar, hangouts: <soltesz@opentechinstitute.org>
-* github: [stephen-soltesz](https://github.com/stephen-soltesz)
-
-### Meredith Whittaker ([MLab](http://measurementlab.net/))
-* email, calendar, hangouts: <meredithrachel@google.com>
-* github: [meredithmeredith](https://github.com/meredithmeredith)
 
 ### Isis Agora Lovecruft ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
 * email: <isis@torproject.org>
@@ -74,3 +55,22 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 * email: <aagbsn@torproject.org>
 * github: [aagbsn](https://github.com/aagbsn)
 * hangouts: <aagbsn@extc.org>
+### Nathan Wilcox ([Least Authority](https://leastauthority.com))
+* email, calendar, hangouts: <nathan@leastauthority.com>
+* GPG: 7BA3 EB26 E259 A568 AE0B  8C51 17AD FC7E F191 1390
+* github: [nathan-at-least](https://github.com/nathan-at-least)
+
+### Daira Hopwood ([Least Authority](https://leastauthority.com))
+* email: <daira@leastauthority.com>
+* calendar, hangouts, XMPP: <davidsarah.hopwood@googlemail.com>
+* GPG: 3D6A 08E9 1262 3E9A 00B2 1BDC 067F 4920 98CF 2762
+* github: [daira](https://github.com/daira)
+
+### Stephen Soltesz ([MLab](http://measurementlab.net/))
+* email, calendar, hangouts: <soltesz@opentechinstitute.org>
+* github: [stephen-soltesz](https://github.com/stephen-soltesz)
+
+### Meredith Whittaker ([MLab](http://measurementlab.net/))
+* email, calendar, hangouts: <meredithrachel@google.com>
+* github: [meredithmeredith](https://github.com/meredithmeredith)
+
