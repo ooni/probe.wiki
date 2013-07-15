@@ -58,13 +58,13 @@ Future Release Use Cases
 
 * Historical data about the functionality of the Ooni service allows a [Reader](Roles#reader) to identify which parts of the data may be unreliable.
 * A community of [Net-Test Developers](Roles#net-test-developer) implement and distribute their own Ooni tests.
-* A community of [Probe Operators](Roles#probe-operator) run net tests using their own input sets.
+* A community of [Probe Operators](Roles#probe-operator) run net-tests using their own input sets.
 * [Analysts](Roles#analyst) (human rights organizations) view Ooni data in a visualization and query-support tool.
 * Analysis of data produced by Ooni allows us to reach useful conclusions about censorship.
 * Citizens in oppressive regimes can participate in various ways:
-  * As a [Reader](Roles#reader), they can safely read reports about their internet access.
-  * As a [Probe Operator](Roles#probe-operator), they can run acquire and run `ooni-probe` with a clear understanding of the risk that poses to them.
-  * As a [Net-Test Developer](Roles#net-test-develoepr), they can develop and distribute net-tests that address previously unmeasured censorship techniques, especially those relevant to their internet access.
+  * As a [Reader](Roles#reader), they can safely read reports about their Internet access.
+  * As a [Probe Operator](Roles#probe-operator), they can acquire and run `ooni-probe` with a clear understanding of the risk that poses to them.
+  * As a [Net-Test Developer](Roles#net-test-develoepr), they can develop and distribute net-tests that address previously unmeasured censorship techniques, especially those relevant to their Internet access.
 * The Ooni community of [Net-Test Developers](Roles#net-test-developer) can contribute new tests to the core Ooni platform.
   * Submitted net-tests could be incorporated into new core releases of Ooni.
   * Extensions could allow [Probe Operators](Roles#probe-operator) and [Backend Operators](Roles#backend-operator) to use net-tests which are not included in the core Ooni distribution.
