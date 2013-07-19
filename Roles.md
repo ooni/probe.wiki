@@ -7,7 +7,7 @@
      * [Bystanders](Roles#bystanders)
      * [Core Developer](Roles#core-developer)
      * [Net-Test Developer](Roles#net-test-developer)
-     * [`mlab-ns` Operator](Roles#mlab-ns-operator)
+     * [Directory Service Operator](Roles#directory-service-operator)
      * [Probe Operator](Roles#probe-operator)
      * [Publisher](Roles#publisher)
      * [Reader](Roles#reader)
@@ -55,7 +55,7 @@ The potential security risk for each role is represented as a column in the [Imp
 **Reliances:** The Backend Operator relies on:
  - The [Probe Operator](Roles#probe-operator) to deliver accurate report data.
  - The [Publisher](Roles#publisher) to aggregate and report data and make it public.
- - The [`mlab-ns` Operator](Roles#mlab-ns-operator) to ensure their `oonib` instance connection details are distributed to `ooni-probe` instances.
+ - The [Directory Service Operator](Roles#directory-service-operator) to ensure their `oonib` instance connection details are distributed to `ooni-probe` instances.
 
 ### Bystanders
 
@@ -94,17 +94,17 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 **Reliances:**
  - The [Publisher](Roles#publisher) to vet specifications such that they can assume liability for published data.
 
-### `mlab-ns` Operator
+### Directory Service Operator
 
 [Issue #136](https://github.com/TheTorProject/ooni-probe/issues/136): Change this to generic "directory service operator".
 
-**Behavior:** The `mlab-ns` Operator maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB.
+**Behavior:** The Directory Service Operator maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB.
 
 *Note:* `mlab-ns` should not to be confused with `DNS`.
 
 **Responsibilities:** Ensure `mlab-ns` correctly distributes connection details for `oonib` instances.
 
-**Reliances:** The `mlab-ns` Operator relies on:
+**Reliances:** The Directory Service Operator relies on:
  - The [Backend Operator](Roles#backend-operator) to configure `oonib` to correctly register connection details.
  - The [Core Developer](Roles#core-developer) to document operational risks to `mlab-ns` and to reduce the designed impact when possible.
 
@@ -117,7 +117,7 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
  - Execute `ooni-probe` in relevant network locations to generate report data.
 
 **Reliances:** The Probe Operator relies on:
- - The [`mlab-ns` Operator](Roles#mlab-ns-operator) to configure `mlab-ns` to return appropriate `oonib` connection details.
+ - The [Directory Service Operator](Roles#directory-service-operator) to configure `mlab-ns` to return appropriate `oonib` connection details.
  - The [Backend Operator](Roles#backend-operator) to configure `oonib` to return appropriate test decks.  (*Note:* This assumes a use case of non-probe-operator-specified inputs.)
  - The [Core Developer](Roles#core-developer) to document operational risks, including forensic risk if that is a concern for a particular Probe Operator.
 

@@ -10,7 +10,7 @@ A field operator, who is a well trained [Probe Operator](Roles#probe-operator), 
 1. The [Probe Operator](Roles#probe-operator) installs `ooni-probe` on a dedicated test-bench machine.
   * This machine is configured to minimize interference with `ooni-probe` measurements.  For example, it should not run other networking applications.
 1. The [Probe Operator](Roles#probe-operator) invokes `ooni-probe` with an MLab-specific configuration which includes directory service connection details.
-  1. `ooni-probe` contacts a directory service, provided by the [`mlab-ns` Operator](Roles#mlab-ns-operator), and learns connection info for collector(s) and test helpers.
+  1. `ooni-probe` contacts a directory service, provided by the [Directory Service Operator](Roles#directory-service-operator), and learns connection info for collector(s) and test helpers.
   1. `ooni-probe` contacts a collector, provided by a [Backend Operator](Roles#backend-operator), to fetch test deck(s).
   1. `ooni-probe` executes net-tests as specified by the test deck; these may interact with test helpers, provided by a [Backend Operator](Roles#backend-operator); they also interact with unaffiliated sites and network infrastructure.
   1. As `ooni-probe` executes net-tests, it updates a report on the collector, provided by the [Backend Operator](Roles#backend-operator).
