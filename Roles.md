@@ -7,7 +7,7 @@
      * [Bystanders](Roles#bystanders)
      * [Core Developer](Roles#core-developer)
      * [Net-Test Developer](Roles#net-test-developer)
-     * [`mlab-ns` Operator](Roles#`mlab-ns`-operator)
+     * [`mlab-ns` Operator](Roles#mlab-ns-operator)
      * [Probe Operator](Roles#probe-operator)
      * [Publisher](Roles#publisher)
      * [Reader](Roles#reader)
