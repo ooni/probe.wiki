@@ -105,9 +105,9 @@ This category represents a risk to privacy due to correlation from multiple data
   - <a id="bystander-personal-exposure-from-correlation" href="#wiki-bystander-personal-exposure-from-correlation">Bystander Personal Exposure From Correlation</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-bystander-personal-exposure-from-correlation) - *FIXME:* Add definition.
   - <a id="private-infrastructure-exposure-from-correlation" href="#wiki-private-infrastructure-exposure-from-correlation">Private Infrastructure Exposure From Correlation</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-private-infrastructure-exposure-from-correlation) - *FIXME:* Add definition.
 
-### Resource Abuse
+### Resource Risks
 
-*Note:* This section is about abusing resources independent of report data or non-report data privacy issues.  Threats involving report or non-report data often also involve resource abuse, so these are distinct, but non-overlapping categories of threat.
+*Note:* This section is about abusing resources (whether intentional or inadvertant) independent of report data or non-report data privacy issues.  Threats involving report or non-report data often also involve resource abuse, so these are distinct, but non-overlapping categories of threat.
 
 **Direct Compromise**
 
@@ -129,8 +129,6 @@ This category represents a risk to privacy due to correlation from multiple data
 
 **Leveraged Attacks** <a id="leveraged-attacks"></a>
 
-*FIXME:* Add "unintended DOS" cases - These would be DOS problems due to accident or bugs, rather than malice.
-
 These threats involve abusing Ooni infrastructure to attack other systems.
 
 *Note:* This includes DOS against external services, in contrast to [Direct Denial of Service](Threats#wiki-direct-denial-of-service) above.
@@ -142,6 +140,12 @@ These threats involve abusing Ooni infrastructure to attack other systems.
   - <a id="oonib-extra-host-leveraged-attack" href="#wiki-oonib-extra-host-leveraged-attack">oonib Extra-Host Leveraged Attack</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-oonib-extra-host-leveraged-attack) - A vulnerability in oonib allows an attacker to leverage an attack on other hosts.
   - <a id="mlab-ns-localhost-leveraged-attack" href="#wiki-mlab-ns-localhost-leveraged-attack">`mlab-ns` localhost Leveraged Attack</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-mlab-ns-localhost-leveraged-attack) - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
   - <a id="mlab-ns-extra-host-leveraged-attack" href="#wiki-mlab-ns-extra-host-leveraged-attack">`mlab-ns` Extra-Host Leveraged Attack</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-mlab-ns-extra-host-leveraged-attack) - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on different hosts. *e.g.* A network vulnerability in `mlab-ns` allows a remote attacker to forward traffic to another host on the same internal network. *e.g.* A vulnerability in `mlab-ns` allows an attacker to supply malicious test helper or collector addresses to Ooni-Probe to leverage a DOS or other attack.
+
+**Unintentional DOS** <a id="unintentional-dos"></a>
+
+These threats involve Ooni tests denying service to other infrastructure accidentally.
+
+  - <a id="unintentional-dos" href="#wiki-unintentional-dos">Ooni-Probe Unintentional DOS</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-unintentional-dos) - A test causes Ooni-Probe to unintentionally disrupt external infrastructure. *e.g.* An out-of-spec `HTTP` request line causes a web server or proxy to crash. (See [[#133]].
 
 
 ## Impacts
