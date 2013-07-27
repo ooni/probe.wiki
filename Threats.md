@@ -228,15 +228,15 @@ This table shows concisely which roles are affected by threats.  If the impact i
 
 *FIXME:* Out of Date below -- These rows haven't been incorporated into the new threat taxonomy:
 
-| Threat | Analyst | Backend Operator | Bystander | XXX Developer | Directory Service Operator | XXX Developer | Probe Operator | Publisher | Reader |
-|:------ |:-------:|:----------------:|:---------:| XXX:---------:|:------------------:| XXX:---------:|:--------------:|:---------:|:------:|
+| Threat | Analyst | Backend Operator | Bystander | Core Developer | Directory Service Operator | Net-Test Developer | Probe Operator | Publisher | Reader |
+|:--- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Unauthorized deletion of data | ✓ |   |   |   |   |   |   | ✓ [T](#wiki-impact-t) | ✓ |
-| An Ooni vulnerability exposes `mlab-ns` |   |   |   | XXX ✓ | ✓ | XXX ✓ | ✓ |   |   |
-| A test helper is abused to expose other infrastructure |   | ✓ | ✓ [I](#wiki-impact-i) | XXX ✓ | ✓ | XXX ✓ |   |   |   |
-| Ooni-probe is abused to expose other infrastructure (*e.g.* malicious inputs) |   |   | ✓ [I](#wiki-impact-i) | XXX ✓ |   | XXX ✓ | ✓ |   | ✓ |
-| DoS of Ooni client, Ooni backend server, or `mlab-ns` |   | ✓ |   [I](#wiki-impact-i) | XXX ✓ | ✓ | XXX ✓ | ✓ |   |   |
-| A test accidentally causes DoS on non-Ooni resources (origin servers, proxies, or network infrastructure) | ✓ [B](#wiki-impact-b) | ✓ | ✓ [I](#wiki-impact-i) [M](#wiki-impact-m) | XXX ✓ |   | XXX ✓ | ✓ | ✓ | ✓ |
-| A compromised `mlab-ns` points to unintended collector or test helper endpoints | ✓ |   |   | XXX ✓ | ✓ | XXX ✓ | ✓ |   | ✓ |
+| An Ooni vulnerability exposes `mlab-ns` |   |   |   | ✓ | ✓ | ✓ | ✓ |   |   |
+| A test helper is abused to expose other infrastructure |   | ✓ | ✓ [I](#wiki-impact-i) | ✓ | ✓ | ✓ |   |   |   |
+| Ooni-probe is abused to expose other infrastructure (*e.g.* malicious inputs) |   |   | ✓ [I](#wiki-impact-i) | ✓ |   | ✓ | ✓ |   | ✓ |
+| DoS of Ooni client, Ooni backend server, or `mlab-ns` |   | ✓ |   [I](#wiki-impact-i) | ✓ | ✓ | ✓ | ✓ |   |   |
+| A test accidentally causes DoS on non-Ooni resources (origin servers, proxies, or network infrastructure) | ✓ [B](#wiki-impact-b) | ✓ | ✓ [I](#wiki-impact-i) [M](#wiki-impact-m) | ✓ |   | ✓ | ✓ | ✓ | ✓ |
+| A compromised `mlab-ns` points to unintended collector or test helper endpoints | ✓ |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 
 
 ### Footnotes
