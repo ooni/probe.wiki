@@ -96,11 +96,9 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 
 ### Directory Service Operator
 
-[Issue #136](https://github.com/TheTorProject/ooni-probe/issues/136): Change this to generic "directory service operator".
+**Behavior:** The Directory Service Operator maintains and operates the some service that links the OONI client to a server hosting OONIB.
 
-**Behavior:** The Directory Service Operator maintains and operates the `mlab-ns` service that links the OONI client to a server hosting OONIB.
-
-*Note:* `mlab-ns` should not to be confused with `DNS`.
+*Note:* For the M-Lab use case, this would be the operator of `mlab-ns`, which should not to be confused with `DNS`.
 
 **Responsibilities:** Ensure `mlab-ns` correctly distributes connection details for `oonib` instances.
 
