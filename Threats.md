@@ -258,8 +258,8 @@ These are potential exceptions or edgecases in the impacts above.
  - <a id="impact-l">L.</a> In the particular case of MLab deployment, Bystanders may include other MLab experiments.
  - <a id="impact-m">M.</a> The Bystander may be affected if using a DOS'd service.
  - <a id="impact-n">N.</a> The Bystander may be affected if operating a DOS'd service.
- - <a id="impact-p">P.</a> The Net-Test Developer is be affected if liable for improperly documenting test risks.
  - <a id="impact-o">O.</a> The Core Developer is affected if Probe Operators misunderstand forensics risks.
+ - <a id="impact-p">P.</a> The Net-Test Developer is be affected if liable for improperly documenting test risks.
  - <a id="impact-q">Q.</a> This case suggests Net-Test Developers or Publishers need clearer public explanations of net tests.
  - <a id="impact-r">R.</a> The Publisher or Analyst may be affected if report findings contain "illegal data" in various jurisdictions.
  - <a id="impact-s">S.</a> The Publisher is affected if held liable for maliciously false data.
