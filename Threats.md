@@ -4,7 +4,7 @@
      * [Bad Report Data](Threats#bad-report-data)
      * [Bad Non-Report Data](Threats#bad-non-report-data)
      * [Deanonymizing Data Correlation](Threats#deanonymizing-data-correlation)
-     * [Resource Abuse](Threats#resource-abuse)
+     * [Resource Risks](Threats#resource-risks)
    + [Impacts](Threats#impacts)
      * [Unincorporated Impacts](Threats#unincorporated-impacts)
      * [Footnotes](Threats#footnotes)
