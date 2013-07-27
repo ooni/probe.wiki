@@ -141,9 +141,9 @@ These threats involve abusing Ooni infrastructure to attack other systems.
   - <a id="mlab-ns-localhost-leveraged-attack" href="#wiki-mlab-ns-localhost-leveraged-attack">`mlab-ns` localhost Leveraged Attack</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-mlab-ns-localhost-leveraged-attack) - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on the same host.
   - <a id="mlab-ns-extra-host-leveraged-attack" href="#wiki-mlab-ns-extra-host-leveraged-attack">`mlab-ns` Extra-Host Leveraged Attack</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-mlab-ns-extra-host-leveraged-attack) - A vulnerability in `mlab-ns` allows a remote attacker to compromise other processes on different hosts. *e.g.* A network vulnerability in `mlab-ns` allows a remote attacker to forward traffic to another host on the same internal network. *e.g.* A vulnerability in `mlab-ns` allows an attacker to supply malicious test helper or collector addresses to Ooni-Probe to leverage a DOS or other attack.
 
-**Unintentional DOS** <a id="unintentional-dos"></a>
+**Collateral Infrastructure Damage** <a id="collateral-infrastructure-damage"></a>
 
-These threats involve Ooni tests denying service to other infrastructure accidentally.
+These threats involve Ooni tests denying service to, or otherwise harming, other infrastructure accidentally.
 
   - <a id="unintentional-dos" href="#wiki-unintentional-dos">Ooni-Probe Unintentional DOS</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-unintentional-dos) - A test causes `ooni-probe` or a test helper to unintentionally disrupt external infrastructure. *e.g.* An out-of-spec `HTTP` request line causes a web server or proxy to crash. (See [Ticket #133](https://github.com/TheTorProject/ooni-probe/issues/133)).
 
