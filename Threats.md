@@ -153,7 +153,7 @@ These threats involve Ooni tests denying service to, or otherwise harming, other
 This table shows concisely which roles are affected by threats.  If the impact is not obvious, the [footnotes](Threats#footnotes) below spell out special cases.
 
 | Threat | [Analyst](Roles#analyst) | [Backend Operator](Roles#backend-operator) | [Bystander](Roles#bystander) | [Developer](Roles#core-developer) | [Directory Service Operator](Roles#directory-service-operator) | XXX [Developer](Roles#core-developer) | [Probe Operator](Roles#probe-operator) | [Publisher](Roles#publisher) | [Reader](Roles#reader) |
-|:------ |:-------:|:----------------:|:---------:|:---------:|:------------------:| XXX:---------:|:--------------:|:---------:|:------:|
+|:--- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | <a id="impact-of-accidentally-false-report-data"></a>[Accidentally False Report Data](Threats#wiki-accidentally-false-report-data) | ✓ |   |   |   |   | XXX   | ✓ | ✓ [B](#wiki-impact-b) | ✓ |
 | <a id="impact-of-accidentally-bug-elided-report-data"></a>[Accidentally Bug-Elided Report Data](Threats#wiki-accidentally-bug-elided-report-data) | ✓ |   |   |   |   | XXX   | ✓ | ✓ [B](#wiki-impact-b) | ✓ |
 | <a id="impact-of-accidentally-operationally-elided-report-data"></a>[Accidentally Operationally-Elided Report Data](Threats#wiki-accidentally-operationally-elided-report-data) | ✓ | ✓ |   |   |   | XXX   |   | ✓ [B](#wiki-impact-b) | ✓ |
