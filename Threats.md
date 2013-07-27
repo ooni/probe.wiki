@@ -220,6 +220,8 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-oonib-extra-host-leveraged-attack"></a>[oonib Extra-Host Leveraged Attack](Threats#wiki-oonib-extra-host-leveraged-attack) |   | ✓ | ✓ [G](#wiki-impact-g) [K](#wiki-impact-k) | ✓ |   |   |   |   |
 | <a id="impact-of-mlab-ns-localhost-leveraged-attack"></a>[`mlab-ns` localhost Leveraged Attack](Threats#wiki-mlab-ns-localhost-leveraged-attack) |   |   | ✓ [J](#wiki-impact-j) |   | ✓ |   |   |   |
 | <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[`mlab-ns` Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) |   |   | ✓ [J](#wiki-impact-j) |   | ✓ |   |   |   |
+| **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **Directory Service Operator** | **Probe Operator** | **Publisher** | **Reader** |
+| <a id="impact-of-unintentional-dos"></a>[Unintentional DOS](Threats#wiki-unintentional-dos) |   | ✓ XXX | ✓ | ✓ XXX  |   | ✓ XXX |   |   |
 
 
 ### Unincorporated Impacts
