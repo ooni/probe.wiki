@@ -145,7 +145,7 @@ These threats involve abusing Ooni infrastructure to attack other systems.
 
 These threats involve Ooni tests denying service to other infrastructure accidentally.
 
-  - <a id="unintentional-dos" href="#wiki-unintentional-dos">Ooni-Probe Unintentional DOS</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-unintentional-dos) - A test causes Ooni-Probe to unintentionally disrupt external infrastructure. *e.g.* An out-of-spec `HTTP` request line causes a web server or proxy to crash. (See [[#133]].
+  - <a id="unintentional-dos" href="#wiki-unintentional-dos">Ooni-Probe Unintentional DOS</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-unintentional-dos) - A test causes `ooni-probe` or a test helper to unintentionally disrupt external infrastructure. *e.g.* An out-of-spec `HTTP` request line causes a web server or proxy to crash. (See [Ticket #133](https://github.com/TheTorProject/ooni-probe/issues/133)).
 
 
 ## Impacts
