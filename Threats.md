@@ -221,7 +221,7 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | <a id="impact-of-mlab-ns-localhost-leveraged-attack"></a>[`mlab-ns` localhost Leveraged Attack](Threats#wiki-mlab-ns-localhost-leveraged-attack) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |
 | <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[`mlab-ns` Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Developer** | **Directory Service Operator** | **Probe Operator** | **Publisher** | **Reader** |
-| <a id="impact-of-unintentional-dos"></a>[Unintentional DOS](Threats#wiki-unintentional-dos) |   | ✓ [H](#wiki-impact-h) | ✓ [M](#wiki-impact-m) [N](#wiki-impact-n) | ✓ [O](#wiki-impact-o) |   | ✓ XXX |   |   |
+| <a id="impact-of-unintentional-dos"></a>[Unintentional DOS](Threats#wiki-unintentional-dos) |   | ✓ [H](#wiki-impact-h) | ✓ [M](#wiki-impact-m) [N](#wiki-impact-n) | ✓ [O](#wiki-impact-o) |   | ✓ [F](#wiki-impact-f) |   |   |
 
 
 ### Unincorporated Impacts
