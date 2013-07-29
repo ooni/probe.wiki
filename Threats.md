@@ -79,8 +79,6 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
 
 ### Bad Non-Report Data
 
-*FIXME:* Add injection attacks here.
-
 **"Toxic" Non-Report Data** - This potential data gathered "out of band" represents a risk to various roles.
 
 *Note:* This is distinct from [Bad Report Data](Threats#bad-report-data).  In the case of Bad Report Data, an attacker manipulates the storage/publication of the data, *or* they use the publicly available report data to subvert privacy assumptions.  In this section, an attacker relies on non-report data such as web server logs, proxy logs, etc...
@@ -93,6 +91,9 @@ This taxonomy comes from a brainstorm of potential threats.  If you realize pote
     + <a id="backend-operator-personal-exposure-from-traffic" href="#wiki-backend-operator-personal-exposure-from-traffic">Backend Operator Personal Exposure From Traffic</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-backend-operator-personal-exposure-from-traffic) - Network hardware may passively log connections to a test helper, leading to identification of the Backend Operator -- *e.g.* An `http` test helper includes operating system fingerprints in response headers.
     + <a id="bystander-personal-exposure-from-traffic" href="#wiki-bystander-personal-exposure-from-traffic">Bystander Personal Exposure From Traffic</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-bystander-personal-exposure-from-traffic) - Network traffic exposes personal information of arbitrary Bystanders, for example, due to net test inputs supplied to a test deck. *e.g.* A Probe Operator provides the URL for a specific Facebook user to Ooni-Probe, and a search over passive network logs matches that particular FaceBook account.
     + <a id="private-infrastructure-exposure-from-traffic" href="#wiki-private-infrastructure-exposure-from-traffic">Private Infrastructure Exposure From Traffic</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-private-infrastructure-exposure-from-traffic) - Network traffic exposing private infrastructure details -- *e.g.* an `HTTP` net test passes through a Bystander's transparent proxy which adds a header with its IP address.
+
+  - Injection attacks:
+    + <a id="injection-attacks-through-traffic-data" href="#wiki-injection-attacks-through-traffic-data">Injection Attacks Through Traffic Data</a> [&#x5b;impact&#x5d;](Threats#wiki-impact-of-injection-attacks-through-traffic-data) - Network traffic which contains injection attacks -- *e.g.* an `HTTP` net test includes injection attacks against the `less` command, such that a Bystander web server operator is compromised when viewing web server logs.
 
 ### Deanonymizing Data Correlation
 
@@ -193,34 +194,35 @@ This table shows concisely which roles are affected by threats.  If the impact i
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Core Developer** | **Directory Service Operator** | **Net-Test Developer** | **Probe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-bystander-personal-exposure-from-traffic"></a>[Bystander Personal Exposure From Traffic](Threats#wiki-bystander-personal-exposure-from-traffic) |   |   | ✓ |   |   | ✓ | ✓ [E](#wiki-impact-e) |   |   |
 | <a id="impact-of-private-infrastructure-exposure-from-traffic"></a>[Private Infrastructure Exposure From Traffic](Threats#wiki-private-infrastructure-exposure-from-traffic) |   | ✓ | ✓ |   | ✓ | ✓ [Q](#wiki-impact-q) | ✓ |   |   |
+| <a id="impact-of-injection-attacks-through-traffic-data"></a>[Injection Attacks Through Traffic Data](Threats#wiki-injection-attacks-through-traffic-data) |   | ✓ | ✓ |   |   |   | ✓ |   |   |
 | <a id="impact-of-probe-operator-usage-exposure-from-correlation"></a>[Probe Operator Usage Exposure From Correlation](Threats#wiki-probe-operator-usage-exposure-from-correlation) | ✓ | ✓ [G](#wiki-impact-g) | ✓ [K](#wiki-impact-k) | ✓ |   | ✓ | ✓ | ✓ | ✓ |
 | <a id="impact-of-probe-operator-personal-exposure-from-correlation"></a>[Probe Operator Personal Exposure From Correlation](Threats#wiki-probe-operator-personal-exposure-from-correlation) | ✓ [D](#wiki-impact-d) | ✓ [G](#wiki-impact-g) | ✓ | ✓ |   | ✓ [Q](#wiki-impact-q) | ✓ | ✓ | ✓ |
-| <a id="impact-of-backend-operator-usage-exposure-from-correlation"></a>[Backend Operator Usage Exposure From Correlation](Threats#wiki-backend-operator-usage-exposure-from-correlation) | ✓ | ✓ | ✓ [K](#wiki-impact-k) | ✓ | ✓ |   |   | ✓ |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Core Developer** | **Directory Service Operator** | **Net-Test Developer** | **Probe Operator** | **Publisher** | **Reader** |
+| <a id="impact-of-backend-operator-usage-exposure-from-correlation"></a>[Backend Operator Usage Exposure From Correlation](Threats#wiki-backend-operator-usage-exposure-from-correlation) | ✓ | ✓ | ✓ [K](#wiki-impact-k) | ✓ | ✓ |   |   | ✓ |   |
 | <a id="impact-of-backend-operator-personal-exposure-from-correlation"></a>[Backend Operator Personal Exposure From Correlation](Threats#wiki-backend-operator-personal-exposure-from-correlation) | ✓ | ✓ | ✓ [K](#wiki-impact-k) | ✓ | ✓ |   |   | ✓ |   |
 | <a id="impact-of-bystander-personal-exposure-from-correlation"></a>[Bystander Personal Exposure From Correlation](Threats#wiki-bystander-personal-exposure-from-correlation) | ✓ [D](#wiki-impact-d) | ✓ | ✓ | ✓ |   | ✓ [Q](#wiki-impact-q) | ✓ | ✓ | ✓ |
 | <a id="impact-of-private-infrastructure-exposure-from-correlation"></a>[Private Infrastructure Exposure From Correlation](Threats#wiki-private-infrastructure-exposure-from-correlation) |   | ✓ | ✓ | ✓ | ✓ | ✓ [Q](#wiki-impact-q) | ✓ |   |   |
 | <a id="impact-of-ooni-probe-compromise-via-net-test"></a>[Ooni-Probe Compromise via Net-Test](Threats#wiki-ooni-probe-compromise-via-net-test) |   |   |   |   |   |   | ✓ |   |   |
-| <a id="impact-of-ooni-probe-compromise-via-collector"></a>[Ooni-Probe Compromise via Collector](Threats#wiki-ooni-probe-compromise-via-collector) |   | [☠](Threats#wiki-impact-innate) |   |   |   |   | ✓ |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Core Developer** | **Directory Service Operator** | **Net-Test Developer** | **Probe Operator** | **Publisher** | **Reader** |
+| <a id="impact-of-ooni-probe-compromise-via-collector"></a>[Ooni-Probe Compromise via Collector](Threats#wiki-ooni-probe-compromise-via-collector) |   | [☠](Threats#wiki-impact-innate) |   |   |   |   | ✓ |   |   |
 | <a id="impact-of-oonib-compromise-via-test-helper"></a>[oonib Compromise via Test Helper](Threats#wiki-oonib-compromise-via-test-helper) |   | ✓ |   |   |   |   |   |   |   |
 | <a id="impact-of-oonib-compromise-via-collector"></a>[oonib Compromise via Collector](Threats#wiki-oonib-compromise-via-collector) |   | ✓ |   |   |   |   |   |   |   |
 | <a id="impact-of-mlab-ns-compromise-via-client"></a>[`mlab-ns` Compromise via client](Threats#wiki-mlab-ns-compromise-via-client) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
 | <a id="impact-of-ooni-probe-dos"></a>[Ooni-Probe DOS](Threats#wiki-ooni-probe-dos) |   |   |   |   |   |   | ✓ |   |   |
-| <a id="impact-of-test-helper-dos"></a>[Test Helper DOS](Threats#wiki-test-helper-dos) |   | ✓ |   |   |   |   |   |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Core Developer** | **Directory Service Operator** | **Net-Test Developer** | **Probe Operator** | **Publisher** | **Reader** |
+| <a id="impact-of-test-helper-dos"></a>[Test Helper DOS](Threats#wiki-test-helper-dos) |   | ✓ |   |   |   |   |   |   |   |
 | <a id="impact-of-collector-dos"></a>[Collector DOS](Threats#wiki-collector-dos) | ✓ | ✓ |   |   |   |   |   | ✓ |   |
 | <a id="impact-of-publisher-dos"></a>[Publisher DOS](Threats#wiki-publisher-dos) | ✓ |   |   |   |   |   |   | ✓ |   |
 | <a id="impact-of-mlab-ns-dos"></a>[`mlab-ns` DOS](Threats#wiki-mlab-ns-dos) | ✓ |   | ✓ [L](#wiki-impact-l)  |   | ✓ |   |   | ✓ |   |
 | <a id="impact-of-ooni-probe-localhost-leveraged-attack"></a>[Ooni-Probe localhost Leveraged Attack](Threats#wiki-ooni-probe-localhost-leveraged-attack) |   |   |   | ✓ |   | ✓ | ✓ |   |   |
-| <a id="impact-of-ooni-probe-extra-host-leveraged-attack"></a>[Ooni-Probe Extra-Host Leveraged Attack](Threats#wiki-ooni-probe-extra-host-leveraged-attack) |   | ✓ [I](#wiki-impact-i) |   | ✓ |   | ✓ | ✓ |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Core Developer** | **Directory Service Operator** | **Net-Test Developer** | **Probe Operator** | **Publisher** | **Reader** |
+| <a id="impact-of-ooni-probe-extra-host-leveraged-attack"></a>[Ooni-Probe Extra-Host Leveraged Attack](Threats#wiki-ooni-probe-extra-host-leveraged-attack) |   | ✓ [I](#wiki-impact-i) |   | ✓ |   | ✓ | ✓ |   |   |
 | <a id="impact-of-oonib-localhost-leveraged-attack"></a>[oonib localhost Leveraged Attack](Threats#wiki-oonib-localhost-leveraged-attack) |   | ✓ |   | ✓ |   |   |   |   |   |
 | <a id="impact-of-oonib-shared-hardware-leveraged-attack"></a>[oonib Shared Hardware Leveraged Attack](Threats#wiki-oonib-shared-hardware-leveraged-attack) |   | ✓ | ✓ [L](#wiki-impact-l) | ✓ |   |   |   |   |   |
 | <a id="impact-of-oonib-extra-host-leveraged-attack"></a>[oonib Extra-Host Leveraged Attack](Threats#wiki-oonib-extra-host-leveraged-attack) |   | ✓ | ✓ [I](#wiki-impact-i) [M](#wiki-impact-m) | ✓ |   |   |   |   |   |
 | <a id="impact-of-mlab-ns-localhost-leveraged-attack"></a>[`mlab-ns` localhost Leveraged Attack](Threats#wiki-mlab-ns-localhost-leveraged-attack) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
-| <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[`mlab-ns` Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
 | **Threat** | **Analyst** | **Backend Operator** | **Bystander** | **Core Developer** | **Directory Service Operator** | **Net-Test Developer** | **Probe Operator** | **Publisher** | **Reader** |
+| <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[`mlab-ns` Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
 | <a id="impact-of-unintentional-dos"></a>[Unintentional DOS](Threats#wiki-unintentional-dos) |   | ✓ [H](#wiki-impact-h) | ✓ [M](#wiki-impact-m) [N](#wiki-impact-n) |   |   | ✓ [Q](#wiki-impact-q) | ✓ [F](#wiki-impact-f) |   |   |
 
 
