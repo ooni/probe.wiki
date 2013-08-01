@@ -2,9 +2,9 @@
 - - -
 
 **Contents**
-     * [User Features](Use-Cases#user-features)
-     * [M-Lab Deployment & Management](Use-Cases#m-lab-deployment-&-management)
-     * [Record Quality & Usefulness](Use-Cases#record-quality-&-usefulness)
+ - [User Features](Use-Cases#user-features)
+ - [M-Lab Deployment & Management](Use-Cases#m-lab-deployment-&-management)
+ - [Record Quality & Usefulness](Use-Cases#record-quality-&-usefulness)
 
 
 The page describes the use cases or stories for the initial release of Ooni. If a use case is present here, everything needed to support it will be present in Ooni's initial release. If a use case is deferred, that doesn't mean it's not important, just that it is not part of the minimal possible first release for Ooni.
@@ -12,7 +12,7 @@ The page describes the use cases or stories for the initial release of Ooni. If 
 Initial Release Use Cases
 -------------------------
 
-### User Features
+# User Features
 
 A field operator, who is a well trained [Probe Operator](Roles#probe-operator), downloads and installs `ooni-probe` on a dedicated test-bench machine, goes to a specific location on the network and tests against `oonib` on M-Lab infrastructure, provided by the [Backend Operator](Roles#backend-operator):
 
@@ -29,7 +29,7 @@ A field operator, who is a well trained [Probe Operator](Roles#probe-operator), 
 * **Note:** `ooni-probe` runs on the command line, on a Debian stable laptop.
 
 
-### M-Lab Deployment & Management
+# M-Lab Deployment & Management
 
 * The Ooni/M-Lab team are aware of the overall level of functionality of Ooni across M-Lab.
 * The Ooni/M-Lab team identify a new build of Ooni, and conclude that it is stable and ready to deploy on M-Lab.
@@ -55,7 +55,7 @@ A field operator, who is a well trained [Probe Operator](Roles#probe-operator), 
   * **Ooni** - application monitoring - noticing when a collector or net-test is behaving unexpectedly.
   * **MLab** - Fire Fighting - Quickly responding to emergency situations.
 
-### Record Quality & Usefulness
+# Record Quality & Usefulness
 
 1. An [Analyst](Roles#analyst), such as an employee of a human rights organization, downloads tarballs of Ooni records from M-Lab, which serves as the [Publisher](Roles#publisher).
 1. As the [Publisher](Roles#publisher), MLab is responsible to ensure data includes only records of client-initiated active measurements.
