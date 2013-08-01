@@ -1,3 +1,8 @@
+**Contents**
+ - [Impacts](Impacts#impacts)
+     * [Footnotes](Impacts#footnotes)
+
+
 # Impacts
 
 This table shows concisely which [[Roles]] are affected by which [[Threats]].  If the impact is not obvious, the [footnotes](Impacts#footnotes) below spell out special cases.
