@@ -1,3 +1,15 @@
+**Ooni** • [[Threat-Model]] • [[Roles]] • [[Use-Cases]] • [[Threats]] • [[Impacts]] • **Disclosure**
+- - -
+
+**Contents**
+ - [How to Disclose Security Issues](Disclosure#how-to-disclose-security-issues)
+   + [Evaluate the Risk](Disclosure#evaluate-the-risk)
+   + [Confidential Disclosure](Disclosure#confidential-disclosure)
+     * [Installing Secure Communication Software](Disclosure#installing-secure-communication-software)
+     * [Who](Disclosure#who)
+     * [Authenticating an OTR Session](Disclosure#authenticating-an-otr-session)
+
+
 # How to Disclose Security Issues
 
 First, evaluate the risk of the issue, then decide how to communicate

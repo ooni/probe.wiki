@@ -1,3 +1,12 @@
+**Ooni** • [[Threat-Model]] • [[Roles]] • **Use-Cases** • [[Threats]] • [[Impacts]] • [[Disclosure]]
+- - -
+
+**Contents**
+     * [User Features](Use-Cases#user-features)
+     * [M-Lab Deployment & Management](Use-Cases#m-lab-deployment-&-management)
+     * [Record Quality & Usefulness](Use-Cases#record-quality-&-usefulness)
+
+
 The page describes the use cases or stories for the initial release of Ooni. If a use case is present here, everything needed to support it will be present in Ooni's initial release. If a use case is deferred, that doesn't mean it's not important, just that it is not part of the minimal possible first release for Ooni.
 
 Initial Release Use Cases
