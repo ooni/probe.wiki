@@ -28,8 +28,6 @@ Ooni has a weekly meeting on Mondays at 9am Pacific time, which is often noon Ea
 
 ## Team Contact Info
 
-*Note:* We need to select and label individuals as official `Disclosure Contact` s.  See [Ticket #147](https://github.com/TheTorProject/ooni-probe/issues/147)
-
 ### [Tom Lowenthal](http://tomlowenthal.com) ([Tor](https://www.torproject.org)/[OONI](https://ooni.torproject.org))
 * email: <me@tomlowenthal.com>
 * calendar & hangouts: <flamsmark@gmail.com>
