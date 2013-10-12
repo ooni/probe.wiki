@@ -1,5 +1,3 @@
-# OONI Probe Troubleshooting Manual
-
 ## Important: Read this first!
 
 If you are reporting a security critical bug, or think that you might be,
